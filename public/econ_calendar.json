@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "asof": "2026-11-30 07:46 KST",
+ "asof": "2026-11-30 08:38 KST",
  "sources": {
   "naver": true,
   "forexfactory": true
@@ -68,9 +68,7 @@
     "diff": 0.0,
     "verdict": "inline"
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "nation": "KOR",
    "name": "광공업생산 전월비(계절조정)",
@@ -79,12 +77,18 @@
    "period": "Oct 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-11-30 08:00",
+   "actual": -3.6,
    "previous": 9,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -12.6,
+    "verdict": "below"
+   }
   },
   {
    "nation": "KOR",
@@ -94,12 +98,18 @@
    "period": "Oct 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-11-30 08:00",
+   "actual": -1.6,
    "previous": 0.5,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -2.1,
+    "verdict": "below"
+   }
   },
   {
    "nation": "KOR",
@@ -109,13 +119,21 @@
    "period": "Oct 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-11-30 08:00",
+   "actual": 16.1,
    "previous": 1.2,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
-  },
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 14.9,
+    "verdict": "above"
+   }
+  }
+ ],
+ "upcoming": [
   {
    "nation": "USA",
    "name": "시카고 구매관리자지수(PMI)",
