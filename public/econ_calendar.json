@@ -1,53 +1,11 @@
 {
- "date": "2026-11-30",
- "asof": "2026-11-30 15:40 KST",
+ "date": "2026-12-01",
+ "asof": "2026-12-01 07:47 KST",
  "sources": {
   "naver": true,
   "forexfactory": true
  },
  "released": [
-  {
-   "nation": "USA",
-   "name": "도매재고 전월대비",
-   "reutersCode": "USAWIN=ECIX",
-   "importance": 1,
-   "period": "Oct 2026",
-   "category": "EMPLOYMENT",
-   "releaseAtKST": "2026-11-27 22:30",
-   "actual": 0.9,
-   "previous": 0.6,
-   "unit": "%",
-   "unitScale": "",
-   "forecast": null,
-   "forecastSource": null,
-   "source": "naver",
-   "surprise": {
-    "vs": "previous",
-    "diff": 0.3,
-    "verdict": "above"
-   }
-  },
-  {
-   "nation": "USA",
-   "name": "상품 무역수지",
-   "reutersCode": "USGBAL=ECIX",
-   "importance": 1,
-   "period": "Oct 2026",
-   "category": "BALANCE",
-   "releaseAtKST": "2026-11-27 22:30",
-   "actual": -149.5,
-   "previous": -134.9,
-   "unit": "USD",
-   "unitScale": "B",
-   "forecast": null,
-   "forecastSource": null,
-   "source": "naver",
-   "surprise": {
-    "vs": "previous",
-    "diff": -14.6,
-    "verdict": "below"
-   }
-  },
   {
    "nation": "USA",
    "name": "달라스 연준 개인소비지출",
@@ -131,9 +89,7 @@
     "diff": 14.9,
     "verdict": "above"
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "nation": "USA",
    "name": "시카고 구매관리자지수(PMI)",
@@ -142,12 +98,18 @@
    "period": "Nov 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-11-30 23:45",
+   "actual": 57.4,
    "previous": 55.3,
    "unit": "",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 2.1,
+    "verdict": "above"
+   }
   },
   {
    "nation": "USA",
@@ -157,13 +119,21 @@
    "period": "Nov 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-01 00:30",
+   "actual": 6.8,
    "previous": 13.4,
    "unit": "",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
-  },
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -6.6,
+    "verdict": "below"
+   }
+  }
+ ],
+ "upcoming": [
   {
    "nation": "KOR",
    "name": "수입 전년대비",
@@ -220,10 +190,10 @@
    "previous": 55.5,
    "unit": "",
    "unitScale": "",
-   "forecast": 55.2,
+   "forecast": 55.0,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "55.2"
+   "forecastText": "55.0"
   },
   {
    "nation": "USA",
@@ -266,10 +236,10 @@
    "previous": 7.523,
    "unit": "pers",
    "unitScale": "M",
-   "forecast": 7.49,
+   "forecast": 7.44,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "7.49"
+   "forecastText": "7.44"
   },
   {
    "nation": "USA",
@@ -613,10 +583,10 @@
    "previous": 189,
    "unit": "pers",
    "unitScale": "K",
-   "forecast": 188.0,
+   "forecast": 190.0,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "188"
+   "forecastText": "190"
   },
   {
    "nation": "USA",
@@ -815,10 +785,10 @@
    "previous": 165,
    "unit": "pers",
    "unitScale": "K",
-   "forecast": 92.0,
+   "forecast": 94.0,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "92"
+   "forecastText": "94"
   },
   {
    "nation": "USA",
@@ -952,10 +922,10 @@
    "previous": 51,
    "unit": "",
    "unitScale": "",
-   "forecast": 53.1,
+   "forecast": 53.4,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "53.1"
+   "forecastText": "53.4"
   },
   {
    "nation": "USA",
@@ -1016,16 +986,121 @@
    "forecast": null,
    "forecastSource": null,
    "source": "naver"
+  },
+  {
+   "nation": "USA",
+   "name": "CB 고용동향지수",
+   "reutersCode": "USEMPI=ECIX",
+   "importance": 1,
+   "period": "Nov 2026",
+   "category": "EMPLOYMENT",
+   "releaseAtKST": "2026-12-08 00:00",
+   "previous": 108.36,
+   "unit": "",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "USA",
+   "name": "소비자신용",
+   "reutersCode": "USCRED=ECIX",
+   "importance": 2,
+   "period": "Oct 2026",
+   "category": "BSI_CSI",
+   "releaseAtKST": "2026-12-08 05:00",
+   "previous": 27.84,
+   "unit": "USD",
+   "unitScale": "B",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "KOR",
+   "name": "경상수지",
+   "reutersCode": "KRCURA=ECIX",
+   "importance": 4,
+   "period": "Oct 2026",
+   "category": "BALANCE",
+   "releaseAtKST": "2026-12-08 08:00",
+   "previous": 61.46,
+   "unit": "USD",
+   "unitScale": "B",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "USA",
+   "name": "독립사업체연맹 중소기업낙관지수",
+   "reutersCode": "USOPIN=ECIX",
+   "importance": 1,
+   "period": "Nov 2026",
+   "category": "BSI_CSI",
+   "releaseAtKST": "2026-12-08 20:00",
+   "previous": 97.8,
+   "unit": "",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "USA",
+   "name": "무역수지",
+   "reutersCode": "USTBAL=ECIX",
+   "importance": 4,
+   "period": "Oct 2026",
+   "category": "BALANCE",
+   "releaseAtKST": "2026-12-08 22:30",
+   "previous": -105,
+   "unit": "USD",
+   "unitScale": "B",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "USA",
+   "name": "단위노동비용 전분기 대비",
+   "reutersCode": "USLCA=ECIX",
+   "importance": 2,
+   "period": "Q3 2026",
+   "category": "EMPLOYMENT",
+   "releaseAtKST": "2026-12-08 22:30",
+   "previous": 1.2,
+   "unit": "%",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "USA",
+   "name": "비농업부문 생산성 전분기 대비",
+   "reutersCode": "USPROR=ECIX",
+   "importance": 2,
+   "period": "Q3 2026",
+   "category": "EMPLOYMENT",
+   "releaseAtKST": "2026-12-08 22:30",
+   "previous": 1.4,
+   "unit": "%",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
   }
  ],
  "trade": {
   "monthly": {
-   "exp": 115410,
-   "imp": 72765,
-   "bal": 42645,
-   "period": "2026.10",
-   "expYoy": 93.9,
-   "impYoy": 36.0
+   "exp": 115381,
+   "imp": 69390,
+   "bal": 45991,
+   "period": "2026.11",
+   "expYoy": 89.9,
+   "impYoy": 35.3
   },
   "monthlyItems": [
    {
@@ -1050,65 +1125,65 @@
    }
   ],
   "impTenday": {
-   "period": "2026.11 01~10일",
+   "period": "2026.11 01~20일",
    "items": [
     {
      "name": "전체",
-     "usd": 24710,
-     "yoy": 45.0
+     "usd": 50288,
+     "yoy": 39.4
     },
     {
      "name": "반도체",
-     "usd": 4688,
-     "yoy": 101.3
+     "usd": 9311,
+     "yoy": 103.4
     },
     {
      "name": "원유",
-     "usd": 3253,
-     "yoy": 75.8
+     "usd": 6833,
+     "yoy": 83.4
     },
     {
      "name": "기계류",
-     "usd": 957,
-     "yoy": 16.5
+     "usd": 1966,
+     "yoy": 13.8
     },
     {
      "name": "가스",
-     "usd": 1404,
-     "yoy": 192.1
+     "usd": 2537,
+     "yoy": 93.9
     },
     {
      "name": "반도체 제조용 장비",
-     "usd": 1153,
-     "yoy": 36.4
+     "usd": 2345,
+     "yoy": 48.6
     },
     {
      "name": "정밀기기",
-     "usd": 621,
-     "yoy": 25.7
+     "usd": 1186,
+     "yoy": 13.1
     },
     {
      "name": "석유제품",
-     "usd": 622,
-     "yoy": 28.0
+     "usd": 1415,
+     "yoy": 40.9
     },
     {
      "name": "무선통신기기",
-     "usd": 280,
-     "yoy": -22.4
+     "usd": 532,
+     "yoy": -22.0
     },
     {
      "name": "승용차",
-     "usd": 494,
-     "yoy": 8.1
+     "usd": 963,
+     "yoy": 33.0
     },
     {
      "name": "석탄",
-     "usd": 341,
-     "yoy": -3.0
+     "usd": 1078,
+     "yoy": 31.8
     }
    ]
   },
-  "asof": "2026-11-12 15:08 KST"
+  "asof": "2026-12-01 07:47 KST"
  }
 }
