@@ -1,32 +1,11 @@
 {
- "date": "2026-12-01",
- "asof": "2026-12-01 15:40 KST",
+ "date": "2026-12-02",
+ "asof": "2026-12-02 07:46 KST",
  "sources": {
   "naver": true,
   "forexfactory": true
  },
  "released": [
-  {
-   "nation": "USA",
-   "name": "달라스 연준 개인소비지출",
-   "reutersCode": "USDALL=ECIX",
-   "importance": 1,
-   "period": "Oct 2026",
-   "category": "BSI_CSI",
-   "releaseAtKST": "2026-11-28 00:00",
-   "actual": 2.8,
-   "previous": 2.8,
-   "unit": "%",
-   "unitScale": "",
-   "forecast": null,
-   "forecastSource": null,
-   "source": "naver",
-   "surprise": {
-    "vs": "previous",
-    "diff": 0.0,
-    "verdict": "inline"
-   }
-  },
   {
    "nation": "KOR",
    "name": "광공업생산 전월비(계절조정)",
@@ -173,9 +152,7 @@
     "diff": 6.5,
     "verdict": "above"
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "nation": "USA",
    "name": "레드북 소매판매지수 전년대비",
@@ -184,12 +161,18 @@
    "period": "28 Nov2026",
    "category": "BSI_CSI",
    "releaseAtKST": "2026-12-01 22:55",
+   "actual": 13,
    "previous": 11.3,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 1.7,
+    "verdict": "above"
+   }
   },
   {
    "nation": "USA",
@@ -199,13 +182,19 @@
    "period": "Nov 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-02 00:00",
+   "actual": 55.4,
    "previous": 55.5,
    "unit": "",
    "unitScale": "",
    "forecast": 55.0,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "55.0"
+   "forecastText": "55.0",
+   "surprise": {
+    "vs": "forecast",
+    "diff": 0.4,
+    "verdict": "above"
+   }
   },
   {
    "nation": "USA",
@@ -215,12 +204,18 @@
    "period": "Nov 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-02 00:00",
+   "actual": 70.2,
    "previous": 75.2,
    "unit": "",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -5.0,
+    "verdict": "below"
+   }
   },
   {
    "nation": "USA",
@@ -230,12 +225,18 @@
    "period": "Oct 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-02 00:00",
+   "actual": 1.7,
    "previous": -1.9,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 3.6,
+    "verdict": "above"
+   }
   },
   {
    "nation": "USA",
@@ -245,13 +246,19 @@
    "period": "Oct 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-02 00:00",
+   "actual": 7.739,
    "previous": 7.523,
    "unit": "pers",
    "unitScale": "M",
    "forecast": 7.44,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "7.44"
+   "forecastText": "7.44",
+   "surprise": {
+    "vs": "forecast",
+    "diff": 0.299,
+    "verdict": "above"
+   }
   },
   {
    "nation": "USA",
@@ -261,12 +268,18 @@
    "period": "Nov 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-02 00:00",
+   "actual": 54.2,
    "previous": 52.4,
    "unit": "",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 1.8,
+    "verdict": "above"
+   }
   },
   {
    "nation": "USA",
@@ -276,12 +289,18 @@
    "period": "Nov 2026",
    "category": "BSI_CSI",
    "releaseAtKST": "2026-12-02 00:30",
+   "actual": 4.5,
    "previous": 4.4,
    "unit": "",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 0.1,
+    "verdict": "above"
+   }
   },
   {
    "nation": "USA",
@@ -291,13 +310,21 @@
    "period": "Nov 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-02 00:30",
+   "actual": -2.1,
    "previous": 4,
    "unit": "",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
-  },
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -6.1,
+    "verdict": "below"
+   }
+  }
+ ],
+ "upcoming": [
   {
    "nation": "KOR",
    "name": "소비자물가지수(CPI) 전년대비",
@@ -595,10 +622,10 @@
    "previous": 189,
    "unit": "pers",
    "unitScale": "K",
-   "forecast": 190.0,
+   "forecast": 192.0,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "190"
+   "forecastText": "192"
   },
   {
    "nation": "USA",
@@ -797,10 +824,10 @@
    "previous": 165,
    "unit": "pers",
    "unitScale": "K",
-   "forecast": 94.0,
+   "forecast": 92.0,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "94"
+   "forecastText": "92"
   },
   {
    "nation": "USA",
@@ -1103,6 +1130,36 @@
    "forecast": null,
    "forecastSource": null,
    "source": "naver"
+  },
+  {
+   "nation": "KOR",
+   "name": "국내총생산(GDP) 전분기 대비",
+   "reutersCode": "KRGDQR=ECIX",
+   "importance": 4,
+   "period": "Q3 2026",
+   "category": "GDP",
+   "releaseAtKST": "2026-12-09 08:00",
+   "previous": 0.6,
+   "unit": "%",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "KOR",
+   "name": "국내총생산(GDP) 전년대비",
+   "reutersCode": "KRGDPR=ECIX",
+   "importance": 2,
+   "period": "Q3 2026",
+   "category": "GDP",
+   "releaseAtKST": "2026-12-09 08:00",
+   "previous": 3.7,
+   "unit": "%",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
   }
  ],
  "trade": {
@@ -1196,6 +1253,6 @@
     }
    ]
   },
-  "asof": "2026-12-01 15:08 KST"
+  "asof": "2026-12-02 07:46 KST"
  }
 }
