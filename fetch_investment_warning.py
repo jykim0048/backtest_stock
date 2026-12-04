@@ -5,10 +5,12 @@
 쿼리: startDate=endDate=오늘(기준일) → KIND 화면 기본값(현재 지정 종목).
       비우면 1472 오류, 과거 범위는 '지정→해제 이력'.
 필터:
-  - 투자주의: 지수 뱃지(K200/Q150/X300/V100) 종목만 + 1일 효력 → 최근 지정일(=당일)만.
-  - 투자경고/위험: 코넥스 제외(지수 필터 없음 — NHN 누락 교훈, 2026-09-02)
-    중 해제일 공란/"-"(현재 지정 중) 종목만. 지수 비편입 종목은 추가로
-    시총 ≥ INVWARN_MIN_MCAP_EOK(억원, 기본 1조) — 소형 잡주 컷, 조회 실패는 유지.
+  - 공통: 코넥스 제외(지수 필터 없음 — NHN 누락 2026-09-02, 대원전선 누락 2026-12-04).
+    지수 뱃지(K200/Q150/X300/V100) 종목은 무조건 유지, 비편입 종목은
+    시총 ≥ INVWARN_MIN_MCAP_EOK(억원, 기본 5,000억) 만 — 소형 잡주 컷.
+    시총은 public/assets/krx_caps.json(KIS 마스터 전일 시총) 우선, 없으면 yfinance.
+  - 투자주의: 1일 효력 → 최근 지정일(=당일)만. 시총 조회 실패는 제외(하루 수십 건 소형주 범람 방지).
+  - 투자경고/위험: 해제일 공란/"-"(현재 지정 중) 종목만. 시총 조회 실패는 유지(fail-open).
 중복 제거: 같은 종목코드가 여러 행이면 지정일(date) 최신 항목 하나만 유지.
 
 JS 분석 결과 (fnSearch() forward 매핑):
@@ -220,25 +222,44 @@ def _parse_html(html: str, menu_idx: str = "1",
 # -- 표출 범위 필터 ------------------------------------------------------------
 
 def _scope_filter(rows: list, category: str) -> list:
-    """카테고리별 표출 범위.
+    """카테고리별 표출 범위 — 셋 다 코넥스만 제외(규모 컷은 뒤의 _mcap_gate).
 
-    투자주의: 하루 수십~수백 건 → 지수 편입(K200/Q150/X300/V100)만.
-    경고·위험: 전 시장 합쳐도 수십 건 → 코넥스만 제외하고 전 종목.
-      (기존엔 셋 다 지수 필터 → 지수 미편입 NHN 이 투자경고에서 누락, 2026-09-02.)
+    (기존엔 지수 필터 → 지수 미편입 NHN 이 투자경고에서 누락(2026-09-02),
+     투자주의는 지수 필터가 남아 있어 시총 9천억 대원전선이 누락(2026-12-04).)
     """
-    if category == "caution":
-        return [r for r in rows if r.get("index")]
     return [r for r in rows if r.get("market") != "코넥스"]
 
 
-# 경고·위험 시총 하한(억원) — 지수 비편입 종목에만 적용. 0 이하면 비활성.
-MIN_MCAP_EOK = float(os.environ.get("INVWARN_MIN_MCAP_EOK", "10000"))
+# 지수 비편입 종목 시총 하한(억원) — 주의·경고·위험 공통. 0 이하면 비활성.
+MIN_MCAP_EOK = float(os.environ.get("INVWARN_MIN_MCAP_EOK", "5000"))
+
+_CAPS = None
+
+
+def _local_caps() -> dict:
+    """public/assets/krx_caps.json {code: 억원} — KIS 마스터 전일 시총(네트워크 불필요)."""
+    global _CAPS
+    if _CAPS is None:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                            "public", "assets", "krx_caps.json")
+        try:
+            with open(path, encoding="utf-8") as f:
+                d = json.load(f)
+            _CAPS = {str(k).zfill(6): float(v) for k, v in (d.get("caps") or {}).items() if v}
+            print(f"[caps] krx_caps.json {len(_CAPS)}종목 (asof {d.get('asof')})", flush=True)
+        except Exception as e:
+            print(f"[warn] krx_caps.json 로드 실패: {e}", file=sys.stderr)
+            _CAPS = {}
+    return _CAPS
 
 
 def _mcap_eok(ticker: str):
-    """yfinance fast_info 시가총액(원) → 억원. 실패/결측 시 None."""
+    """시가총액(억원) — krx_caps.json 우선, 없으면 yfinance fast_info. 실패/결측 시 None."""
     if not ticker:
         return None
+    cap = _local_caps().get(ticker.split(".")[0])
+    if cap:
+        return cap
     try:
         import yfinance as yf
         cap = yf.Ticker(ticker).fast_info["market_cap"]
@@ -250,13 +271,13 @@ def _mcap_eok(ticker: str):
 
 
 def _mcap_gate(rows: list, category: str, fetch=None) -> list:
-    """경고·위험 한정 시총 하한(기본 1조, 사용자 결정 2026-09-02).
+    """시총 하한(기본 5,000억 — 사용자 결정 2026-12-04, 이전 경고·위험만 1조).
 
     지수 편입(K200/Q150/X300/V100)은 시총 무관 유지, 비편입은 시총 ≥ MIN_MCAP_EOK 만.
-    조회 실패(None)는 유지 — 소스 전체 결측 시 리스트가 통째로 사라지는 것 방지(fail-open).
-    통과한 비편입 종목엔 mcap_eok(억원) 스탬프.
+    조회 실패(None): 경고·위험은 유지(fail-open — 소스 결측 시 리스트 통째 소실 방지),
+    투자주의는 제외(하루 수십 건 소형주라 fail-open 이면 범람). 통과한 비편입 종목엔 mcap_eok(억원) 스탬프.
     """
-    if category == "caution" or MIN_MCAP_EOK <= 0:
+    if MIN_MCAP_EOK <= 0:
         return rows
     fetch = fetch or _mcap_eok
     kept = []
@@ -266,6 +287,9 @@ def _mcap_gate(rows: list, category: str, fetch=None) -> list:
             continue
         cap = fetch(r.get("ticker", ""))
         if cap is None:
+            if category == "caution":
+                print(f"  [mcap] {r.get('name')} 시총 조회 실패 — 투자주의 제외", flush=True)
+                continue
             print(f"  [mcap] {r.get('name')} 시총 조회 실패 — 유지(fail-open)", flush=True)
             kept.append(r)
         elif cap >= MIN_MCAP_EOK:
@@ -607,7 +631,7 @@ def main():
                                           else ".KS")
                 r.pop("raw_code", None)
 
-            # ① 표출 범위 필터 — 주의=지수 편입만 / 경고·위험=코넥스 제외 전 종목
+            # ① 표출 범위 필터 — 셋 다 코넥스만 제외
             rows = _scope_filter(rows, category)
             after_idx = len(rows)
 
@@ -621,11 +645,11 @@ def main():
                 # ③ 경고/위험: 해제일 공란(현재 지정 중)만 남김
                 rows = [r for r in rows if not r.get("release")]
                 rows = _dedup(rows)
-                # ③b 시총 하한 — 지수 비편입은 시총 ≥ INVWARN_MIN_MCAP_EOK(기본 1조)만.
-                #    ③ 뒤에 둬서 yfinance 호출을 현재 지정 중 종목으로 최소화.
-                rows = _mcap_gate(rows, category)
+            # ③b 시총 하한 — 지수 비편입은 시총 ≥ INVWARN_MIN_MCAP_EOK(기본 5,000억)만.
+            #    ②·③ 뒤에 둬서 시총 조회를 현재 유효 종목으로 최소화.
+            rows = _mcap_gate(rows, category)
 
-            print(f"  -> [{category}] 전체 {total} -> 지수뱃지 {after_idx} "
+            print(f"  -> [{category}] 전체 {total} -> 코넥스 제외 {after_idx} "
                   f"-> 최종 {len(rows)}건", flush=True)
 
             # ④ 지정해제 요건(해제기준가·해제가능최소일) 계산해 각 행에 추가

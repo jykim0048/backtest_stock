@@ -1,4 +1,4 @@
-"""투자주의/경고 표출 범위 회귀 — 경고·위험 지수 필터 제거(NHN 누락, 2026-09-02) (오프라인).
+"""투자주의/경고 표출 범위 회귀 — 지수 필터 제거(NHN 누락 2026-09-02, 대원전선 누락 2026-12-04) (오프라인).
 
 실행: python tests/test_invwarn_scope.py
 픽스처는 2026-09-02 KIND menu2 실응답(debug_kind_html_menu2.txt)에서 발췌.
@@ -52,15 +52,15 @@ def main():
     assert names == {"NHN", "성호전자"}, names
     assert {r["name"] for r in fi._scope_filter(rows, "danger")} == {"NHN", "성호전자"}
 
-    # 투자주의 범위: 지수 편입만 (기존 동작 유지)
-    assert {r["name"] for r in fi._scope_filter(rows, "caution")} == {"성호전자"}
+    # 투자주의 범위도 코넥스만 제외 — 규모 컷은 시총 게이트가 담당(대원전선 누락, 2026-12-04)
+    assert {r["name"] for r in fi._scope_filter(rows, "caution")} == {"NHN", "성호전자"}
 
     # 현재 지정 중 필터(main ③)와의 결합: 해제된 성호전자는 최종 제외 → NHN 만
     active = [r for r in fi._scope_filter(rows, "warning") if not r.get("release")]
     assert [r["name"] for r in active] == ["NHN"]
 
-    # ── 시총 하한 게이트(③b, 기본 1조) ──────────────────────────────────────
-    caps = {"181710.KS": 23000.0, "001210.KS": 800.0, "153890.KQ": None}
+    # ── 시총 하한 게이트(③b, 기본 5,000억) ──────────────────────────────────
+    caps = {"181710.KS": 23000.0, "001210.KS": 800.0, "153890.KQ": None, "006340.KS": 9158.0}
     fetch = lambda t: caps.get(t)
     gate_rows = [
         {"name": "NHN", "code": "181710", "ticker": "181710.KS", "index": ""},       # 비편입·대형
@@ -68,16 +68,24 @@ def main():
         {"name": "져스텍", "code": "153890", "ticker": "153890.KQ", "index": ""},     # 조회 실패
         {"name": "성호전자", "code": "043260", "ticker": "043260.KQ",
          "index": "Q150 X300"},                                                       # 지수 편입·소형
+        {"name": "대원전선", "code": "006340", "ticker": "006340.KS", "index": ""},   # 비편입·9,158억
     ]
-    assert fi.MIN_MCAP_EOK == 10000.0   # 기본값(env 미설정 실행 기준)
+    assert fi.MIN_MCAP_EOK == 5000.0   # 기본값(env 미설정 실행 기준)
     kept = fi._mcap_gate([dict(r) for r in gate_rows], "warning", fetch=fetch)
     names = [r["name"] for r in kept]
     # 대형 통과(+mcap 스탬프)·소형 제외·조회 실패 유지(fail-open)·지수 편입 무조건 유지
-    assert names == ["NHN", "져스텍", "성호전자"], names
+    assert names == ["NHN", "져스텍", "성호전자", "대원전선"], names
     assert kept[0]["mcap_eok"] == 23000 and "mcap_eok" not in kept[2]
+    assert kept[3]["mcap_eok"] == 9158
 
-    # 투자주의는 게이트 미적용(원본 그대로), 노브 0 이하 = 비활성
-    assert fi._mcap_gate(gate_rows, "caution", fetch=fetch) == gate_rows
+    # 투자주의도 같은 게이트 — 단 조회 실패는 제외(fail-closed)
+    kept = fi._mcap_gate([dict(r) for r in gate_rows], "caution", fetch=fetch)
+    assert [r["name"] for r in kept] == ["NHN", "성호전자", "대원전선"], kept
+
+    # 기본 시총 소스 = krx_caps.json(로컬) — 대원전선이 실제 파일에 있으면 yfinance 없이 조회
+    local = fi._local_caps()
+    if "006340" in local:
+        assert fi._mcap_eok("006340.KS") == local["006340"]
     orig = fi.MIN_MCAP_EOK
     try:
         fi.MIN_MCAP_EOK = 0
