@@ -14,6 +14,7 @@
   GET /api/swing/sim[?key=]           유니버스 선정 방식 A/B/C 시뮬 결과(sim/…) — key 없으면 목록+진행
   GET /admin/sim?token=&from=&to=     시뮬 백그라운드 실행(SWING_ADMIN_TOKEN 필요, Railway 에서 과거 재구성 — tools/sim_universe)
   GET /admin/overnight?token=[&from=&to=&years=2]  밤사이 미국장 백테스트(tools/sim_overnight) · 결과 /api/swing/sim?key=sim/overnight/<from>_<to>
+  GET /admin/exec?token=[&from=&to=]  Live Trader 진입 체결 재현 시험(tools/sim_exec) · 결과 /api/swing/sim?key=sim/exec/<from>_<to>
   GET /admin/dbq?token=&tr=&code=     DB증권 TR 원본 응답 진단(industry|components|investor|chart|fcodes) — 필드명·구조 확인용
   GET /admin/universe?token=&date=    그 날짜 유니버스 재산출(덮어쓰기, 백그라운드) · 진행 GET /api/swing/universe/progress
   GET /admin/new-only?token=&date=[&dry=1]  생략된 신규 후보 판단·주문 보충(PLAN_NEW_ONLY.md, 백그라운드) · 결과 GET /api/swing/newonly
@@ -877,6 +878,17 @@ def admin_overnight(q):
     return {"started": key, "progress": "/api/swing/sim?key=sim/overnight/progress"}
 
 
+def admin_exec(q):
+    """Live Trader 진입 체결 재현 시험(2026-12-07, swing/tools/sim_exec.py) — ?token[&from=2026-11-03&to=] → 백그라운드,
+    결과 /api/swing/sim?key=sim/exec/<from>_<to>, 진행 /api/swing/sim?key=sim/exec/progress."""
+    if not _admin_ok(q):
+        return {"error": "token"}
+    from swing.tools import sim_exec
+    d_to = q.get("to") or STORE.get("ledger", {}).get("asof") or datetime.date.today().isoformat()
+    key = sim_exec.start_background(STORE, q.get("from") or "2026-11-03", d_to)
+    return {"started": key, "progress": "/api/swing/sim?key=sim/exec/progress"}
+
+
 def api_progress(q):
     """실행 진행률(daily.Progress) — 없으면 None."""
     return STORE.get("progress")
@@ -961,7 +973,7 @@ ROUTES = {"/api/swing/summary": api_summary, "/api/swing/progress": api_progress
           "/api/swing/equity": lambda q: _ledger()["equity"],
           "/api/swing/runs": api_runs, "/api/swing/decision": api_decision,
           "/api/swing/signals": api_signals, "/api/swing/universe": api_universe, "/api/swing/sim": api_sim,
-          "/admin/sim": admin_sim, "/admin/catrep": admin_catrep, "/admin/overnight": admin_overnight, "/admin/dbq": admin_dbq, "/admin/universe": admin_universe,
+          "/admin/sim": admin_sim, "/admin/catrep": admin_catrep, "/admin/overnight": admin_overnight, "/admin/exec": admin_exec, "/admin/dbq": admin_dbq, "/admin/universe": admin_universe,
           "/api/swing/universe/progress": api_universe_progress, "/api/swing/config": api_config,
           "/admin/new-only": admin_newonly, "/api/swing/newonly": api_newonly,
           "/api/swing/export": api_export, "/api/swing/intraday": api_intraday,
