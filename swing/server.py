@@ -495,6 +495,7 @@ def _live_net(L, doc):
     return {"netPct": round(g["net"] / eq * 100, 2), "longPct": round(g["long"] / eq * 100, 2), "shortPct": round(g["short"] / eq * 100, 2),
             "netMin": round(nl["netMin"] * 100, 2), "netMax": round(nl["netMax"] * 100, 2), "week": nl.get("week"),
             "pending": {sd: round(pend[sd] / eq * 100, 2) for sd in ("long", "short")},   # 청산 진행 중 잔량(평가액 대비 %)
+            "deduct": {sd: round(X.pending_deduct(pend, sd) / eq * 100, 2) for sd in ("long", "short")},   # 그 방향 진입 여유에서 미리 뺀 몫(상쇄 뒤, 2026-12-07)
             "room": {sd: round(X.live_room(lim, eq, g, sd, pend)) for sd in ("long", "short")}}
 
 
@@ -510,7 +511,8 @@ def _net_wait(o, rec, side, filled, px, net, complete):
         return None
     can = max(0, min(remain, int(room // px)))
     lim = net["netMin" if side == "short" else "netMax"]
-    pend = (net.get("pending") or {}).get("long" if side == "short" else "short") or 0
+    ded = net.get("deduct")
+    pend = (ded.get(side) if ded else (net.get("pending") or {}).get("long" if side == "short" else "short")) or 0
     pnote = (f" · 진행 중 {'Long 청산' if side == 'short' else 'Short 환매'} {pend:.1f}%p 미리 반영" if pend >= 0.05 else "")
     head = (f"{'마감 때 ' if complete else ''}장중 순노출 {net['netPct']:+.1f}%(한도 {lim:+.0f}%){pnote} — "
             f"남은 {remain:,}주 중 {can:,}주만 한도 안")

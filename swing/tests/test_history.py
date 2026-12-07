@@ -523,6 +523,11 @@ class TestBuild(unittest.TestCase):
         doc["exits"] = {"p": {"code": "A", "side": "long", "planned": 20, "fills": []}}
         n = server._live_net(L, doc)
         self.assertEqual((n["pending"]["long"], n["room"]["short"], n["room"]["long"]), (2.2, 8_000, 270_000))
+        self.assertEqual(n["deduct"], {"long": 0.0, "short": 2.2})               # 상쇄 뒤 미리 뺀 몫(2026-12-07)
+        # Short 환매 잔량(B 5주 × 2,000 = 1.0%)이 함께 진행 중이면 Short 여유엔 2.2 − 1.0 = 1.2%p 만 미리 뺀다
+        doc["exits"]["q"] = {"code": "B", "side": "short", "planned": 5, "fills": [], "ref": 2000}
+        n2 = server._live_net(L, doc)
+        self.assertEqual((n2["deduct"]["short"], n2["room"]["short"]), (1.2, 18_000))
         rec = {"netWait": {"n": 3}}
         w = server._wait_reason({"qty": 100, "entry": 10000.0, "stop": 11000.0}, rec, {"price": 10100, "vwap": 10050},
                                 "short", 0, True, False, net=n)

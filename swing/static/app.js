@@ -397,8 +397,8 @@
       var N = q.net, sgn = function (v) { return (v > 0 ? "+" : "") + v.toFixed(1); };
       var rm = function (sd) {
         var v = (N.room || {})[sd] || 0, full = v < 1;
-        // 진행 중 청산 잔량(2026-11-19) — Short 여유엔 Long 청산, Long 여유엔 Short 환매 잔량을 미리 뺀 값
-        var p = (N.pending || {})[sd === "short" ? "long" : "short"] || 0;
+        // 진행 중 청산 잔량(2026-11-19) — Short 여유엔 Long 청산, Long 여유엔 Short 환매 잔량을 미리 뺀 값(2026-12-07 반대 쪽 청산과 상쇄한 뒤 = deduct)
+        var p = (N.deduct ? N.deduct[sd] : (N.pending || {})[sd === "short" ? "long" : "short"]) || 0;
         var pn = p >= 0.05 ? ' <small>(' + (sd === "short" ? "Long 청산" : "Short 환매") + " 진행 " + p.toFixed(1) + "%p 반영)</small>" : "";
         return '<span class="q-room' + (full ? " full" : "") + '">' + (sd === "short" ? "Short" : "Long") + " 여유 " + (full ? "없음" : eok(v)) + "</span>" + pn;
       };

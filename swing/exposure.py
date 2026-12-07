@@ -178,6 +178,10 @@ BOOST_MAX = 2.0                # 비중 확대 배수 상한(1.0 = 확대 없음
 # 11/13·11/16·11/17 정산이 반대 방향 대기 주문을 절반만 인정하는 보수적 계산 때문에 Short(또는 Long) 신규를 판단 생략·주문 안 함으로 막았다.
 NET_ENFORCE = (os.environ.get("SWING_NET_ENFORCE", "intraday") or "intraday").strip().lower()
 NET_PM_BUFFER = 0.02           # Live PM 순노출 이탈 트리거(T8) — 한도 바깥으로 이만큼(%p) 넘었을 때
+# 진행 중 청산 잔량 상쇄 비율(2026-12-07 사용자 결정 = 1, 완전 상쇄) — 진입 여유에서 미리 빼는 금액 =
+# max(0, 불리한 쪽 잔량 − PENDING_CREDIT × 유리한 쪽 잔량). 0 = 11/19~12/7 방식(불리한 쪽만 빼고 유리한 쪽 무시).
+# 12/1·12/7 Short 환매 잔량(8~10%)만 빼고 그보다 큰 Long 청산 잔량(15~23%)을 무시해 여유가 충분한 Long 매수가 막혔다.
+PENDING_CREDIT = float(os.environ.get("SWING_NET_PENDING_CREDIT", "1") or 1)
 
 
 def glide_week(start, date):
@@ -326,17 +330,27 @@ def live_pending(intraday, price_of):
     return out
 
 
+def pending_deduct(pending, side):
+    """그 방향 진입 여유에서 미리 뺄 진행 중 청산 잔량(원). side = 진입 방향.
+    불리한 쪽 = 같은 방향으로 순노출을 밀 청산(Short 진입엔 Long 청산, Long 진입엔 Short 환매), 유리한 쪽 = 그 반대.
+    PENDING_CREDIT = 1 이면 '지금 순노출'과 '진행 중 청산이 다 끝난 뒤 순노출' 둘 다 한도 안이 되는 만큼만 체결한다."""
+    p = pending or {}
+    bad = float(p.get("long" if side == "short" else "short") or 0)
+    good = float(p.get("short" if side == "short" else "long") or 0)
+    return max(0.0, bad - PENDING_CREDIT * good)
+
+
 def live_room(lim, eq, gross, side, pending=None):
     """장중 순노출 한도까지 그 방향으로 더 체결할 수 있는 금액(음수 = 이미 넘음). 한도·평가액이 없으면 None.
-    pending = live_pending — 같은 방향으로 순노출을 밀 진행 중 청산 잔량을 이미 나간 것으로 본다(2026-11-19 사용자 결정:
-    11/19 Short 진입이 여유를 −15% 선까지 채운 뒤 제주항공·LG씨엔에스 Long 청산이 이어져 −16% 까지 밀렸다).
-    Short 진입은 Long 청산 잔량을, Long 진입은 Short 청산 잔량을 뺀다. 반대 쪽 청산 잔량(여유를 늘리는 쪽)은 체결이 확실하지 않아 미리 쓰지 않는다."""
+    pending = live_pending — 진행 중 청산 잔량을 pending_deduct 만큼 미리 뺀다(2026-11-19 불리한 쪽만 → 2026-12-07 상쇄).
+    11/19: Short 진입이 여유를 −15% 선까지 채운 뒤 제주항공·LG씨엔에스 Long 청산이 이어져 −16% 까지 밀렸다(→ 미리 빼기 도입).
+    12/1·12/7: 미리 빼기가 유리한 쪽 Long 청산을 무시해 Long 매수가 막혔다(→ 상쇄)."""
     if not lim or not eq or eq <= 0:
         return None
-    p = pending or {}
+    d = pending_deduct(pending, side)
     if side == "short":
-        return gross["net"] - float(p.get("long") or 0) - lim["netMin"] * eq
-    return lim["netMax"] * eq - gross["net"] - float(p.get("short") or 0)
+        return gross["net"] - d - lim["netMin"] * eq
+    return lim["netMax"] * eq - gross["net"] - d
 
 
 def live_breach(lim, eq, gross, buffer=NET_PM_BUFFER):

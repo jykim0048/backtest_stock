@@ -57,9 +57,22 @@ class TestLiveFunctions(_Intraday):
         pend = X.live_pending(doc, {"A": 1100}.get)
         self.assertEqual((pend["long"], pend["short"]), (60 * 1100, 10 * 2000))   # 현재가 없으면 기준가
         lim, eq, g = {"netMin": -0.1, "netMax": 0.1}, 1_000_000, {"net": 0.0}
-        self.assertEqual(X.live_room(lim, eq, g, "short", pend), 100_000 - 66_000)
-        self.assertEqual(X.live_room(lim, eq, g, "long", pend), 100_000 - 20_000)
+        # 상쇄(2026-12-07, PENDING_CREDIT=1): Short 여유엔 Long 청산 66,000 − Short 환매 20,000 = 46,000 만, Long 여유엔 20,000−66,000<0 → 0
+        self.assertEqual(X.live_room(lim, eq, g, "short", pend), 100_000 - 46_000)
+        self.assertEqual(X.live_room(lim, eq, g, "long", pend), 100_000)
         self.assertEqual(X.live_room(lim, eq, g, "short"), 100_000)               # pending 없으면 종전
+        with mock.patch.object(X, "PENDING_CREDIT", 0.0):                        # 0 = 11/19~12/7 방식(불리한 쪽만)
+            self.assertEqual(X.live_room(lim, eq, g, "short", pend), 100_000 - 66_000)
+            self.assertEqual(X.live_room(lim, eq, g, "long", pend), 100_000 - 20_000)
+        with mock.patch.object(X, "PENDING_CREDIT", 0.5):
+            self.assertEqual(X.pending_deduct(pend, "short"), 66_000 - 10_000)
+
+    def test_pending_offset_12_07_case(self):
+        # 12/7 10:00 실측(평가액 100 기준): 순노출 +6.05, Short 환매 잔량 8.25, Long 청산 잔량 23.34 → Long 여유 15−6.05 = 8.95 그대로
+        lim, eq, g = {"netMin": -0.15, "netMax": 0.15}, 100.0, {"net": 6.05}
+        pend = {"long": 23.34, "short": 8.25}
+        self.assertAlmostEqual(X.live_room(lim, eq, g, "long", pend), 8.95)
+        self.assertAlmostEqual(X.live_room(lim, eq, g, "short", pend), 6.05 - 15.09 + 15)   # Short 쪽은 15.09 미리 뺌
 
     def test_live_breach_buffer(self):
         lim, eq = {"netMin": -0.15, "netMax": 0.15}, 1_000_000

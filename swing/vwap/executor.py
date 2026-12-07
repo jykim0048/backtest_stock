@@ -39,7 +39,8 @@ Live PM 지시(2026-10-19, PLAN_LIVE_TRADER §5-2) — 매 폴링마다 livepm/<
   장중 순노출(원장 보유 + 오늘 체결, 현재가 평가 — exposure.live_gross)이 그날 한도(exposure.live_limits = 단계 한도)를 넘기는 수량만
   체결하지 않고 기다린다(기록 netWait). 반대 방향이 체결되면 여유가 생겨 다시 체결한다. 청산(손절·예약·지시·스위칭)은 막지 않는다.
   같은 쪽으로 순노출을 밀 진행 중 청산 잔량(Short 진입엔 Long 청산, Long 진입엔 Short 환매 — exposure.live_pending)은 이미 나간 것으로
-  보고 여유에서 뺀다(2026-11-19 — 청산은 막지 않으니 진입이 그만큼 덜 채워야 청산이 끝나도 한도 안).
+  보고 여유에서 뺀다(2026-11-19 — 청산은 막지 않으니 진입이 그만큼 덜 채워야 청산이 끝나도 한도 안). 반대 쪽 청산 잔량과는
+  상쇄한다(2026-12-07, exposure.pending_deduct — 남는 불리한 쪽 잔량만 뺀다).
   못 채운 수량은 정산이 다음 날로 넘긴다(부분 체결 → 비중 채우기, 0주 → '미도달(순노출 한도 대기)' 재주문).
 진입 우선순위(2026-11-03 사용자 지시) — 매 폴링마다 주문을 engine.entry_priority(PM 등급 → 높은 비중) 순으로 검토해 현금을 먼저 준다.
   순위가 높아도 그 폴링에 체결 조건(진입가 상한·VWAP)이 안 맞으면 다음 순위를 바로 검토한다 — 현금을 묶어 두지 않는다.
@@ -301,7 +302,7 @@ class Executor:
         if n < q:
             w = r.setdefault("netWait", {"first": ts, "n": 0})                     # n = 막힌 횟수, blocked = 마지막에 막힌 수량
             w.update(last=ts, n=w["n"] + 1, blocked=q - n, netPct=round(g["net"] / self.equity * 100, 2),
-                     pendingPct=round(pend["long" if r["side"] == "short" else "short"] / self.equity * 100, 2))
+                     pendingPct=round(X.pending_deduct(pend, r["side"]) / self.equity * 100, 2))
             if n == 0 and not filled(r):
                 lim = self.net_lim["netMax" if r["side"] == "long" else "netMin"]
                 r["why"] = f"순노출 한도 {lim * 100:+.1f}% — 반대 방향 체결 대기"
