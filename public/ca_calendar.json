@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-08 14:43 KST",
- "hubAsof": "2026-12-08 14:43",
- "from": "2026-11-24",
- "to": "2027-01-22",
+ "asof": "2026-12-09 07:47 KST",
+ "hubAsof": "2026-12-09 07:47",
+ "from": "2026-11-25",
+ "to": "2027-01-23",
  "rows": [
   {
    "date": "2026-08-14",
@@ -332,37 +332,6 @@
    }
   },
   {
-   "date": "2026-10-30",
-   "end": "2026-11-23",
-   "kind": "halt",
-   "milestoneLabel": "매매정지",
-   "type": "revsplit",
-   "typeLabel": "액면교체",
-   "code": "347770",
-   "name": "핌스",
-   "importance": 3,
-   "fields": {
-    "faceBefore": 500.0,
-    "faceAfter": 2500.0,
-    "direction": "merge"
-   }
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "revsplit",
-   "typeLabel": "액면교체",
-   "code": "347770",
-   "name": "핌스",
-   "importance": 1,
-   "fields": {
-    "faceBefore": 500.0,
-    "faceAfter": 2500.0,
-    "direction": "merge"
-   }
-  },
-  {
    "date": "2026-11-04",
    "kind": "deadline",
    "milestoneLabel": "반대의사 접수시한",
@@ -457,17 +426,6 @@
     "allotRate": 3.93,
     "newSharesPct": 4.9
    }
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "purreq",
-   "typeLabel": "주식매수청구",
-   "code": "115160",
-   "name": "휴맥스",
-   "importance": 1,
-   "fields": {}
   },
   {
    "date": "2026-11-12",
@@ -653,6 +611,22 @@
   },
   {
    "date": "2026-11-20",
+   "end": "2026-12-10",
+   "kind": "halt",
+   "milestoneLabel": "매매정지",
+   "type": "capdcrs",
+   "typeLabel": "자본감소",
+   "code": "293580",
+   "name": "나우아이비캐피탈",
+   "importance": 3,
+   "fields": {
+    "reduceType": "무상감자",
+    "reduceRate": "0.25",
+    "method": "곱하기"
+   }
+  },
+  {
+   "date": "2026-11-20",
    "kind": "deadline",
    "milestoneLabel": "반대의사 접수시한",
    "type": "purreq",
@@ -679,125 +653,17 @@
   },
   {
    "date": "2026-11-23",
-   "kind": "halt",
-   "milestoneLabel": "매매정지",
+   "kind": "record",
+   "milestoneLabel": "기준일",
    "type": "capdcrs",
    "typeLabel": "자본감소",
-   "code": "006490",
-   "name": "프리티",
-   "importance": 3,
+   "code": "293580",
+   "name": "나우아이비캐피탈",
+   "importance": 1,
    "fields": {
     "reduceType": "무상감자",
-    "reduceRate": "0.33",
+    "reduceRate": "0.25",
     "method": "곱하기"
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "halt",
-   "milestoneLabel": "매매정지",
-   "type": "revsplit",
-   "typeLabel": "액면교체",
-   "code": "065500",
-   "name": "오리엔트정공",
-   "importance": 3,
-   "fields": {
-    "faceBefore": 500.0,
-    "faceAfter": 1000.0,
-    "direction": "merge"
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "ex",
-   "milestoneLabel": "배당락(추정)",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "000150",
-   "name": "두산",
-   "importance": 2,
-   "fields": {
-    "cashDps": 1000.0,
-    "faceDivPct": 20.0,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 5000.0,
-    "highDividend": "Y"
-   },
-   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "ex",
-   "milestoneLabel": "배당락(추정)",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "000155",
-   "name": "두산1우",
-   "importance": 2,
-   "fields": {
-    "cashDps": 1000.0,
-    "faceDivPct": 20.0,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 5000.0,
-    "highDividend": "Y"
-   },
-   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "ex",
-   "milestoneLabel": "배당락(추정)",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "000157",
-   "name": "두산2우",
-   "importance": 2,
-   "fields": {
-    "cashDps": 1000.0,
-    "faceDivPct": 20.0,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 5000.0,
-    "highDividend": "Y"
-   },
-   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
-  },
-  {
-   "date": "2026-11-23",
-   "kind": "ex",
-   "milestoneLabel": "배당락(추정)",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "095570",
-   "name": "에이제이네트웍스",
-   "importance": 2,
-   "fields": {
-    "cashDps": 95.0,
-    "faceDivPct": 9.5,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 1000.0,
-    "highDividend": "Y"
-   },
-   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "002070",
-   "name": "비비안",
-   "importance": 3,
-   "fields": {
-    "reason": "유상증자",
-    "newShares": 7777336.0,
-    "totalShares": 12579136.0,
-    "issuePrice": 3087.0,
-    "newSharesPct": 61.83
    }
   },
   {
@@ -817,55 +683,6 @@
   },
   {
    "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "재상장",
-   "type": "revsplit",
-   "typeLabel": "액면교체",
-   "code": "347770",
-   "name": "핌스",
-   "importance": 3,
-   "fields": {
-    "faceBefore": 500.0,
-    "faceAfter": 2500.0,
-    "direction": "merge"
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "498150",
-   "name": "엠비디",
-   "importance": 3,
-   "fields": {
-    "reason": "유상증자",
-    "newShares": 2080000.0,
-    "totalShares": 14342238.0,
-    "issuePrice": 7000.0,
-    "newSharesPct": 14.5
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "002320",
-   "name": "한진",
-   "importance": 2,
-   "fields": {
-    "reason": "국내CB행사",
-    "newShares": 11230.0,
-    "totalShares": 15414548.0,
-    "issuePrice": 16690.0,
-    "newSharesPct": 0.07
-   }
-  },
-  {
-   "date": "2026-11-24",
    "kind": "deadline",
    "milestoneLabel": "매수청구 접수시한",
    "type": "purreq",
@@ -875,102 +692,6 @@
    "importance": 2,
    "fields": {
     "buyReqPrice": 7332.0
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "093370",
-   "name": "후성",
-   "importance": 2,
-   "fields": {
-    "reason": "국내CB행사",
-    "newShares": 145836.0,
-    "totalShares": 107401166.0,
-    "issuePrice": 6857.0,
-    "newSharesPct": 0.14
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "094360",
-   "name": "칩스앤미디어",
-   "importance": 2,
-   "fields": {
-    "reason": "STOCKOPTION행사",
-    "newShares": 11700.0,
-    "totalShares": 21366974.0,
-    "issuePrice": 8374.0,
-    "newSharesPct": 0.05
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "deadline",
-   "milestoneLabel": "반대의사 접수시한",
-   "type": "purreq",
-   "typeLabel": "주식매수청구",
-   "code": "115160",
-   "name": "휴맥스",
-   "importance": 2,
-   "fields": {}
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "174900",
-   "name": "앱클론",
-   "importance": 2,
-   "fields": {
-    "reason": "국내CB행사",
-    "newShares": 76825.0,
-    "totalShares": 20061879.0,
-    "issuePrice": 18223.0,
-    "newSharesPct": 0.38
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "196170",
-   "name": "알테오젠",
-   "importance": 2,
-   "fields": {
-    "reason": "STOCKOPTION행사",
-    "newShares": 14950.0,
-    "totalShares": 69670083.0,
-    "issuePrice": 29153.0,
-    "newSharesPct": 0.02
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "222800",
-   "name": "심텍",
-   "importance": 2,
-   "fields": {
-    "reason": "국내CB행사",
-    "newShares": 765448.0,
-    "totalShares": 39783467.0,
-    "issuePrice": 21556.0,
-    "newSharesPct": 1.92
    }
   },
   {
@@ -991,23 +712,6 @@
   },
   {
    "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "483650",
-   "name": "달바글로벌",
-   "importance": 2,
-   "fields": {
-    "reason": "STOCKOPTION행사",
-    "newShares": 625.0,
-    "totalShares": 12538165.0,
-    "issuePrice": 8000.0,
-    "newSharesPct": 0.0
-   }
-  },
-  {
-   "date": "2026-11-24",
    "kind": "deadline",
    "milestoneLabel": "반대의사 접수시한",
    "type": "purreq",
@@ -1021,21 +725,6 @@
   },
   {
    "date": "2026-11-24",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "capdcrs",
-   "typeLabel": "자본감소",
-   "code": "006490",
-   "name": "프리티",
-   "importance": 1,
-   "fields": {
-    "reduceType": "무상감자",
-    "reduceRate": "0.33",
-    "method": "곱하기"
-   }
-  },
-  {
-   "date": "2026-11-24",
    "kind": "meeting",
    "milestoneLabel": "주총",
    "type": "purreq",
@@ -1045,67 +734,6 @@
    "importance": 1,
    "fields": {
     "buyReqPrice": 408394.0
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "ipo",
-   "typeLabel": "공모주청약",
-   "code": "0231Y0",
-   "name": "신영해피투모로우제12호기업인수목적",
-   "importance": 1,
-   "fields": {
-    "offerPrice": 2000.0,
-    "leadManager": "신영증권"
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "end": "2026-11-25",
-   "kind": "subscribe",
-   "milestoneLabel": "공모 청약",
-   "type": "ipo",
-   "typeLabel": "공모주청약",
-   "code": "0231Y0",
-   "name": "신영해피투모로우제12호기업인수목적",
-   "importance": 1,
-   "fields": {
-    "offerPrice": 2000.0,
-    "leadManager": "신영증권"
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "revsplit",
-   "typeLabel": "액면교체",
-   "code": "065500",
-   "name": "오리엔트정공",
-   "importance": 1,
-   "fields": {
-    "faceBefore": 500.0,
-    "faceAfter": 1000.0,
-    "direction": "merge"
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "listing",
-   "milestoneLabel": "추가 상장",
-   "type": "listing",
-   "typeLabel": "상장정보",
-   "code": "347770",
-   "name": "핌스",
-   "importance": 1,
-   "fields": {
-    "reason": "액면병합",
-    "newShares": 4531940.0,
-    "totalShares": 4531940.0,
-    "issuePrice": 2500.0,
-    "newSharesPct": 100.0
    }
   },
   {
@@ -1245,23 +873,6 @@
     "totalShares": 8613551.0,
     "issuePrice": 2335.0,
     "newSharesPct": 7.96
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "release",
-   "milestoneLabel": "보호예수 해제",
-   "type": "deposit",
-   "typeLabel": "보호예수",
-   "code": "117670",
-   "name": "알파칩스",
-   "importance": 3,
-   "fields": {
-    "shares": 582182.0,
-    "reason": "모집매출",
-    "pctOfTotal": 4.369,
-    "depositFrom": "2025-11-26",
-    "releaseDate": "2026-11-26"
    }
   },
   {
@@ -1969,23 +1580,6 @@
    "milestoneLabel": "보호예수 해제",
    "type": "deposit",
    "typeLabel": "보호예수",
-   "code": "006490",
-   "name": "프리티",
-   "importance": 3,
-   "fields": {
-    "shares": 79992.0,
-    "reason": "-",
-    "pctOfTotal": 1.352,
-    "depositFrom": "2026-05-28",
-    "releaseDate": "2026-11-28"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "release",
-   "milestoneLabel": "보호예수 해제",
-   "type": "deposit",
-   "typeLabel": "보호예수",
    "code": "060900",
    "name": "에이전트에이아이",
    "importance": 3,
@@ -2015,20 +1609,37 @@
    }
   },
   {
-   "date": "2026-11-28",
-   "kind": "release",
-   "milestoneLabel": "보호예수 해제",
-   "type": "deposit",
-   "typeLabel": "보호예수",
-   "code": "276730",
-   "name": "한울앤제주",
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "0175C0",
+   "name": "유캐스트",
    "importance": 3,
    "fields": {
-    "shares": 348625.0,
-    "reason": "-",
-    "pctOfTotal": 1.465,
-    "depositFrom": "2026-05-28",
-    "releaseDate": "2026-11-28"
+    "reason": "유상증자",
+    "newShares": 800000.0,
+    "totalShares": 5864910.0,
+    "issuePrice": 19000.0,
+    "newSharesPct": 13.64
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "125020",
+   "name": "티씨머티리얼즈",
+   "importance": 3,
+   "fields": {
+    "reason": "유상증자",
+    "newShares": 2601456.0,
+    "totalShares": 37640006.0,
+    "issuePrice": 3844.0,
+    "newSharesPct": 6.91
    }
   },
   {
@@ -2051,6 +1662,160 @@
   },
   {
    "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "317530",
+   "name": "에피소드컴퍼니",
+   "importance": 3,
+   "fields": {
+    "reason": "유상증자",
+    "newShares": 4861108.0,
+    "totalShares": 23303857.0,
+    "issuePrice": 2880.0,
+    "newSharesPct": 20.86
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "080720",
+   "name": "한국유니온제약",
+   "importance": 2,
+   "fields": {
+    "reason": "유상증자",
+    "newShares": 365003.0,
+    "totalShares": 79972918.0,
+    "issuePrice": 500.0,
+    "newSharesPct": 0.46
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "ex",
+   "milestoneLabel": "배당락(추정)",
+   "type": "dividend",
+   "typeLabel": "배당",
+   "code": "084440",
+   "name": "유비온",
+   "importance": 2,
+   "fields": {
+    "cashDps": 35.0,
+    "faceDivPct": 7.0,
+    "stockDivPct": 0.0,
+    "kind": "결산",
+    "faceValue": 500.0
+   },
+   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "086890",
+   "name": "이수앱지스",
+   "importance": 2,
+   "fields": {
+    "reason": "국내CB행사",
+    "newShares": 1256.0,
+    "totalShares": 40778162.0,
+    "issuePrice": 4130.0,
+    "newSharesPct": 0.0
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "importance": 2,
+   "fields": {
+    "reason": "유상증자",
+    "newShares": 2270000.0,
+    "totalShares": 48560951.0,
+    "issuePrice": 1174000.0,
+    "newSharesPct": 4.67
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "376270",
+   "name": "에이치이엠파마",
+   "importance": 2,
+   "fields": {
+    "reason": "STOCKOPTION행사",
+    "newShares": 29100.0,
+    "totalShares": 7269847.0,
+    "issuePrice": 5000.0,
+    "newSharesPct": 0.4
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "397030",
+   "name": "에이프릴바이오",
+   "importance": 2,
+   "fields": {
+    "reason": "STOCKOPTION행사",
+    "newShares": 10000.0,
+    "totalShares": 27568782.0,
+    "issuePrice": 3020.0,
+    "newSharesPct": 0.04
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "445680",
+   "name": "큐리옥스바이오시스템즈",
+   "importance": 2,
+   "fields": {
+    "reason": "STOCKOPTION행사",
+    "newShares": 7490.0,
+    "totalShares": 17244781.0,
+    "issuePrice": 22711.0,
+    "newSharesPct": 0.04
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "495910",
+   "name": "이에스티",
+   "importance": 2,
+   "fields": {
+    "reason": "STOCKOPTION행사",
+    "newShares": 122000.0,
+    "totalShares": 14270200.0,
+    "issuePrice": 3650.0,
+    "newSharesPct": 0.85
+   }
+  },
+  {
+   "date": "2026-11-30",
    "kind": "record",
    "milestoneLabel": "기준일",
    "type": "merger",
@@ -2067,6 +1832,74 @@
     "survivorName": "로젠",
     "newShares": 0.0,
     "totalShares": 0.0
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "205500",
+   "name": "원",
+   "importance": 1,
+   "fields": {
+    "reason": "상호변경",
+    "newShares": 85911535.0,
+    "totalShares": 85911535.0,
+    "issuePrice": 500.0,
+    "newSharesPct": 100.0
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "002320",
+   "name": "한진",
+   "importance": 2,
+   "fields": {
+    "reason": "국내CB행사",
+    "newShares": 172168.0,
+    "totalShares": 15414548.0,
+    "issuePrice": 16690.0,
+    "newSharesPct": 1.12
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "119830",
+   "name": "아이텍",
+   "importance": 2,
+   "fields": {
+    "reason": "국내CB행사",
+    "newShares": 208148.0,
+    "totalShares": 26746684.0,
+    "issuePrice": 5765.0,
+    "newSharesPct": 0.78
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "listing",
+   "milestoneLabel": "추가 상장",
+   "type": "listing",
+   "typeLabel": "상장정보",
+   "code": "440110",
+   "name": "파두",
+   "importance": 2,
+   "fields": {
+    "reason": "STOCKOPTION행사",
+    "newShares": 26450.0,
+    "totalShares": 50063677.0,
+    "issuePrice": 20452.0,
+    "newSharesPct": 0.05
    }
   },
   {
@@ -2105,17 +1938,57 @@
   },
   {
    "date": "2026-12-03",
-   "kind": "listing",
-   "milestoneLabel": "신규 상장",
-   "type": "ipo",
-   "typeLabel": "공모주청약",
-   "code": "0231Y0",
-   "name": "신영해피투모로우제12호기업인수목적",
-   "importance": 1,
+   "kind": "ex",
+   "milestoneLabel": "배당락(추정)",
+   "type": "dividend",
+   "typeLabel": "배당",
+   "code": "084110",
+   "name": "휴온스글로벌",
+   "importance": 2,
    "fields": {
-    "offerPrice": 2000.0,
-    "leadManager": "신영증권"
-   }
+    "cashDps": 200.0,
+    "faceDivPct": 40.0,
+    "stockDivPct": 0.0,
+    "kind": "분기",
+    "faceValue": 500.0
+   },
+   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "ex",
+   "milestoneLabel": "배당락(추정)",
+   "type": "dividend",
+   "typeLabel": "배당",
+   "code": "200670",
+   "name": "휴메딕스",
+   "importance": 2,
+   "fields": {
+    "cashDps": 200.0,
+    "faceDivPct": 40.0,
+    "stockDivPct": 0.0,
+    "kind": "분기",
+    "faceValue": 500.0
+   },
+   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "ex",
+   "milestoneLabel": "배당락(추정)",
+   "type": "dividend",
+   "typeLabel": "배당",
+   "code": "243070",
+   "name": "휴온스",
+   "importance": 2,
+   "fields": {
+    "cashDps": 200.0,
+    "faceDivPct": 40.0,
+    "stockDivPct": 0.0,
+    "kind": "분기",
+    "faceValue": 500.0
+   },
+   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
   },
   {
    "date": "2026-12-04",
@@ -2266,24 +2139,6 @@
   },
   {
    "date": "2026-12-08",
-   "kind": "pay",
-   "milestoneLabel": "배당금 지급",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "095570",
-   "name": "에이제이네트웍스",
-   "importance": 1,
-   "fields": {
-    "cashDps": 95.0,
-    "faceDivPct": 9.5,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 1000.0,
-    "highDividend": "Y"
-   }
-  },
-  {
-   "date": "2026-12-08",
    "kind": "record",
    "milestoneLabel": "기준일",
    "type": "purreq",
@@ -2336,78 +2191,6 @@
    "importance": 2,
    "fields": {
     "buyReqPrice": 2160.0
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "pay",
-   "milestoneLabel": "배당금 지급",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "000150",
-   "name": "두산",
-   "importance": 1,
-   "fields": {
-    "cashDps": 1000.0,
-    "faceDivPct": 20.0,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 5000.0,
-    "highDividend": "Y"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "pay",
-   "milestoneLabel": "배당금 지급",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "000155",
-   "name": "두산1우",
-   "importance": 1,
-   "fields": {
-    "cashDps": 1000.0,
-    "faceDivPct": 20.0,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 5000.0,
-    "highDividend": "Y"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "pay",
-   "milestoneLabel": "배당금 지급",
-   "type": "dividend",
-   "typeLabel": "배당",
-   "code": "000157",
-   "name": "두산2우",
-   "importance": 1,
-   "fields": {
-    "cashDps": 1000.0,
-    "faceDivPct": 20.0,
-    "stockDivPct": 0.0,
-    "kind": "분기",
-    "faceValue": 5000.0,
-    "highDividend": "Y"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "kind": "ex",
-   "milestoneLabel": "권리락",
-   "type": "paidin",
-   "typeLabel": "유상증자",
-   "code": "038880",
-   "name": "아이에이",
-   "importance": 3,
-   "fields": {
-    "issuePrice": 0.0,
-    "discountPct": 0.0,
-    "newShares": 3700000.0,
-    "totalShares": 7514423.0,
-    "allotRate": 50.76,
-    "newSharesPct": 49.24
    }
   },
   {
@@ -2508,6 +2291,24 @@
   },
   {
    "date": "2026-12-11",
+   "kind": "listing",
+   "milestoneLabel": "신주 상장",
+   "type": "paidin",
+   "typeLabel": "유상증자",
+   "code": "009730",
+   "name": "이렘",
+   "importance": 3,
+   "fields": {
+    "issuePrice": 1060.0,
+    "discountPct": 0.0,
+    "newShares": 4594536.0,
+    "totalShares": 8065537.0,
+    "allotRate": 59.56,
+    "newSharesPct": 56.97
+   }
+  },
+  {
+   "date": "2026-12-11",
    "kind": "release",
    "milestoneLabel": "보호예수 해제",
    "type": "deposit",
@@ -2556,6 +2357,21 @@
     "totalShares": 28143174.0,
     "allotRate": 21.57,
     "newSharesPct": 23.38
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "listing",
+   "milestoneLabel": "재상장",
+   "type": "capdcrs",
+   "typeLabel": "자본감소",
+   "code": "293580",
+   "name": "나우아이비캐피탈",
+   "importance": 3,
+   "fields": {
+    "reduceType": "무상감자",
+    "reduceRate": "0.25",
+    "method": "곱하기"
    }
   },
   {
@@ -2635,6 +2451,23 @@
     "pctOfTotal": 73.16,
     "depositFrom": "2026-06-12",
     "releaseDate": "2026-12-12"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "release",
+   "milestoneLabel": "보호예수 해제",
+   "type": "deposit",
+   "typeLabel": "보호예수",
+   "code": "471820",
+   "name": "셀로맥스사이언스",
+   "importance": 3,
+   "fields": {
+    "shares": 7875000.0,
+    "reason": "-",
+    "pctOfTotal": 67.63,
+    "depositFrom": "2024-12-13",
+    "releaseDate": "2026-12-13"
    }
   },
   {
@@ -2966,6 +2799,24 @@
   {
    "date": "2026-12-17",
    "kind": "ex",
+   "milestoneLabel": "배당락(추정)",
+   "type": "dividend",
+   "typeLabel": "배당",
+   "code": "000120",
+   "name": "씨제이대한통운",
+   "importance": 2,
+   "fields": {
+    "cashDps": 0.0,
+    "faceDivPct": 0.0,
+    "stockDivPct": 0.0,
+    "kind": "분기",
+    "faceValue": 5000.0
+   },
+   "note": "기준일 전 영업일 — 공휴일 미반영 추정"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "ex",
    "milestoneLabel": "권리락",
    "type": "bonus",
    "typeLabel": "무상증자",
@@ -3076,6 +2927,45 @@
    "fields": {
     "buyReqPrice": 18313.0
    }
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "pay",
+   "milestoneLabel": "배당금 지급",
+   "type": "dividend",
+   "typeLabel": "배당",
+   "code": "017670",
+   "name": "SK텔레콤",
+   "importance": 1,
+   "fields": {
+    "cashDps": 830.0,
+    "faceDivPct": 830.0,
+    "stockDivPct": 0.0,
+    "kind": "분기",
+    "faceValue": 100.0
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "record",
+   "milestoneLabel": "기준일",
+   "type": "purreq",
+   "typeLabel": "주식매수청구",
+   "code": "034730",
+   "name": "SK",
+   "importance": 1,
+   "fields": {}
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "record",
+   "milestoneLabel": "기준일",
+   "type": "purreq",
+   "typeLabel": "주식매수청구",
+   "code": "03473K",
+   "name": "SK1우",
+   "importance": 1,
+   "fields": {}
   },
   {
    "date": "2026-12-17",
@@ -3242,6 +3132,40 @@
    }
   },
   {
+   "date": "2026-12-19",
+   "kind": "release",
+   "milestoneLabel": "보호예수 해제",
+   "type": "deposit",
+   "typeLabel": "보호예수",
+   "code": "398120",
+   "name": "에스지헬스케어",
+   "importance": 3,
+   "fields": {
+    "shares": 3532500.0,
+    "reason": "-",
+    "pctOfTotal": 31.89,
+    "depositFrom": "2024-12-19",
+    "releaseDate": "2026-12-19"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "release",
+   "milestoneLabel": "보호예수 해제",
+   "type": "deposit",
+   "typeLabel": "보호예수",
+   "code": "476060",
+   "name": "온코닉테라퓨틱스",
+   "importance": 3,
+   "fields": {
+    "shares": 15000000.0,
+    "reason": "최대주주",
+    "pctOfTotal": 33.74,
+    "depositFrom": "2024-12-19",
+    "releaseDate": "2026-12-19"
+   }
+  },
+  {
    "date": "2026-12-20",
    "kind": "release",
    "milestoneLabel": "보호예수 해제",
@@ -3307,21 +3231,6 @@
    "name": "에이프로",
    "importance": 2,
    "fields": {}
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "007540",
-   "name": "샘표(주)",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "합병승인",
-    "agendaCount": 1
-   }
   },
   {
    "date": "2026-12-21",
@@ -3415,66 +3324,6 @@
   },
   {
    "date": "2026-12-22",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "025440",
-   "name": "(주)디에이치오토웨어",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "사내이사 선임",
-    "agendaCount": 1
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "091440",
-   "name": "(주)한울소재과학",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "정관변경",
-    "agendaCount": 1
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "130660",
-   "name": "한전산업개발(주)",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "비상임이사 선임",
-    "agendaCount": 1
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "kind": "record",
-   "milestoneLabel": "기준일",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "189690",
-   "name": "(주)포시에스",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "정관변경 · 자기주식보유처분계획 승인의 건",
-    "agendaCount": 2
-   }
-  },
-  {
-   "date": "2026-12-22",
    "kind": "meeting",
    "milestoneLabel": "주총",
    "type": "purreq",
@@ -3530,6 +3379,36 @@
    "name": "대한광통신",
    "importance": 2,
    "fields": {}
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "record",
+   "milestoneLabel": "기준일",
+   "type": "meeting",
+   "typeLabel": "주주총회",
+   "code": "123840",
+   "name": "(주)뉴온",
+   "importance": 1,
+   "fields": {
+    "reason": "임시총회",
+    "agenda": "정관변경 · 액면변경",
+    "agendaCount": 2
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "record",
+   "milestoneLabel": "기준일",
+   "type": "meeting",
+   "typeLabel": "주주총회",
+   "code": "271830",
+   "name": "팸텍(주)",
+   "importance": 1,
+   "fields": {
+    "reason": "임시총회",
+    "agenda": "액면변경",
+    "agendaCount": 1
+   }
   },
   {
    "date": "2026-12-23",
@@ -3792,9 +3671,9 @@
    "name": "빅웨이브로보틱스",
    "importance": 2,
    "fields": {
-    "shares": 48000.0,
-    "reason": "-",
-    "pctOfTotal": 0.4674,
+    "shares": 53113.0,
+    "reason": "최대주주",
+    "pctOfTotal": 0.5171,
     "depositFrom": "2026-09-29",
     "releaseDate": "2026-12-29"
    }
@@ -3861,7 +3740,7 @@
    "importance": 1,
    "fields": {
     "reason": "임시총회",
-    "agenda": "정관변경 · 이사선임",
+    "agenda": "이사선임 · 정관변경",
     "agendaCount": 2
    }
   },
@@ -3948,6 +3827,28 @@
     "depositFrom": "2026-09-30",
     "releaseDate": "2026-12-30"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "deadline",
+   "milestoneLabel": "반대의사 접수시한",
+   "type": "purreq",
+   "typeLabel": "주식매수청구",
+   "code": "034730",
+   "name": "SK",
+   "importance": 2,
+   "fields": {}
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "deadline",
+   "milestoneLabel": "반대의사 접수시한",
+   "type": "purreq",
+   "typeLabel": "주식매수청구",
+   "code": "03473K",
+   "name": "SK1우",
+   "importance": 2,
+   "fields": {}
   },
   {
    "date": "2026-12-30",
@@ -4134,14 +4035,14 @@
    "milestoneLabel": "보호예수 해제",
    "type": "deposit",
    "typeLabel": "보호예수",
-   "code": "468670",
-   "name": "브릴스",
-   "importance": 3,
+   "code": "0039P0",
+   "name": "매드업",
+   "importance": 2,
    "fields": {
-    "shares": 1420784.0,
-    "reason": "최대주주",
-    "pctOfTotal": 12.5,
-    "depositFrom": "2026-10-01",
+    "shares": 30000.0,
+    "reason": "-",
+    "pctOfTotal": 0.1591,
+    "depositFrom": "2026-11-27",
     "releaseDate": "2027-01-01"
    }
   },
@@ -4151,14 +4052,14 @@
    "milestoneLabel": "보호예수 해제",
    "type": "deposit",
    "typeLabel": "보호예수",
-   "code": "0039P0",
-   "name": "매드업",
+   "code": "468670",
+   "name": "브릴스",
    "importance": 2,
    "fields": {
-    "shares": 30000.0,
+    "shares": 36000.0,
     "reason": "-",
-    "pctOfTotal": 0.1591,
-    "depositFrom": "2026-11-27",
+    "pctOfTotal": 0.3168,
+    "depositFrom": "2026-10-01",
     "releaseDate": "2027-01-01"
    }
   },
@@ -4241,6 +4142,22 @@
    "importance": 2,
    "fields": {
     "buyReqPrice": 10488.0
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "kind": "ex",
+   "milestoneLabel": "권리락",
+   "type": "bonus",
+   "typeLabel": "무상증자",
+   "code": "288180",
+   "name": "케이피항공산업",
+   "importance": 2,
+   "fields": {
+    "newShares": 7359406.0,
+    "totalShares": 7393262.0,
+    "allotRate": 100.0,
+    "newSharesPct": 99.54
    }
   },
   {
@@ -4401,36 +4318,6 @@
    }
   },
   {
-   "date": "2027-01-14",
-   "kind": "meeting",
-   "milestoneLabel": "주주총회",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "025440",
-   "name": "(주)디에이치오토웨어",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "사내이사 선임",
-    "agendaCount": 1
-   }
-  },
-  {
-   "date": "2027-01-14",
-   "kind": "meeting",
-   "milestoneLabel": "주주총회",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "189690",
-   "name": "(주)포시에스",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "정관변경 · 자기주식보유처분계획 승인의 건",
-    "agendaCount": 2
-   }
-  },
-  {
    "date": "2027-01-15",
    "kind": "release",
    "milestoneLabel": "보호예수 해제",
@@ -4453,12 +4340,12 @@
    "milestoneLabel": "주주총회",
    "type": "meeting",
    "typeLabel": "주주총회",
-   "code": "091440",
-   "name": "(주)한울소재과학",
+   "code": "271830",
+   "name": "팸텍(주)",
    "importance": 1,
    "fields": {
     "reason": "임시총회",
-    "agenda": "정관변경",
+    "agenda": "액면변경",
     "agendaCount": 1
    }
   },
@@ -4494,24 +4381,6 @@
   },
   {
    "date": "2027-01-20",
-   "kind": "subscribe",
-   "milestoneLabel": "청약",
-   "type": "paidin",
-   "typeLabel": "유상증자",
-   "code": "038880",
-   "name": "아이에이",
-   "importance": 2,
-   "fields": {
-    "issuePrice": 0.0,
-    "discountPct": 0.0,
-    "newShares": 3700000.0,
-    "totalShares": 7514423.0,
-    "allotRate": 50.76,
-    "newSharesPct": 49.24
-   }
-  },
-  {
-   "date": "2027-01-20",
    "kind": "deadline",
    "milestoneLabel": "반대의사 접수시한",
    "type": "purreq",
@@ -4524,18 +4393,21 @@
    }
   },
   {
-   "date": "2027-01-20",
-   "kind": "meeting",
-   "milestoneLabel": "주주총회",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "130660",
-   "name": "한전산업개발(주)",
-   "importance": 1,
+   "date": "2027-01-21",
+   "kind": "ex",
+   "milestoneLabel": "권리락",
+   "type": "paidin",
+   "typeLabel": "유상증자",
+   "code": "038880",
+   "name": "아이에이",
+   "importance": 3,
    "fields": {
-    "reason": "임시총회",
-    "agenda": "비상임이사 선임",
-    "agendaCount": 1
+    "issuePrice": 0.0,
+    "discountPct": 0.0,
+    "newShares": 3700000.0,
+    "totalShares": 7514423.0,
+    "allotRate": 50.76,
+    "newSharesPct": 49.24
    }
   },
   {
@@ -4554,21 +4426,6 @@
     "totalShares": 28143174.0,
     "allotRate": 21.57,
     "newSharesPct": 23.38
-   }
-  },
-  {
-   "date": "2027-01-22",
-   "kind": "meeting",
-   "milestoneLabel": "주주총회",
-   "type": "meeting",
-   "typeLabel": "주주총회",
-   "code": "007540",
-   "name": "샘표(주)",
-   "importance": 1,
-   "fields": {
-    "reason": "임시총회",
-    "agenda": "합병승인",
-    "agendaCount": 1
    }
   },
   {
@@ -4597,6 +4454,21 @@
     "reason": "임시총회",
     "agenda": "이사선임",
     "agendaCount": 1
+   }
+  },
+  {
+   "date": "2027-01-22",
+   "kind": "meeting",
+   "milestoneLabel": "주주총회",
+   "type": "meeting",
+   "typeLabel": "주주총회",
+   "code": "123840",
+   "name": "(주)뉴온",
+   "importance": 1,
+   "fields": {
+    "reason": "임시총회",
+    "agenda": "정관변경 · 액면변경",
+    "agendaCount": 2
    }
   },
   {
@@ -4664,7 +4536,7 @@
    "importance": 1,
    "fields": {
     "reason": "임시총회",
-    "agenda": "정관변경 · 이사선임",
+    "agenda": "이사선임 · 정관변경",
     "agendaCount": 2
    }
   },
@@ -4819,36 +4691,53 @@
    "fields": {
     "buyReqPrice": 13000.0
    }
+  },
+  {
+   "date": "2027-03-03",
+   "kind": "subscribe",
+   "milestoneLabel": "청약",
+   "type": "paidin",
+   "typeLabel": "유상증자",
+   "code": "038880",
+   "name": "아이에이",
+   "importance": 2,
+   "fields": {
+    "issuePrice": 0.0,
+    "discountPct": 0.0,
+    "newShares": 3700000.0,
+    "totalShares": 7514423.0,
+    "allotRate": 50.76,
+    "newSharesPct": 49.24
+   }
   }
  ],
  "counts": {
-  "paidin": 18,
-  "bonus": 8,
-  "dividend": 106,
-  "purreq": 82,
+  "paidin": 17,
+  "bonus": 9,
+  "dividend": 124,
+  "purreq": 93,
   "merger": 6,
-  "revsplit": 35,
+  "revsplit": 33,
   "capdcrs": 8,
-  "listing": 31,
-  "ipo": 3,
+  "listing": 36,
+  "ipo": 4,
   "forfeit": 0,
-  "deposit": 79,
+  "deposit": 80,
   "meeting": 12
  },
  "rowCounts": {
-  "purreq": 115,
-  "paidin": 13,
-  "revsplit": 27,
-  "capdcrs": 8,
-  "dividend": 40,
-  "listing": 26,
-  "bonus": 6,
-  "ipo": 3,
-  "deposit": 53,
+  "purreq": 117,
+  "paidin": 14,
+  "revsplit": 22,
+  "capdcrs": 9,
+  "bonus": 7,
+  "listing": 30,
+  "dividend": 38,
   "merger": 6,
-  "meeting": 20
+  "deposit": 53,
+  "meeting": 14
  },
  "errors": {},
- "unlistedSkipped": 203,
+ "unlistedSkipped": 237,
  "source": "KIS ksdinfo via hub /ca"
 }
