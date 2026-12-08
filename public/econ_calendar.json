@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "asof": "2026-12-09 07:46 KST",
+ "asof": "2026-12-09 08:38 KST",
  "sources": {
   "naver": true,
   "forexfactory": true
@@ -173,9 +173,7 @@
     "diff": -3.4,
     "verdict": "below"
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "nation": "KOR",
    "name": "국내총생산(GDP) 전분기 대비",
@@ -184,12 +182,18 @@
    "period": "Q3 2026",
    "category": "GDP",
    "releaseAtKST": "2026-12-09 08:00",
+   "actual": 1.1,
    "previous": 0.6,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 0.5,
+    "verdict": "above"
+   }
   },
   {
    "nation": "KOR",
@@ -199,13 +203,21 @@
    "period": "Q3 2026",
    "category": "GDP",
    "releaseAtKST": "2026-12-09 08:00",
+   "actual": 3.5,
    "previous": 3.7,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
-  },
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -0.2,
+    "verdict": "below"
+   }
+  }
+ ],
+ "upcoming": [
   {
    "nation": "USA",
    "name": "MBA 구매지수",
