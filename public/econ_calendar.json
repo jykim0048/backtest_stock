@@ -1,97 +1,11 @@
 {
- "date": "2026-12-14",
- "asof": "2026-12-14 15:41 KST",
+ "date": "2026-12-15",
+ "asof": "2026-12-15 07:46 KST",
  "sources": {
   "naver": true,
   "forexfactory": true
  },
  "released": [
-  {
-   "nation": "USA",
-   "name": "천연가스 재고량",
-   "reutersCode": "USOILN=ECIX",
-   "importance": 1,
-   "period": "04 Dec2026",
-   "category": "EMPLOYMENT",
-   "releaseAtKST": "2026-12-11 00:30",
-   "actual": -23,
-   "previous": -24,
-   "unit": "ft3",
-   "unitScale": "B",
-   "forecast": null,
-   "forecastSource": null,
-   "source": "naver",
-   "surprise": {
-    "vs": "previous",
-    "diff": 1.0,
-    "verdict": "above"
-   }
-  },
-  {
-   "nation": "USA",
-   "name": "클리블랜드 소비자물가지수(CPI) 전월대비",
-   "reutersCode": "USCCPI=ECIX",
-   "importance": 1,
-   "period": "Nov 2026",
-   "category": "PRICE",
-   "releaseAtKST": "2026-12-11 01:00",
-   "actual": 0.3,
-   "previous": 0.3,
-   "unit": "%",
-   "unitScale": "",
-   "forecast": null,
-   "forecastSource": null,
-   "source": "naver",
-   "surprise": {
-    "vs": "previous",
-    "diff": 0.0,
-    "verdict": "inline"
-   }
-  },
-  {
-   "nation": "USA",
-   "name": "연방재정수지",
-   "reutersCode": "USGDEF=ECIX",
-   "importance": 1,
-   "period": "Nov 2026",
-   "category": "PUBLIC_FINANCE",
-   "releaseAtKST": "2026-12-11 04:00",
-   "actual": -183,
-   "previous": -404,
-   "unit": "USD",
-   "unitScale": "B",
-   "forecast": null,
-   "forecastSource": null,
-   "source": "naver",
-   "surprise": {
-    "vs": "previous",
-    "diff": 221.0,
-    "verdict": "above"
-   }
-  },
-  {
-   "nation": "KOR",
-   "name": "톰슨로이터 입소스(IPSOS) 1차 소비자지수(PCSI)",
-   "reutersCode": "KRIPSO=ECIX",
-   "importance": 1,
-   "period": "Dec 2026",
-   "category": "BSI_CSI",
-   "releaseAtKST": "2026-12-11 11:00",
-   "actual": 42.93,
-   "previous": 43,
-   "unit": "",
-   "unitScale": "",
-   "forecast": null,
-   "forecastSource": null,
-   "source": "naver",
-   "surprise": {
-    "vs": "previous",
-    "diff": -0.07,
-    "verdict": "below"
-   }
-  }
- ],
- "upcoming": [
   {
    "nation": "KOR",
    "name": "수입물가지수 전년대비",
@@ -100,12 +14,18 @@
    "period": "Nov 2026",
    "category": "PRICE",
    "releaseAtKST": "2026-12-15 06:00",
+   "actual": 6.8,
    "previous": 13.5,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -6.7,
+    "verdict": "below"
+   }
   },
   {
    "nation": "KOR",
@@ -115,13 +35,21 @@
    "period": "Nov 2026",
    "category": "BALANCE",
    "releaseAtKST": "2026-12-15 06:00",
+   "actual": 30.7,
    "previous": 36.7,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
-  },
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": -6.0,
+    "verdict": "below"
+   }
+  }
+ ],
+ "upcoming": [
   {
    "nation": "KOR",
    "name": "무역수지",
@@ -193,10 +121,10 @@
    "previous": 0.3,
    "unit": "%",
    "unitScale": "",
-   "forecast": -0.2,
+   "forecast": -0.1,
    "forecastSource": "forexfactory",
    "source": "naver",
-   "forecastText": "-0.2"
+   "forecastText": "-0.1"
   },
   {
    "nation": "USA",
@@ -1082,6 +1010,36 @@
    "releaseAtKST": "2026-12-21 22:30",
    "previous": -0.06,
    "unit": "",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "KOR",
+   "name": "생산자물가지수 전월대비",
+   "reutersCode": "KRPPI=ECIX",
+   "importance": 4,
+   "period": "Nov 2026",
+   "category": "PRICE",
+   "releaseAtKST": "2026-12-22 06:00",
+   "previous": -0.1,
+   "unit": "%",
+   "unitScale": "",
+   "forecast": null,
+   "forecastSource": null,
+   "source": "naver"
+  },
+  {
+   "nation": "KOR",
+   "name": "생산자물가지수 전년대비",
+   "reutersCode": "KRPPIY=ECIX",
+   "importance": 1,
+   "period": "Nov 2026",
+   "category": "PRICE",
+   "releaseAtKST": "2026-12-22 06:00",
+   "previous": 7.2,
+   "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
