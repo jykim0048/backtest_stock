@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "asof": "2026-12-15 07:52 KST",
+  "date": "2026-12-16",
+  "asof": "2026-12-16 07:53 KST",
   "generatedBy": "gemini-3.1-flash-lite",
   "macro": {
     "regime": "과열",
@@ -10,7 +10,7 @@
       "Materials",
       "Industrials"
     ],
-    "summary": "현재 시장은 금리와 물가가 동반 상승하는 '과열' 국면에 진입해 있습니다. 이러한 매크로 환경은 전통적인 가치주와 방어주에 유리한 조건을 형성하고 있으나, 시장 센티먼트는 'Extreme Fear' 구간에 머물러 있어 매크로 펀더멘털과 투자 심리 간의 괴리가 크게 나타나고 있습니다.",
+    "summary": "현재 시장은 금리와 물가가 동반 상승하는 '과열' 국면에 진입해 있습니다. 실업률은 4.0%로 안정적이나, VIX가 24.61로 상승하고 하이일드 스프레드가 확대되는 등 매크로 환경의 불확실성이 커지며 긴축적 금융 여건이 지속되고 있습니다.",
     "indicators": [
       {
         "name": "기준금리",
@@ -21,24 +21,24 @@
       },
       {
         "name": "10Y 국채금리",
-        "latest": 4.88,
-        "prev": 4.93,
+        "latest": 4.86,
+        "prev": 4.88,
         "unit": "%",
-        "source": "FRED, DGS10, as of 2026-12-11"
+        "source": "FRED, DGS10, as of 2026-12-14"
       },
       {
         "name": "2Y 국채금리",
-        "latest": 4.74,
-        "prev": 4.78,
+        "latest": 4.72,
+        "prev": 4.74,
         "unit": "%",
-        "source": "FRED, DGS2, as of 2026-12-11"
+        "source": "FRED, DGS2, as of 2026-12-14"
       },
       {
         "name": "장단기 스프레드",
         "latest": 0.14,
-        "prev": 0.15,
+        "prev": 0.14,
         "unit": "%p",
-        "source": "FRED, DGS10(2026-12-11) - DGS2(2026-12-11) 직접 계산"
+        "source": "FRED, DGS10(2026-12-14) - DGS2(2026-12-14) 직접 계산"
       },
       {
         "name": "CPI",
@@ -70,25 +70,25 @@
       },
       {
         "name": "VIX",
-        "latest": 23.25,
-        "prev": 26.23,
+        "latest": 24.61,
+        "prev": 23.25,
         "unit": "pt",
-        "source": "FRED, VIXCLS, as of 2026-12-11"
+        "source": "FRED, VIXCLS, as of 2026-12-14"
       },
       {
         "name": "HY 스프레드",
-        "latest": 3.8,
-        "prev": 3.76,
+        "latest": 3.85,
+        "prev": 3.8,
         "unit": "%",
-        "source": "FRED, BAMLH0A0HYM2, as of 2026-12-11"
+        "source": "FRED, BAMLH0A0HYM2, as of 2026-12-14"
       }
     ]
   },
   "sentiment": {
-    "score": 24,
+    "score": 22,
     "rating": "extreme fear",
-    "prevClose": 24.4571428571429,
-    "prevWeek": 31.2857142857143,
+    "prevClose": 23.9428571428571,
+    "prevWeek": 29.2857142857143,
     "prevMonth": 37.3714285714286,
     "components": [
       {
@@ -103,12 +103,12 @@
       },
       {
         "name": "Breadth",
-        "score": 49,
-        "rating": "neutral"
+        "score": 44,
+        "rating": "fear"
       },
       {
         "name": "Put/Call",
-        "score": 19,
+        "score": 13,
         "rating": "extreme fear"
       },
       {
@@ -128,192 +128,192 @@
       }
     ],
     "strategyHint": "Extreme Fear — 역발상: 품질 우량주 매수 기회 탐색, Defensives 확인",
-    "summary": "센티먼트 스코어 24(Extreme Fear)는 시장의 극심한 공포와 리스크 회피 심리를 반영합니다. VIX 지수가 23.25로 높은 수준을 유지하고 있어, 변동성이 큰 종목보다는 저베타(Low-Beta) 및 하방 방어력이 검증된 섹터로의 자금 쏠림 현상이 지속될 것으로 판단됩니다.",
+    "summary": "CNN Fear & Greed 지수는 22(Extreme Fear)를 기록하며 시장의 극심한 공포 심리를 반영하고 있습니다. 이는 매크로 과열 국면과 맞물려 투자자들이 위험 자산을 회피하고 저베타·방어적 성격의 섹터로 이동하는 리스크 오프(Risk-off) 흐름을 강화하고 있습니다.",
     "note": "",
-    "source": "CNN Fear & Greed Index, 2026-12-15"
+    "source": "CNN Fear & Greed Index, 2026-12-16"
   },
   "sectors": [
     {
       "etf": "XLP",
       "name": "Consumer Staples",
-      "ret1W": -3.68,
-      "ret1M": -2.21,
-      "ret3M": 7.05,
-      "ret6M": 5.59,
-      "retYTD": 16.83,
-      "vol60": 18.4,
+      "ret1W": -4.44,
+      "ret1M": -4.82,
+      "ret3M": 6.18,
+      "ret6M": 4.09,
+      "retYTD": 15.32,
+      "vol60": 18.6,
       "mdd1Y": -9.7,
-      "from52WHigh": -3.9,
-      "beta": -0.03,
-      "source": "Yahoo Finance, XLP, 2026-12-15"
+      "from52WHigh": -5.2,
+      "beta": -0.02,
+      "source": "Yahoo Finance, XLP, 2026-12-16"
     },
     {
       "etf": "XLV",
       "name": "Healthcare",
-      "ret1W": -3.74,
-      "ret1M": -5.02,
-      "ret3M": 6.81,
-      "ret6M": 17.65,
-      "retYTD": 16.14,
-      "vol60": 19.9,
+      "ret1W": -4.98,
+      "ret1M": -6.86,
+      "ret3M": 5.24,
+      "ret6M": 15.96,
+      "retYTD": 14.51,
+      "vol60": 20.1,
       "mdd1Y": -10.5,
-      "from52WHigh": -5.9,
-      "beta": 0.28,
-      "source": "Yahoo Finance, XLV, 2026-12-15"
+      "from52WHigh": -7.3,
+      "beta": 0.29,
+      "source": "Yahoo Finance, XLV, 2026-12-16"
     },
     {
       "etf": "XLY",
       "name": "Consumer Discretionary",
-      "ret1W": -1.62,
-      "ret1M": -4.18,
-      "ret3M": 4.33,
-      "ret6M": -2.24,
-      "retYTD": -1.86,
-      "vol60": 23.3,
+      "ret1W": -3.01,
+      "ret1M": -5.27,
+      "ret3M": 3.39,
+      "ret6M": -3.65,
+      "retYTD": -3.37,
+      "vol60": 23.4,
       "mdd1Y": -15.0,
-      "from52WHigh": -6.7,
-      "beta": 1.02,
-      "source": "Yahoo Finance, XLY, 2026-12-15"
-    },
-    {
-      "etf": "XLU",
-      "name": "Utilities",
-      "ret1W": -4.55,
-      "ret1M": -3.79,
-      "ret3M": 2.76,
-      "ret6M": -4.49,
-      "retYTD": -0.35,
-      "vol60": 16.1,
-      "mdd1Y": -16.1,
-      "from52WHigh": -9.8,
-      "beta": 0.15,
-      "source": "Yahoo Finance, XLU, 2026-12-15"
+      "from52WHigh": -8.2,
+      "beta": 1.03,
+      "source": "Yahoo Finance, XLY, 2026-12-16"
     },
     {
       "etf": "XLRE",
       "name": "Real Estate",
-      "ret1W": -1.47,
-      "ret1M": -1.85,
-      "ret3M": 1.94,
-      "ret6M": -1.55,
-      "retYTD": 10.42,
-      "vol60": 16.4,
+      "ret1W": -1.27,
+      "ret1M": -1.94,
+      "ret3M": 2.49,
+      "ret6M": -1.86,
+      "retYTD": 10.35,
+      "vol60": 16.2,
       "mdd1Y": -11.1,
       "from52WHigh": -4.6,
       "beta": 0.29,
-      "source": "Yahoo Finance, XLRE, 2026-12-15"
+      "source": "Yahoo Finance, XLRE, 2026-12-16"
+    },
+    {
+      "etf": "XLU",
+      "name": "Utilities",
+      "ret1W": -4.19,
+      "ret1M": -4.88,
+      "ret3M": 2.12,
+      "ret6M": -5.75,
+      "retYTD": -0.96,
+      "vol60": 16.2,
+      "mdd1Y": -16.1,
+      "from52WHigh": -10.4,
+      "beta": 0.15,
+      "source": "Yahoo Finance, XLU, 2026-12-16"
     },
     {
       "etf": "XBI",
       "name": "Biotech",
-      "ret1W": -3.53,
-      "ret1M": 3.1,
-      "ret3M": 1.21,
-      "ret6M": 14.4,
-      "retYTD": 28.41,
+      "ret1W": -1.62,
+      "ret1M": 2.96,
+      "ret3M": 0.54,
+      "ret6M": 14.65,
+      "retYTD": 27.68,
       "vol60": 37.0,
       "mdd1Y": -17.3,
-      "from52WHigh": -8.1,
+      "from52WHigh": -8.6,
       "beta": 1.08,
-      "source": "Yahoo Finance, XBI, 2026-12-15"
-    },
-    {
-      "etf": "XLB",
-      "name": "Materials",
-      "ret1W": -5.07,
-      "ret1M": -6.19,
-      "ret3M": -2.77,
-      "ret6M": -5.69,
-      "retYTD": 7.83,
-      "vol60": 21.1,
-      "mdd1Y": -12.4,
-      "from52WHigh": -8.9,
-      "beta": 0.7,
-      "source": "Yahoo Finance, XLB, 2026-12-15"
-    },
-    {
-      "etf": "XLI",
-      "name": "Industrials",
-      "ret1W": -2.85,
-      "ret1M": -4.3,
-      "ret3M": -3.71,
-      "ret6M": -8.78,
-      "retYTD": 3.46,
-      "vol60": 22.9,
-      "mdd1Y": -15.9,
-      "from52WHigh": -12.8,
-      "beta": 0.95,
-      "source": "Yahoo Finance, XLI, 2026-12-15"
+      "source": "Yahoo Finance, XBI, 2026-12-16"
     },
     {
       "etf": "XLC",
       "name": "Communication Services",
-      "ret1W": -0.96,
-      "ret1M": 1.2,
-      "ret3M": -4.23,
-      "ret6M": -2.4,
-      "retYTD": -6.04,
-      "vol60": 23.9,
+      "ret1W": -3.36,
+      "ret1M": -0.63,
+      "ret3M": -4.1,
+      "ret6M": -3.27,
+      "retYTD": -6.76,
+      "vol60": 22.5,
       "mdd1Y": -16.0,
-      "from52WHigh": -8.5,
+      "from52WHigh": -9.2,
       "beta": 0.68,
-      "source": "Yahoo Finance, XLC, 2026-12-15"
+      "source": "Yahoo Finance, XLC, 2026-12-16"
+    },
+    {
+      "etf": "XLB",
+      "name": "Materials",
+      "ret1W": -6.12,
+      "ret1M": -8.1,
+      "ret3M": -4.25,
+      "ret6M": -8.19,
+      "retYTD": 5.41,
+      "vol60": 21.6,
+      "mdd1Y": -12.4,
+      "from52WHigh": -10.9,
+      "beta": 0.7,
+      "source": "Yahoo Finance, XLB, 2026-12-16"
     },
     {
       "etf": "XLF",
       "name": "Financials",
-      "ret1W": -4.6,
-      "ret1M": -7.82,
-      "ret3M": -5.28,
-      "ret6M": 0.89,
-      "retYTD": -1.12,
-      "vol60": 18.3,
+      "ret1W": -6.32,
+      "ret1M": -10.0,
+      "ret3M": -5.24,
+      "ret6M": -2.15,
+      "retYTD": -2.68,
+      "vol60": 18.6,
       "mdd1Y": -14.8,
-      "from52WHigh": -9.4,
-      "beta": 0.58,
-      "source": "Yahoo Finance, XLF, 2026-12-15"
+      "from52WHigh": -10.8,
+      "beta": 0.59,
+      "source": "Yahoo Finance, XLF, 2026-12-16"
+    },
+    {
+      "etf": "XLI",
+      "name": "Industrials",
+      "ret1W": -4.55,
+      "ret1M": -5.68,
+      "ret3M": -5.39,
+      "ret6M": -11.03,
+      "retYTD": 1.57,
+      "vol60": 23.2,
+      "mdd1Y": -15.9,
+      "from52WHigh": -14.4,
+      "beta": 0.95,
+      "source": "Yahoo Finance, XLI, 2026-12-16"
     },
     {
       "etf": "XLE",
       "name": "Energy",
-      "ret1W": -6.74,
-      "ret1M": -9.4,
-      "ret3M": -11.08,
-      "ret6M": 6.3,
-      "retYTD": 30.2,
+      "ret1W": -9.1,
+      "ret1M": -12.32,
+      "ret3M": -10.51,
+      "ret6M": 4.25,
+      "retYTD": 27.25,
       "vol60": 26.2,
-      "mdd1Y": -16.8,
-      "from52WHigh": -16.8,
-      "beta": -0.23,
-      "source": "Yahoo Finance, XLE, 2026-12-15"
+      "mdd1Y": -18.7,
+      "from52WHigh": -18.7,
+      "beta": -0.22,
+      "source": "Yahoo Finance, XLE, 2026-12-16"
     },
     {
       "etf": "XLK",
       "name": "Technology",
-      "ret1W": -2.57,
-      "ret1M": -11.84,
-      "ret3M": -16.53,
-      "ret6M": -19.94,
-      "retYTD": 6.54,
-      "vol60": 41.7,
+      "ret1W": -4.73,
+      "ret1M": -10.74,
+      "ret3M": -17.26,
+      "ret6M": -18.28,
+      "retYTD": 5.72,
+      "vol60": 41.2,
       "mdd1Y": -26.2,
-      "from52WHigh": -24.2,
-      "beta": 1.82,
-      "source": "Yahoo Finance, XLK, 2026-12-15"
+      "from52WHigh": -24.8,
+      "beta": 1.81,
+      "source": "Yahoo Finance, XLK, 2026-12-16"
     },
     {
       "etf": "SMH",
       "name": "Semiconductors",
-      "ret1W": -1.99,
-      "ret1M": -17.31,
-      "ret3M": -23.47,
-      "ret6M": -35.89,
-      "retYTD": 11.14,
-      "vol60": 64.5,
+      "ret1W": -3.15,
+      "ret1M": -15.85,
+      "ret3M": -24.92,
+      "ret6M": -33.51,
+      "retYTD": 9.72,
+      "vol60": 63.9,
       "mdd1Y": -40.2,
-      "from52WHigh": -38.0,
-      "beta": 2.55,
-      "source": "Yahoo Finance, SMH, 2026-12-15"
+      "from52WHigh": -38.8,
+      "beta": 2.54,
+      "source": "Yahoo Finance, SMH, 2026-12-16"
     }
   ],
   "sectorScores": [
@@ -338,49 +338,49 @@
           "label": "센티먼트 정합성",
           "score": 5,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β -0.03)"
+          "note": "Fear(22) — 저베타 우위 (β -0.02)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 5,
           "max": 5,
-          "note": "SPY 대비 합성 +12.0%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 +11.3%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 4,
           "max": 5,
-          "note": "52주 고점 대비 -3.9%"
+          "note": "52주 고점 대비 -5.2%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
           "score": 5,
           "max": 5,
-          "note": "3M 가속도 +8.5%p"
+          "note": "3M 가속도 +8.3%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
           "score": 2,
           "max": 5,
-          "note": "PE 25.6 vs 중앙값 24.1 (1.06배)"
+          "note": "PE 25.2 vs 중앙값 23.4 (1.08배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
           "score": 5,
           "max": 5,
-          "note": "실현변동성 18.4% (60일 연율) · MDD -9.7% (중앙값보다 얕음)"
+          "note": "실현변동성 18.6% (60일 연율) · MDD -9.7% (중앙값보다 얕음)"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
           "score": 5,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β -0.03)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β -0.02)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -388,74 +388,6 @@
     {
       "etf": "XLV",
       "name": "Healthcare",
-      "score": 72,
-      "maxScore": 100,
-      "rawScore": 29,
-      "rawMax": 40,
-      "verdict": "OW",
-      "parts": [
-        {
-          "key": "macro",
-          "label": "매크로 적합도",
-          "score": 2,
-          "max": 5,
-          "note": "국면 선호 섹터 아님 (중립)"
-        },
-        {
-          "key": "sentiment",
-          "label": "센티먼트 정합성",
-          "score": 5,
-          "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 0.28)"
-        },
-        {
-          "key": "momentum",
-          "label": "상대 모멘텀 합성",
-          "score": 5,
-          "max": 5,
-          "note": "SPY 대비 합성 +14.2%p (1M/3M/6M)"
-        },
-        {
-          "key": "high52w",
-          "label": "52주 고점 근접",
-          "score": 4,
-          "max": 5,
-          "note": "52주 고점 대비 -5.9%"
-        },
-        {
-          "key": "accel",
-          "label": "추세 가속",
-          "score": 2,
-          "max": 5,
-          "note": "3M 가속도 -4.0%p"
-        },
-        {
-          "key": "valuation",
-          "label": "밸류에이션 매력도",
-          "score": 1,
-          "max": 5,
-          "note": "PE 30.5 vs 중앙값 24.1 (1.27배)"
-        },
-        {
-          "key": "lowvol",
-          "label": "저변동·하방 방어",
-          "score": 5,
-          "max": 5,
-          "note": "실현변동성 19.9% (60일 연율) · MDD -10.5% (중앙값보다 얕음)"
-        },
-        {
-          "key": "riskonoff",
-          "label": "리스크 온/오프 정합성",
-          "score": 5,
-          "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.28)"
-        }
-      ],
-      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
-    },
-    {
-      "etf": "XLY",
-      "name": "Consumer Discretionary",
       "score": 70,
       "maxScore": 100,
       "rawScore": 28,
@@ -472,63 +404,63 @@
         {
           "key": "sentiment",
           "label": "센티먼트 정합성",
-          "score": 3,
+          "score": 5,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 1.02)"
+          "note": "Fear(22) — 저베타 우위 (β 0.29)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 5,
           "max": 5,
-          "note": "SPY 대비 합성 +8.2%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 +13.2%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 4,
           "max": 5,
-          "note": "52주 고점 대비 -6.7%"
+          "note": "52주 고점 대비 -7.3%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
-          "score": 5,
+          "score": 1,
           "max": 5,
-          "note": "3M 가속도 +10.9%p"
+          "note": "3M 가속도 -5.5%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
-          "score": 3,
+          "score": 1,
           "max": 5,
-          "note": "PE 24.1 vs 중앙값 24.1 (1.00배)"
+          "note": "PE 30.1 vs 중앙값 23.4 (1.29배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
-          "score": 3,
+          "score": 5,
           "max": 5,
-          "note": "실현변동성 23.3% (60일 연율) · MDD -15.0% (중앙값보다 얕음)"
+          "note": "실현변동성 20.1% (60일 연율) · MDD -10.5% (중앙값보다 얕음)"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
-          "score": 3,
+          "score": 5,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 1.02)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.29)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
     },
     {
-      "etf": "XLU",
-      "name": "Utilities",
-      "score": 85,
+      "etf": "XLY",
+      "name": "Consumer Discretionary",
+      "score": 68,
       "maxScore": 100,
-      "rawScore": 34,
+      "rawScore": 27,
       "rawMax": 40,
-      "verdict": "OW",
+      "verdict": "N",
       "parts": [
         {
           "key": "macro",
@@ -540,51 +472,51 @@
         {
           "key": "sentiment",
           "label": "센티먼트 정합성",
-          "score": 5,
+          "score": 3,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 0.15)"
+          "note": "Fear(22) — 저베타 우위 (β 1.03)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 5,
           "max": 5,
-          "note": "SPY 대비 합성 +6.9%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 +7.8%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 3,
           "max": 5,
-          "note": "52주 고점 대비 -9.8%"
+          "note": "52주 고점 대비 -8.2%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
           "score": 5,
           "max": 5,
-          "note": "3M 가속도 +10.0%p"
+          "note": "3M 가속도 +10.4%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
-          "score": 5,
+          "score": 3,
           "max": 5,
-          "note": "PE 17.5 vs 중앙값 24.1 (0.73배)"
+          "note": "PE 23.8 vs 중앙값 23.4 (1.02배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
-          "score": 4,
+          "score": 3,
           "max": 5,
-          "note": "실현변동성 16.1% (60일 연율) · MDD -16.1%"
+          "note": "실현변동성 23.4% (60일 연율) · MDD -15.0% (중앙값보다 얕음)"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
-          "score": 5,
+          "score": 3,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.15)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 1.03)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -610,14 +542,14 @@
           "label": "센티먼트 정합성",
           "score": 5,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 0.29)"
+          "note": "Fear(22) — 저베타 우위 (β 0.29)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 5,
           "max": 5,
-          "note": "SPY 대비 합성 +7.7%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 +8.6%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
@@ -631,28 +563,96 @@
           "label": "추세 가속",
           "score": 4,
           "max": 5,
-          "note": "3M 가속도 +5.4%p"
+          "note": "3M 가속도 +6.8%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
           "score": 1,
           "max": 5,
-          "note": "PE 30.4 vs 중앙값 24.1 (1.26배)"
+          "note": "PE 29.1 vs 중앙값 23.4 (1.24배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
           "score": 5,
           "max": 5,
-          "note": "실현변동성 16.4% (60일 연율) · MDD -11.1% (중앙값보다 얕음)"
+          "note": "실현변동성 16.2% (60일 연율) · MDD -11.1% (중앙값보다 얕음)"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
           "score": 5,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.29)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.29)"
+        }
+      ],
+      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
+    },
+    {
+      "etf": "XLU",
+      "name": "Utilities",
+      "score": 85,
+      "maxScore": 100,
+      "rawScore": 34,
+      "rawMax": 40,
+      "verdict": "OW",
+      "parts": [
+        {
+          "key": "macro",
+          "label": "매크로 적합도",
+          "score": 2,
+          "max": 5,
+          "note": "국면 선호 섹터 아님 (중립)"
+        },
+        {
+          "key": "sentiment",
+          "label": "센티먼트 정합성",
+          "score": 5,
+          "max": 5,
+          "note": "Fear(22) — 저베타 우위 (β 0.15)"
+        },
+        {
+          "key": "momentum",
+          "label": "상대 모멘텀 합성",
+          "score": 5,
+          "max": 5,
+          "note": "SPY 대비 합성 +6.8%p (1M/3M/6M)"
+        },
+        {
+          "key": "high52w",
+          "label": "52주 고점 근접",
+          "score": 3,
+          "max": 5,
+          "note": "52주 고점 대비 -10.4%"
+        },
+        {
+          "key": "accel",
+          "label": "추세 가속",
+          "score": 5,
+          "max": 5,
+          "note": "3M 가속도 +10.0%p"
+        },
+        {
+          "key": "valuation",
+          "label": "밸류에이션 매력도",
+          "score": 5,
+          "max": 5,
+          "note": "PE 17.4 vs 중앙값 23.4 (0.74배)"
+        },
+        {
+          "key": "lowvol",
+          "label": "저변동·하방 방어",
+          "score": 4,
+          "max": 5,
+          "note": "실현변동성 16.2% (60일 연율) · MDD -16.1%"
+        },
+        {
+          "key": "riskonoff",
+          "label": "리스크 온/오프 정합성",
+          "score": 5,
+          "max": 5,
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.15)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -678,28 +678,28 @@
           "label": "센티먼트 정합성",
           "score": 3,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 1.08)"
+          "note": "Fear(22) — 저베타 우위 (β 1.08)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 5,
           "max": 5,
-          "note": "SPY 대비 합성 +12.6%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 +13.0%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 3,
           "max": 5,
-          "note": "52주 고점 대비 -8.1%"
+          "note": "52주 고점 대비 -8.6%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
           "score": 0,
           "max": 5,
-          "note": "3M 가속도 -12.0%p"
+          "note": "3M 가속도 -13.6%p"
         },
         {
           "key": "valuation",
@@ -720,143 +720,7 @@
           "label": "리스크 온/오프 정합성",
           "score": 3,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 1.08)"
-        }
-      ],
-      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
-    },
-    {
-      "etf": "XLB",
-      "name": "Materials",
-      "score": 80,
-      "maxScore": 100,
-      "rawScore": 32,
-      "rawMax": 40,
-      "verdict": "OW",
-      "parts": [
-        {
-          "key": "macro",
-          "label": "매크로 적합도",
-          "score": 5,
-          "max": 5,
-          "note": "과열 국면 선호 섹터"
-        },
-        {
-          "key": "sentiment",
-          "label": "센티먼트 정합성",
-          "score": 5,
-          "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 0.7)"
-        },
-        {
-          "key": "momentum",
-          "label": "상대 모멘텀 합성",
-          "score": 4,
-          "max": 5,
-          "note": "SPY 대비 합성 +3.2%p (1M/3M/6M)"
-        },
-        {
-          "key": "high52w",
-          "label": "52주 고점 근접",
-          "score": 3,
-          "max": 5,
-          "note": "52주 고점 대비 -8.9%"
-        },
-        {
-          "key": "accel",
-          "label": "추세 가속",
-          "score": 3,
-          "max": 5,
-          "note": "3M 가속도 +0.2%p"
-        },
-        {
-          "key": "valuation",
-          "label": "밸류에이션 매력도",
-          "score": 4,
-          "max": 5,
-          "note": "PE 22.2 vs 중앙값 24.1 (0.92배)"
-        },
-        {
-          "key": "lowvol",
-          "label": "저변동·하방 방어",
-          "score": 3,
-          "max": 5,
-          "note": "실현변동성 21.1% (60일 연율) · MDD -12.4% (중앙값보다 얕음)"
-        },
-        {
-          "key": "riskonoff",
-          "label": "리스크 온/오프 정합성",
-          "score": 5,
-          "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.7)"
-        }
-      ],
-      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
-    },
-    {
-      "etf": "XLI",
-      "name": "Industrials",
-      "score": 62,
-      "maxScore": 100,
-      "rawScore": 25,
-      "rawMax": 40,
-      "verdict": "N",
-      "parts": [
-        {
-          "key": "macro",
-          "label": "매크로 적합도",
-          "score": 5,
-          "max": 5,
-          "note": "과열 국면 선호 섹터"
-        },
-        {
-          "key": "sentiment",
-          "label": "센티먼트 정합성",
-          "score": 3,
-          "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 0.95)"
-        },
-        {
-          "key": "momentum",
-          "label": "상대 모멘텀 합성",
-          "score": 4,
-          "max": 5,
-          "note": "SPY 대비 합성 +2.5%p (1M/3M/6M)"
-        },
-        {
-          "key": "high52w",
-          "label": "52주 고점 근접",
-          "score": 3,
-          "max": 5,
-          "note": "52주 고점 대비 -12.8%"
-        },
-        {
-          "key": "accel",
-          "label": "추세 가속",
-          "score": 3,
-          "max": 5,
-          "note": "3M 가속도 +1.4%p"
-        },
-        {
-          "key": "valuation",
-          "label": "밸류에이션 매력도",
-          "score": 2,
-          "max": 5,
-          "note": "PE 25.6 vs 중앙값 24.1 (1.06배)"
-        },
-        {
-          "key": "lowvol",
-          "label": "저변동·하방 방어",
-          "score": 2,
-          "max": 5,
-          "note": "실현변동성 22.9% (60일 연율) · MDD -15.9%"
-        },
-        {
-          "key": "riskonoff",
-          "label": "리스크 온/오프 정합성",
-          "score": 3,
-          "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.95)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 1.08)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -864,74 +728,6 @@
     {
       "etf": "XLC",
       "name": "Communication Services",
-      "score": 70,
-      "maxScore": 100,
-      "rawScore": 28,
-      "rawMax": 40,
-      "verdict": "OW",
-      "parts": [
-        {
-          "key": "macro",
-          "label": "매크로 적합도",
-          "score": 2,
-          "max": 5,
-          "note": "국면 선호 섹터 아님 (중립)"
-        },
-        {
-          "key": "sentiment",
-          "label": "센티먼트 정합성",
-          "score": 5,
-          "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 0.68)"
-        },
-        {
-          "key": "momentum",
-          "label": "상대 모멘텀 합성",
-          "score": 5,
-          "max": 5,
-          "note": "SPY 대비 합성 +5.2%p (1M/3M/6M)"
-        },
-        {
-          "key": "high52w",
-          "label": "52주 고점 근접",
-          "score": 3,
-          "max": 5,
-          "note": "52주 고점 대비 -8.5%"
-        },
-        {
-          "key": "accel",
-          "label": "추세 가속",
-          "score": 1,
-          "max": 5,
-          "note": "3M 가속도 -6.1%p"
-        },
-        {
-          "key": "valuation",
-          "label": "밸류에이션 매력도",
-          "score": 5,
-          "max": 5,
-          "note": "PE 15.7 vs 중앙값 24.1 (0.65배)"
-        },
-        {
-          "key": "lowvol",
-          "label": "저변동·하방 방어",
-          "score": 2,
-          "max": 5,
-          "note": "실현변동성 23.9% (60일 연율) · MDD -16.0%"
-        },
-        {
-          "key": "riskonoff",
-          "label": "리스크 온/오프 정합성",
-          "score": 5,
-          "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.68)"
-        }
-      ],
-      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
-    },
-    {
-      "etf": "XLF",
-      "name": "Financials",
       "score": 72,
       "maxScore": 100,
       "rawScore": 29,
@@ -950,49 +746,253 @@
           "label": "센티먼트 정합성",
           "score": 5,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 0.58)"
+          "note": "Fear(22) — 저베타 우위 (β 0.68)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
-          "score": 4,
+          "score": 5,
           "max": 5,
-          "note": "SPY 대비 합성 +3.2%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 +5.3%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 3,
           "max": 5,
-          "note": "52주 고점 대비 -9.4%"
+          "note": "52주 고점 대비 -9.2%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
-          "score": 0,
+          "score": 2,
           "max": 5,
-          "note": "3M 가속도 -11.4%p"
+          "note": "3M 가속도 -4.9%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
           "score": 5,
           "max": 5,
-          "note": "PE 15.2 vs 중앙값 24.1 (0.63배)"
+          "note": "PE 17.2 vs 중앙값 23.4 (0.74배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
-          "score": 5,
+          "score": 2,
           "max": 5,
-          "note": "실현변동성 18.3% (60일 연율) · MDD -14.8% (중앙값보다 얕음)"
+          "note": "실현변동성 22.5% (60일 연율) · MDD -16.0%"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
           "score": 5,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.58)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.68)"
+        }
+      ],
+      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
+    },
+    {
+      "etf": "XLB",
+      "name": "Materials",
+      "score": 78,
+      "maxScore": 100,
+      "rawScore": 31,
+      "rawMax": 40,
+      "verdict": "OW",
+      "parts": [
+        {
+          "key": "macro",
+          "label": "매크로 적합도",
+          "score": 5,
+          "max": 5,
+          "note": "과열 국면 선호 섹터"
+        },
+        {
+          "key": "sentiment",
+          "label": "센티먼트 정합성",
+          "score": 5,
+          "max": 5,
+          "note": "Fear(22) — 저베타 우위 (β 0.7)"
+        },
+        {
+          "key": "momentum",
+          "label": "상대 모멘텀 합성",
+          "score": 4,
+          "max": 5,
+          "note": "SPY 대비 합성 +2.2%p (1M/3M/6M)"
+        },
+        {
+          "key": "high52w",
+          "label": "52주 고점 근접",
+          "score": 3,
+          "max": 5,
+          "note": "52주 고점 대비 -10.9%"
+        },
+        {
+          "key": "accel",
+          "label": "추세 가속",
+          "score": 2,
+          "max": 5,
+          "note": "3M 가속도 -0.3%p"
+        },
+        {
+          "key": "valuation",
+          "label": "밸류에이션 매력도",
+          "score": 4,
+          "max": 5,
+          "note": "PE 21.7 vs 중앙값 23.4 (0.93배)"
+        },
+        {
+          "key": "lowvol",
+          "label": "저변동·하방 방어",
+          "score": 3,
+          "max": 5,
+          "note": "실현변동성 21.6% (60일 연율) · MDD -12.4% (중앙값보다 얕음)"
+        },
+        {
+          "key": "riskonoff",
+          "label": "리스크 온/오프 정합성",
+          "score": 5,
+          "max": 5,
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.7)"
+        }
+      ],
+      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
+    },
+    {
+      "etf": "XLF",
+      "name": "Financials",
+      "score": 75,
+      "maxScore": 100,
+      "rawScore": 30,
+      "rawMax": 40,
+      "verdict": "OW",
+      "parts": [
+        {
+          "key": "macro",
+          "label": "매크로 적합도",
+          "score": 2,
+          "max": 5,
+          "note": "국면 선호 섹터 아님 (중립)"
+        },
+        {
+          "key": "sentiment",
+          "label": "센티먼트 정합성",
+          "score": 5,
+          "max": 5,
+          "note": "Fear(22) — 저베타 우위 (β 0.59)"
+        },
+        {
+          "key": "momentum",
+          "label": "상대 모멘텀 합성",
+          "score": 4,
+          "max": 5,
+          "note": "SPY 대비 합성 +2.7%p (1M/3M/6M)"
+        },
+        {
+          "key": "high52w",
+          "label": "52주 고점 근접",
+          "score": 3,
+          "max": 5,
+          "note": "52주 고점 대비 -10.8%"
+        },
+        {
+          "key": "accel",
+          "label": "추세 가속",
+          "score": 1,
+          "max": 5,
+          "note": "3M 가속도 -8.3%p"
+        },
+        {
+          "key": "valuation",
+          "label": "밸류에이션 매력도",
+          "score": 5,
+          "max": 5,
+          "note": "PE 15.0 vs 중앙값 23.4 (0.64배)"
+        },
+        {
+          "key": "lowvol",
+          "label": "저변동·하방 방어",
+          "score": 5,
+          "max": 5,
+          "note": "실현변동성 18.6% (60일 연율) · MDD -14.8% (중앙값보다 얕음)"
+        },
+        {
+          "key": "riskonoff",
+          "label": "리스크 온/오프 정합성",
+          "score": 5,
+          "max": 5,
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.59)"
+        }
+      ],
+      "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
+    },
+    {
+      "etf": "XLI",
+      "name": "Industrials",
+      "score": 60,
+      "maxScore": 100,
+      "rawScore": 24,
+      "rawMax": 40,
+      "verdict": "N",
+      "parts": [
+        {
+          "key": "macro",
+          "label": "매크로 적합도",
+          "score": 5,
+          "max": 5,
+          "note": "과열 국면 선호 섹터"
+        },
+        {
+          "key": "sentiment",
+          "label": "센티먼트 정합성",
+          "score": 3,
+          "max": 5,
+          "note": "Fear(22) — 저베타 우위 (β 0.95)"
+        },
+        {
+          "key": "momentum",
+          "label": "상대 모멘텀 합성",
+          "score": 3,
+          "max": 5,
+          "note": "SPY 대비 합성 +1.5%p (1M/3M/6M)"
+        },
+        {
+          "key": "high52w",
+          "label": "52주 고점 근접",
+          "score": 3,
+          "max": 5,
+          "note": "52주 고점 대비 -14.4%"
+        },
+        {
+          "key": "accel",
+          "label": "추세 가속",
+          "score": 3,
+          "max": 5,
+          "note": "3M 가속도 +0.2%p"
+        },
+        {
+          "key": "valuation",
+          "label": "밸류에이션 매력도",
+          "score": 2,
+          "max": 5,
+          "note": "PE 25.1 vs 중앙값 23.4 (1.07배)"
+        },
+        {
+          "key": "lowvol",
+          "label": "저변동·하방 방어",
+          "score": 2,
+          "max": 5,
+          "note": "실현변동성 23.2% (60일 연율) · MDD -15.9%"
+        },
+        {
+          "key": "riskonoff",
+          "label": "리스크 온/오프 정합성",
+          "score": 3,
+          "max": 5,
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.95)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -1018,49 +1018,49 @@
           "label": "센티먼트 정합성",
           "score": 5,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β -0.23)"
+          "note": "Fear(22) — 저베타 우위 (β -0.22)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 3,
           "max": 5,
-          "note": "SPY 대비 합성 +1.3%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 +1.1%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 2,
           "max": 5,
-          "note": "52주 고점 대비 -16.8%"
+          "note": "52주 고점 대비 -18.7%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
           "score": 0,
           "max": 5,
-          "note": "3M 가속도 -28.5%p"
+          "note": "3M 가속도 -25.3%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
           "score": 5,
           "max": 5,
-          "note": "PE 12.8 vs 중앙값 24.1 (0.53배)"
+          "note": "PE 12.6 vs 중앙값 23.4 (0.54배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
           "score": 0,
           "max": 5,
-          "note": "실현변동성 26.2% (60일 연율) · MDD -16.8%"
+          "note": "실현변동성 26.2% (60일 연율) · MDD -18.7%"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
           "score": 5,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β -0.23)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β -0.22)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -1086,49 +1086,49 @@
           "label": "센티먼트 정합성",
           "score": 1,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 1.82)"
+          "note": "Fear(22) — 저베타 우위 (β 1.81)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 1,
           "max": 5,
-          "note": "SPY 대비 합성 -8.6%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 -7.5%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 2,
           "max": 5,
-          "note": "52주 고점 대비 -24.2%"
+          "note": "52주 고점 대비 -24.8%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
           "score": 0,
           "max": 5,
-          "note": "3M 가속도 -13.1%p"
+          "note": "3M 가속도 -16.2%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
           "score": 3,
           "max": 5,
-          "note": "PE 23.6 vs 중앙값 24.1 (0.98배)"
+          "note": "PE 23.4 vs 중앙값 23.4 (1.00배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
           "score": 0,
           "max": 5,
-          "note": "실현변동성 41.7% (60일 연율) · MDD -26.2%"
+          "note": "실현변동성 41.2% (60일 연율) · MDD -26.2%"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
           "score": 1,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 1.82)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 1.81)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -1136,9 +1136,9 @@
     {
       "etf": "SMH",
       "name": "Semiconductors",
-      "score": 18,
+      "score": 22,
       "maxScore": 100,
-      "rawScore": 7,
+      "rawScore": 9,
       "rawMax": 40,
       "verdict": "UW",
       "parts": [
@@ -1154,49 +1154,49 @@
           "label": "센티먼트 정합성",
           "score": 1,
           "max": 5,
-          "note": "Fear(24) — 저베타 우위 (β 2.55)"
+          "note": "Fear(22) — 저베타 우위 (β 2.54)"
         },
         {
           "key": "momentum",
           "label": "상대 모멘텀 합성",
           "score": 0,
           "max": 5,
-          "note": "SPY 대비 합성 -17.4%p (1M/3M/6M)"
+          "note": "SPY 대비 합성 -16.4%p (1M/3M/6M)"
         },
         {
           "key": "high52w",
           "label": "52주 고점 근접",
           "score": 1,
           "max": 5,
-          "note": "52주 고점 대비 -38.0%"
+          "note": "52주 고점 대비 -38.8%"
         },
         {
           "key": "accel",
           "label": "추세 가속",
           "score": 0,
           "max": 5,
-          "note": "3M 가속도 -11.0%p"
+          "note": "3M 가속도 -16.3%p"
         },
         {
           "key": "valuation",
           "label": "밸류에이션 매력도",
-          "score": 2,
+          "score": 4,
           "max": 5,
-          "note": "PE 27.0 vs 중앙값 24.1 (1.12배)"
+          "note": "PE 22.1 vs 중앙값 23.4 (0.94배)"
         },
         {
           "key": "lowvol",
           "label": "저변동·하방 방어",
           "score": 0,
           "max": 5,
-          "note": "실현변동성 64.5% (60일 연율) · MDD -40.2%"
+          "note": "실현변동성 63.9% (60일 연율) · MDD -40.2%"
         },
         {
           "key": "riskonoff",
           "label": "리스크 온/오프 정합성",
           "score": 1,
           "max": 5,
-          "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 2.55)"
+          "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 2.54)"
         }
       ],
       "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
@@ -1206,7 +1206,7 @@
     {
       "name": "Consumer Staples",
       "etf": "XLP",
-      "rationale": "저베타 우위와 리스크 오프 환경에서의 하방 방어력이 뛰어나며, 3M 추세 가속도가 긍정적입니다.",
+      "rationale": "Extreme Fear 구간에서 저베타(-0.02)와 우수한 하방 방어력(MDD -9.7%)이 돋보이며, 상대 모멘텀 합성 점수 5점으로 시장 대비 초과 성과가 기대됩니다.",
       "recommend": "OW",
       "score": 82,
       "maxScore": 100
@@ -1214,407 +1214,112 @@
     {
       "name": "Healthcare",
       "etf": "XLV",
-      "rationale": "리스크 오프 환경에서 저베타 우위가 돋보이며, 상대 모멘텀이 SPY 대비 +14.2%p로 매우 강력합니다.",
-      "recommend": "OW",
-      "score": 72,
-      "maxScore": 100
-    },
-    {
-      "name": "Consumer Discretionary",
-      "etf": "XLY",
-      "rationale": "상대 모멘텀이 견조하고 3M 추세 가속도가 높으나, 높은 베타로 인해 리스크 관리 병행이 필요합니다.",
+      "rationale": "저베타(0.29) 특성과 리스크 오프 환경에서의 방어적 성격이 강하며, 상대 모멘텀 합성 점수 5점으로 시장 하락기에도 견조한 흐름을 보이고 있습니다.",
       "recommend": "OW",
       "score": 70,
-      "maxScore": 100
-    },
-    {
-      "name": "Utilities",
-      "etf": "XLU",
-      "rationale": "밸류에이션 매력도(PE 17.5)가 높고 저변동성 특성을 갖추어 현재의 리스크 오프 환경에 적합합니다.",
-      "recommend": "OW",
-      "score": 85,
       "maxScore": 100
     },
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "rationale": "저베타 우위와 함께 상대 모멘텀이 우수하며, 하방 방어력이 양호한 수준입니다.",
+      "rationale": "실현변동성 16.2%의 낮은 변동성과 리스크 오프 정합성 점수 5점을 바탕으로, 시장 변동성 확대 국면에서 안정적인 포트폴리오 구성이 가능합니다.",
       "recommend": "OW",
       "score": 78,
       "maxScore": 100
     },
     {
-      "name": "Materials",
-      "etf": "XLB",
-      "rationale": "과열 국면 선호 섹터로 매크로 적합도가 높으며, 밸류에이션 매력도 또한 준수합니다.",
+      "name": "Utilities",
+      "etf": "XLU",
+      "rationale": "밸류에이션 매력도(PE 17.4)가 높고 저베타(0.15)를 보유하여, 시장 공포 심리가 극에 달한 상황에서 하방 경직성을 확보하기에 적합합니다.",
       "recommend": "OW",
-      "score": 80,
+      "score": 85,
       "maxScore": 100
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "rationale": "밸류에이션 매력도(PE 15.7)가 매우 높고 상대 모멘텀이 우수하여 오버웨이트를 유지합니다.",
+      "rationale": "밸류에이션 매력도(PE 17.2)가 우수하며, 리스크 오프 정합성 점수 5점을 기록하여 시장 하락기에도 상대적으로 방어적인 포지션 유지가 가능합니다.",
       "recommend": "OW",
-      "score": 70,
+      "score": 72,
+      "maxScore": 100
+    },
+    {
+      "name": "Materials",
+      "etf": "XLB",
+      "rationale": "과열 국면 선호 섹터로서 매크로 적합도가 높고, 리스크 오프 환경에서도 저베타(0.7)를 통해 변동성을 관리하며 포트폴리오의 전략적 비중을 유지할 수 있습니다.",
+      "recommend": "OW",
+      "score": 78,
       "maxScore": 100
     },
     {
       "name": "Financials",
       "etf": "XLF",
-      "rationale": "밸류에이션 매력도가 높고 저변동성 및 하방 방어력이 우수하여 리스크 오프 환경에 대응 가능합니다.",
+      "rationale": "밸류에이션 매력도(PE 15.0)가 매우 높고 저베타(0.59)를 보유하여, 시장 하락기에도 하방 방어력이 우수하며 리스크 오프 정합성이 높습니다.",
       "recommend": "OW",
-      "score": 72,
+      "score": 75,
+      "maxScore": 100
+    },
+    {
+      "name": "Consumer Discretionary",
+      "etf": "XLY",
+      "rationale": "상대 모멘텀과 추세 가속도는 양호하나, 베타(1.03)가 시장 평균 수준으로 리스크 오프 환경에서의 방어력은 제한적입니다.",
+      "recommend": "N",
+      "score": 68,
+      "maxScore": 100
+    },
+    {
+      "name": "Biotech",
+      "etf": "XBI",
+      "rationale": "상대 모멘텀은 우수하나 높은 실현변동성(37.0%)과 베타(1.08)로 인해 Extreme Fear 구간에서는 변동성 리스크가 큽니다.",
+      "recommend": "N",
+      "score": 45,
+      "maxScore": 100
+    },
+    {
+      "name": "Industrials",
+      "etf": "XLI",
+      "rationale": "과열 국면 선호 섹터이나, 높은 변동성(23.2%)과 베타(0.95)로 인해 현재의 리스크 오프 환경에서는 방어적 매력이 낮습니다.",
+      "recommend": "N",
+      "score": 60,
+      "maxScore": 100
+    },
+    {
+      "name": "Energy",
+      "etf": "XLE",
+      "rationale": "과열 국면 선호 섹터임에도 불구하고 최근 1개월 수익률이 -12.32%로 급락하고 있으며, 추세 가속도 점수가 0점으로 모멘텀이 훼손되었습니다.",
+      "recommend": "N",
+      "score": 62,
+      "maxScore": 100
+    },
+    {
+      "name": "Technology",
+      "etf": "XLK",
+      "rationale": "높은 베타(1.81)와 실현변동성(41.2%)으로 인해 리스크 오프 환경에서 가장 취약하며, 상대 모멘텀 점수도 1점으로 하락 추세가 뚜렷합니다.",
+      "recommend": "UW",
+      "score": 25,
+      "maxScore": 100
+    },
+    {
+      "name": "Semiconductors",
+      "etf": "SMH",
+      "rationale": "베타(2.54)가 매우 높아 시장 하락 시 낙폭이 가장 크며, 상대 모멘텀과 추세 가속도 점수가 0점으로 기술적 펀더멘털이 크게 훼손되었습니다.",
+      "recommend": "UW",
+      "score": 22,
       "maxScore": 100
     }
   ],
   "themes": [
     {
-      "usTheme": "임의소비재",
-      "usSymbols": [
-        "TSLA",
-        "HD",
-        "MCD",
-        "NKE"
-      ],
-      "krTheme": "소비재·유통",
-      "rationale": "테슬라의 강세와 소비재 섹터의 견조한 흐름이 국내 유통 및 소비재 관련주의 투자 심리 개선으로 이어질 전망.",
-      "direction": "up",
-      "etf": "XLY",
-      "industryReports": [
-        {
-          "category": "게임",
-          "title": "TGA 2026 리뷰: 시프트업 신작 3종 공개",
-          "broker": "하나증권",
-          "date": "2026-12-14",
-          "url": "https://stock.naver.com/research/industry/47538",
-          "pdfUrl": "",
-          "summary": "올해의 게임은 역시나 GTA 6 더게임어워드(TGA, The Game Awards) 2026이 12월 11일(현지기준 10일) 미국 로스앤젤레스에서 개최되었다. 올해의 게임(GOTY, Game of the Year)은 예상대로 락스타게임즈의 [GTA 6]가 수상했다. [GTA 6]는 11월 19일 출시, 사전 판매량 3,250만장, 출시 첫날 판매액 37.9억달러(약 5조원)을 기록하며 글로벌 엔터테인먼트 산업의 역사를 새로 썼다. PS5/XBOX로만 기록한 수치로 PC 출시 이후 판매량은 극대화될 것으로 보인다. 메타 크리틱 스코어 99점을 기록하며 상업적 성과와 작품성까지 모두 인정받았다. 올해의 게임 외에도 최우수 연기상 등을 포함하여 8관왕을 달성했다. 작년 소규모 게임사의 첫 작품인 [클레르 옵스퀴",
-          "llmSummary": "더게임어워드 2026에서 'GTA 6'가 올해의 게임을 수상하며 기록적인 성과를 냈고, 국내 게임사 중에서는 펄어비스의 '붉은사막'이 베스트 커뮤니티 서포트상을 수상했다. '붉은사막'은 출시 후 지속적인 업데이트로 유저 평가를 개선하며 누적 판매량 700만장을 달성, 글로벌 패키지 시장에서의 경쟁력을 입증했다."
-        },
-        {
-          "category": "음식료",
-          "title": "오리온 11월 실적 Re 및 주가 반등 요건 고찰",
-          "broker": "하나증권",
-          "date": "2026-12-14",
-          "url": "https://stock.naver.com/research/industry/47531",
-          "pdfUrl": "",
-          "llmSummary": "음식료 업종은 4분기 환율 우려로 대형주 반등이 지연되고 있으나, 내년 초 미주 판가 인상 가시화 시 환율 우려 해소와 중국 공장 가동률 상승에 따른 주가 반등이 기대된다. CJ제일제당은 글로벌 사업과 바이오 이익 창출에 집중하는 경영진 인사를 단행했으며, 롯데웰푸드는 신제품 판매 호조로 주가 흐름이 양호했다."
-        },
-        {
-          "category": "게임",
-          "title": "[IBKS Daily] 인터넷/게임",
-          "broker": "IBK투자증권",
-          "date": "2026-12-14",
-          "url": "https://stock.naver.com/research/industry/47519",
-          "pdfUrl": ""
-        }
-      ],
-      "stocks": [
-        {
-          "code": "383220",
-          "name": "F&F",
-          "market": "KOSPI",
-          "per": 5.09,
-          "pbr": 1.16,
-          "roe": 25.5,
-          "revGrowth": -4.7,
-          "beta": 0.55,
-          "debtToEquity": 11.3,
-          "marketCap": 2458791444480,
-          "ret1M": 11.0,
-          "ret3M": 0.61,
-          "ret6M": -21.15,
-          "tradingValue20": 4386889680,
-          "price": 65600,
-          "from52WHigh": -26.3,
-          "analystCount": 11,
-          "targetUpside": 42.3,
-          "estPer": 5.72,
-          "industryPer": 7.81,
-          "industryChangePct": 0.94,
-          "dividendYield": 4.29,
-          "targetSource": "야후 애널리스트 11명 평균",
-          "opGrowth": -15.3,
-          "epsGrowth": -32.88,
-          "opMargin": 23.98,
-          "interestCoverage": 46.93,
-          "rel1M": 16.21,
-          "rel3M": 28.79,
-          "rel6M": 13.34,
-          "researchCount": 5,
-          "flowFrgn5": -0.087,
-          "flowFrgn20": -0.14,
-          "flowInst5": 0.247,
-          "flowInst20": 0.299,
-          "qScore": 65,
-          "qParts": {
-            "momentum": 71,
-            "valuation": 95,
-            "growth": 6,
-            "health": 96,
-            "sentiment": 100,
-            "flow": 56
-          },
-          "recentFiling": {
-            "date": "2026-12-04",
-            "title": "풍문또는보도에대한해명(미확정)              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800860"
-          },
-          "point": "높은 영업이익률(23.98%)과 퀄리티 스코어 기반의 견조한 펀더멘털 보유.",
-          "risk": "최근 주가 하락세와 EPS 성장률 둔화에 따른 단기 모멘텀 약화 가능성."
-        },
-        {
-          "code": "008770",
-          "name": "호텔신라",
-          "market": "KOSPI",
-          "per": 29.77,
-          "pbr": 1.21,
-          "roe": 4.3,
-          "revGrowth": -6.5,
-          "beta": 0.82,
-          "debtToEquity": 131.3,
-          "marketCap": 1392892051456,
-          "ret1M": 5.15,
-          "ret3M": -11.34,
-          "ret6M": -34.02,
-          "tradingValue20": 7916703245,
-          "price": 36750,
-          "from52WHigh": -47.7,
-          "analystCount": 16,
-          "targetUpside": 39.1,
-          "estPer": 15.63,
-          "industryPer": 14.68,
-          "industryChangePct": 1.79,
-          "targetSource": "야후 애널리스트 16명 평균",
-          "opGrowth": 382.36,
-          "opMargin": 5.75,
-          "interestCoverage": 4.57,
-          "rel1M": 10.36,
-          "rel3M": 16.84,
-          "rel6M": 0.47,
-          "researchCount": 6,
-          "flowFrgn5": 0.069,
-          "flowFrgn20": -0.137,
-          "flowInst5": -0.099,
-          "flowInst20": 0.317,
-          "qScore": 51,
-          "qParts": {
-            "momentum": 45,
-            "valuation": 54,
-            "growth": 54,
-            "health": 40,
-            "sentiment": 100,
-            "flow": 51
-          },
-          "recentFiling": {
-            "date": "2026-12-04",
-            "title": "최대주주등소유주식변동신고서              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800342"
-          },
-          "point": "목표가 괴리율이 높아 밸류에이션 회복 시 상승 여력이 큼.",
-          "risk": "낮은 ROE와 지속적인 외국인 수급 이탈 흐름."
-        },
-        {
-          "code": "004170",
-          "name": "신세계",
-          "market": "KOSPI",
-          "per": 9.72,
-          "pbr": 0.44,
-          "roe": 4.7,
-          "revGrowth": 1.2,
-          "beta": 1.21,
-          "debtToEquity": 72.4,
-          "marketCap": 2248910307328,
-          "ret1M": 4.0,
-          "ret3M": -32.83,
-          "ret6M": -63.62,
-          "tradingValue20": 20093065794,
-          "price": 256500,
-          "from52WHigh": -67.6,
-          "analystCount": 19,
-          "targetUpside": 68.5,
-          "estPer": 5.84,
-          "industryPer": 14.68,
-          "industryChangePct": 1.79,
-          "dividendYield": 4.17,
-          "targetSource": "야후 애널리스트 19명 평균",
-          "opGrowth": 64.72,
-          "epsGrowth": 242.23,
-          "opMargin": 9.92,
-          "interestCoverage": 3.6,
-          "rel1M": 9.21,
-          "rel3M": -4.65,
-          "rel6M": -29.13,
-          "researchCount": 8,
-          "flowFrgn5": -0.4,
-          "flowFrgn20": -0.771,
-          "flowInst5": 0.146,
-          "flowInst20": 0.658,
-          "qScore": 55,
-          "qParts": {
-            "momentum": 22,
-            "valuation": 94,
-            "growth": 74,
-            "health": 49,
-            "sentiment": 100,
-            "flow": 42
-          },
-          "recentFiling": {
-            "date": "2026-12-09",
-            "title": "영업(잠정)실적(공정공시)              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800511"
-          },
-          "point": "낮은 PBR(0.44)과 높은 EPS 성장률로 저평가 매력 부각.",
-          "risk": "52주 고점 대비 큰 폭의 하락세와 기관 수급 변동성."
-        },
-        {
-          "code": "139480",
-          "name": "이마트",
-          "market": "KOSPI",
-          "per": 15.14,
-          "pbr": 0.18,
-          "roe": -1.3,
-          "revGrowth": 1.2,
-          "beta": 0.36,
-          "debtToEquity": 68.2,
-          "marketCap": 2013049651200,
-          "ret1M": 17.14,
-          "ret3M": 0.81,
-          "ret6M": -15.72,
-          "tradingValue20": 8533913580,
-          "price": 74500,
-          "from52WHigh": -45.4,
-          "analystCount": 12,
-          "targetUpside": 18.8,
-          "estPer": null,
-          "industryPer": 14.68,
-          "industryChangePct": 1.79,
-          "dividendYield": 3.41,
-          "targetSource": "야후 애널리스트 12명 평균",
-          "dataWarnings": [
-            "추정PER 이상치(-18.91) 제외"
-          ],
-          "opGrowth": -69.59,
-          "epsGrowth": -34.47,
-          "opMargin": 0.61,
-          "interestCoverage": 0.34,
-          "rel1M": 22.35,
-          "rel3M": 28.99,
-          "rel6M": 18.77,
-          "researchCount": 7,
-          "flowFrgn5": -0.184,
-          "flowFrgn20": 0.385,
-          "flowInst5": 0.914,
-          "flowInst20": 1.089,
-          "qScore": 53,
-          "qParts": {
-            "momentum": 69,
-            "valuation": 73,
-            "growth": 7,
-            "health": 28,
-            "sentiment": 100,
-            "flow": 75
-          },
-          "recentFiling": {
-            "date": "2026-12-10",
-            "title": "[기재정정]수시공시의무관련사항(공정공시)              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800380"
-          },
-          "point": "기관의 순매수 흐름이 지속되며 하방 경직성 확보 시도 중.",
-          "risk": "낮은 영업이익률과 마이너스 ROE 등 수익성 개선 지연."
-        }
-      ],
-      "etfReturns": {
-        "ret1W": -1.62,
-        "ret1M": -4.18,
-        "ret3M": 4.33,
-        "ret6M": -2.24,
-        "retYTD": -1.86
-      },
-      "etfRank": 3,
-      "etfRankOf": 13,
-      "scorecard": {
-        "etf": "XLY",
-        "name": "Consumer Discretionary",
-        "score": 70,
-        "maxScore": 100,
-        "rawScore": 28,
-        "rawMax": 40,
-        "verdict": "OW",
-        "parts": [
-          {
-            "key": "macro",
-            "label": "매크로 적합도",
-            "score": 2,
-            "max": 5,
-            "note": "국면 선호 섹터 아님 (중립)"
-          },
-          {
-            "key": "sentiment",
-            "label": "센티먼트 정합성",
-            "score": 3,
-            "max": 5,
-            "note": "Fear(24) — 저베타 우위 (β 1.02)"
-          },
-          {
-            "key": "momentum",
-            "label": "상대 모멘텀 합성",
-            "score": 5,
-            "max": 5,
-            "note": "SPY 대비 합성 +8.2%p (1M/3M/6M)"
-          },
-          {
-            "key": "high52w",
-            "label": "52주 고점 근접",
-            "score": 4,
-            "max": 5,
-            "note": "52주 고점 대비 -6.7%"
-          },
-          {
-            "key": "accel",
-            "label": "추세 가속",
-            "score": 5,
-            "max": 5,
-            "note": "3M 가속도 +10.9%p"
-          },
-          {
-            "key": "valuation",
-            "label": "밸류에이션 매력도",
-            "score": 3,
-            "max": 5,
-            "note": "PE 24.1 vs 중앙값 24.1 (1.00배)"
-          },
-          {
-            "key": "lowvol",
-            "label": "저변동·하방 방어",
-            "score": 3,
-            "max": 5,
-            "note": "실현변동성 23.3% (60일 연율) · MDD -15.0% (중앙값보다 얕음)"
-          },
-          {
-            "key": "riskonoff",
-            "label": "리스크 온/오프 정합성",
-            "score": 3,
-            "max": 5,
-            "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 1.02)"
-          }
-        ],
-        "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
-      },
-      "summary": "미국 임의소비재 섹터의 강세 흐름이 국내 유통 및 소비재 관련주의 투자 심리 개선을 견인하고 있습니다. 내년 초 미주 판가 인상 가시화와 중국 공장 가동률 상승이 주가 반등의 핵심 동력이 될 전망입니다. 다만, 환율 변동성에 따른 대형주 반등 지연 가능성을 관전 포인트로 삼아야 합니다."
-    },
-    {
       "usTheme": "바이오",
       "usSymbols": [
-        "GILD",
         "MRNA",
-        "VRTX",
+        "GILD",
         "REGN",
-        "AMGN"
+        "AMGN",
+        "VRTX"
       ],
       "krTheme": "제약·바이오",
-      "rationale": "글로벌 제약사의 siRNA 프로그램 제휴 및 기술이전 등 바이오 섹터 내 긍정적 모멘텀이 국내 바이오 기업들의 임상 성과와 맞물려 수급을 견인함.",
+      "rationale": "글로벌 제약사의 M&A 활성화 기대감과 siRNA 프로그램 제휴 등 신약 개발 모멘텀이 국내 바이오 섹터의 차별화된 흐름을 견인할 것으로 예상됨.",
       "direction": "up",
       "etf": "XBI",
       "industryReports": [
@@ -1626,7 +1331,7 @@
           "url": "https://stock.naver.com/research/industry/47511",
           "pdfUrl": "",
           "summary": "▶ 제약/바이오 - Suzhou Ribo–Sobi, 최대 $4.4B 규모 최대 10개 siRNA 프로그램 제휴 계약 체결(12/11) 선급금 $100M. 희귀 혈액질환·신장질환·심혈관대사 질환 대상 siRNA 프로그램 제휴 최초 6개 프로그램과 추가 지정 가능한 4개 포함 - 한올바이오 美 파트너 로이반트 “‘IMVT-1402’, 2028년 말~2029년 초 첫 출시”(12/10) 그레이브스병 3상 2건 환자 모집 완료…내년 말 허가 신청 준비 기대 美 FDA와 난치성 류머티즘 관절염 임상 협의 완료…내년 상반기 3상 착수 - 디앤디파마텍, 멧세라에 비만치료제 기술이전 계약 해지 통지(12/9) 경구용 비만치료제 개발 의무 불이행 사유…해지 확정 시 기술 권리 회수 화이자는 지난 8월 오랄링크를 적용한 경구",
-          "llmSummary": "제약·바이오 업계는 siRNA 프로그램 제휴, 비만치료제 기술이전 해지, R&D 파이프라인 재편 등 활발한 변화가 이어지고 있다. 특히 미국 내 중국 바이오 투자 제한안에 대한 빅파마들의 우려와 퇴행성 뇌질환 치료를 위한 'BBB 셔틀' 기술에 대한 관심이 고조되는 가운데, 일부 기업의 임상 실패 사례도 확인되었다."
+          "llmSummary": "제약·바이오 업종에서는 글로벌 대규모 기술 제휴와 파이프라인 재편이 이어지는 한편, 일부 기업의 임상 및 기술이전 해지 등 개별 이벤트가 혼재된 모습을 보였다. 퇴행성 뇌질환 치료를 위한 BBB 셔틀 기술과 신약 개발 다각화 전략이 주목받았다."
         },
         {
           "category": "제약",
@@ -1635,7 +1340,7 @@
           "date": "2026-12-08",
           "url": "https://stock.naver.com/research/industry/47468",
           "pdfUrl": "",
-          "llmSummary": "2026년 국내 제약·바이오 업종은 고금리 기조와 반도체 중심의 수급 쏠림으로 투자심리가 위축되었다. 개별 기업의 임상 결과 및 계약 조건에 따른 변동성이 확대되며 업종 전반의 위험회피 심리가 지속되는 양상을 보였다."
+          "llmSummary": "2026년 국내 제약·바이오 업종은 금리 인하 기대 후퇴와 미래 현금흐름 할인율 부담으로 밸류에이션에 불리한 환경이 조성되었다. 반도체 중심으로 수급이 쏠리며 코스닥 바이오의 유동성이 위축되었고, 개별 기업의 임상 및 계약 성과 변동성으로 위험회피 심리가 지속됐다."
         },
         {
           "category": "제약",
@@ -1644,235 +1349,232 @@
           "date": "2026-12-07",
           "url": "https://stock.naver.com/research/industry/47424",
           "pdfUrl": "",
-          "llmSummary": "유전체 해독 비용이 100달러 아래로 하락하며 국가 단위의 대규모 유전체 데이터 확보가 가능해졌다. 영국 등 해외는 클라우드 원격 접근을 통해 연구자에게 데이터를 개방하고 있으나, 국내는 폐쇄망 내 현장 분석만 허용되어 활용도가 상대적으로 제한적이다."
+          "llmSummary": "유전체 해독 비용이 지속적으로 하락하면서 국가 단위의 대규모 유전체 데이터 축적이 본격화되고 있다. 영국 등 해외는 클라우드 원격 접근을 허용하는 반면, 국내는 폐쇄망 분석에 국한되어 활용 측면에서 아쉬움이 존재한다."
         }
       ],
       "stocks": [
         {
-          "code": "298380",
-          "name": "에이비엘바이오",
-          "market": "KOSDAQ",
-          "per": null,
-          "pbr": 21.03,
-          "roe": -50.4,
-          "revGrowth": 506.8,
-          "beta": 0.3,
-          "debtToEquity": 38.2,
-          "marketCap": 2939341766656,
-          "ret1M": 29.15,
-          "ret3M": -22.57,
-          "ret6M": -43.61,
-          "tradingValue20": 29957025752,
-          "price": 52500,
-          "from52WHigh": -79.6,
-          "analystCount": 2,
-          "targetUpside": 128.6,
-          "dataWarnings": [
-            "목표가 괴리 이상치(281.0) 제외",
-            "업종PER 이상치(-69.2) 제외",
-            "영업이익률 이상치(-227.34) 제외"
-          ],
-          "industryPer": 166.03,
-          "industryChangePct": 8.76,
-          "targetPrice": 120000,
-          "targetSource": "네이버 컨센서스",
-          "opMargin": null,
-          "interestCoverage": 0.68,
-          "rel1M": 27.52,
-          "rel3M": -7.82,
-          "rel6M": -18.0,
-          "researchCount": 1,
-          "flowFrgn5": -0.938,
-          "flowFrgn20": -2.676,
-          "flowInst5": 0.577,
-          "flowInst20": 1.066,
-          "qScore": 49,
+          "code": "068270",
+          "name": "셀트리온",
+          "market": "KOSPI",
+          "per": 38.6,
+          "pbr": 2.82,
+          "roe": 7.7,
+          "revGrowth": 53.1,
+          "beta": 0.21,
+          "debtToEquity": 21.8,
+          "marketCap": 48916884094976,
+          "ret1M": 0.23,
+          "ret3M": 20.65,
+          "ret6M": 24.28,
+          "tradingValue20": 111443563700,
+          "price": 215000,
+          "from52WHigh": -10.1,
+          "analystCount": 22,
+          "targetUpside": 33.2,
+          "estPer": 36.16,
+          "industryPer": 44.6,
+          "industryChangePct": -3.84,
+          "dividendYield": 0.32,
+          "targetSource": "야후 애널리스트 22명 평균",
+          "opGrowth": 74.27,
+          "epsGrowth": -76.41,
+          "opMargin": 33.34,
+          "interestCoverage": 19.15,
+          "rel1M": 3.24,
+          "rel3M": 47.7,
+          "rel6M": 58.19,
+          "researchCount": 8,
+          "flowFrgn5": 0.103,
+          "flowFrgn20": 0.54,
+          "flowInst5": -0.012,
+          "flowInst20": -0.024,
+          "qScore": 74,
           "qParts": {
-            "momentum": 29,
-            "valuation": 50,
-            "growth": 100,
-            "health": 29,
-            "sentiment": 25,
-            "flow": 50
-          },
-          "recentFiling": {
-            "date": "2026-12-11",
-            "title": "주주명부폐쇄기간또는기준일설정              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901335"
-          },
-          "point": "높은 매출 성장률과 기술이전 기대감으로 인한 높은 목표가 괴리율.",
-          "risk": "마이너스 ROE와 높은 변동성, 외국인 수급 이탈."
-        },
-        {
-          "code": "214150",
-          "name": "클래시스",
-          "market": "KOSDAQ",
-          "per": 15.82,
-          "pbr": 3.16,
-          "roe": 19.9,
-          "revGrowth": 0.0,
-          "beta": 0.63,
-          "debtToEquity": 25.2,
-          "marketCap": 1734843957248,
-          "ret1M": 11.76,
-          "ret3M": -14.19,
-          "ret6M": -43.22,
-          "tradingValue20": 8778537745,
-          "price": 26600,
-          "from52WHigh": -65.7,
-          "analystCount": 19,
-          "targetUpside": 57.9,
-          "estPer": 18.08,
-          "industryPer": 166.03,
-          "industryChangePct": 5.03,
-          "dividendYield": 4.55,
-          "targetSource": "야후 애널리스트 19명 평균",
-          "dataWarnings": [
-            "업종PER 이상치(-22.43) 제외"
-          ],
-          "opGrowth": -28.22,
-          "epsGrowth": -80.89,
-          "opMargin": 32.52,
-          "interestCoverage": 8.76,
-          "rel1M": 10.13,
-          "rel3M": 0.56,
-          "rel6M": -17.61,
-          "researchCount": 7,
-          "flowFrgn5": -0.412,
-          "flowFrgn20": -0.413,
-          "flowInst5": 0.244,
-          "flowInst20": 0.566,
-          "qScore": 47,
-          "qParts": {
-            "momentum": 25,
-            "valuation": 83,
-            "growth": 7,
-            "health": 87,
+            "momentum": 82,
+            "valuation": 59,
+            "growth": 67,
+            "health": 83,
             "sentiment": 100,
-            "flow": 48
+            "flow": 59
           },
           "recentFiling": {
-            "date": "2026-12-10",
-            "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900324"
+            "date": "2026-12-14",
+            "title": "풍문또는보도에대한해명(미확정)              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800501"
           },
-          "point": "높은 영업이익률(32.52%)과 안정적인 수익 구조 보유.",
-          "risk": "EPS 성장률 급락과 52주 고점 대비 큰 폭의 조정."
+          "point": "33.34%의 높은 영업이익률과 74점의 퀄리티 스코어를 보유하여 안정적인 펀더멘털을 갖춤.",
+          "risk": "EPS 성장률이 -76.41%로 급감하여 단기 실적 모멘텀 둔화 우려가 존재함."
         },
         {
           "code": "141080",
           "name": "리가켐바이오",
           "market": "KOSDAQ",
           "per": null,
-          "pbr": 3.29,
+          "pbr": 3.41,
           "roe": -31.4,
           "revGrowth": -64.9,
           "beta": 0.6,
           "debtToEquity": 3.7,
-          "marketCap": 2738030379008,
-          "ret1M": 11.25,
-          "ret3M": -21.0,
-          "ret6M": -48.66,
-          "tradingValue20": 19532186070,
-          "price": 69200,
-          "from52WHigh": -69.2,
+          "marketCap": 2864644358144,
+          "ret1M": 30.69,
+          "ret3M": -15.02,
+          "ret6M": -43.96,
+          "tradingValue20": 21263168570,
+          "price": 72400,
+          "from52WHigh": -67.8,
           "analystCount": 5,
-          "targetUpside": 135.5,
-          "industryPer": 42.63,
-          "industryChangePct": 4.43,
+          "targetUpside": 125.1,
+          "industryPer": 44.6,
+          "industryChangePct": -3.84,
           "targetSource": "야후 애널리스트 5명 평균",
           "opMargin": null,
           "dataWarnings": [
             "영업이익률 이상치(-347.06) 제외"
           ],
-          "rel1M": 9.62,
-          "rel3M": -6.25,
-          "rel6M": -23.05,
+          "rel1M": 25.76,
+          "rel3M": -2.74,
+          "rel6M": -17.6,
           "researchCount": 2,
-          "flowFrgn5": 0.196,
-          "flowFrgn20": -0.498,
-          "flowInst5": 0.03,
-          "flowInst20": 0.516,
-          "qScore": 36,
+          "flowFrgn5": -0.257,
+          "flowFrgn20": -1.126,
+          "flowInst5": 0.224,
+          "flowInst20": 1.001,
+          "qScore": 39,
           "qParts": {
-            "momentum": 21,
+            "momentum": 33,
             "valuation": 81,
             "growth": 0,
             "health": 49,
             "sentiment": 50,
-            "flow": 56
+            "flow": 49
           },
           "recentFiling": {
             "date": "2026-12-11",
             "title": "대표이사변경              ",
             "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900854"
           },
-          "point": "기술이전 모멘텀과 높은 목표가 괴리율로 인한 반등 기대감.",
-          "risk": "지속적인 적자 구조와 대표이사 변경 등 경영 불확실성."
+          "point": "목표가 괴리율이 125.1%로 매우 높아 향후 기술적 반등 시 높은 수익 잠재력을 보유함.",
+          "risk": "ROE가 -31.4%로 마이너스이며, 52주 고점 대비 -67.8% 하락하여 추세적 약세가 지속 중임."
         },
         {
-          "code": "196170",
-          "name": "알테오젠",
+          "code": "145020",
+          "name": "휴젤",
           "market": "KOSDAQ",
-          "per": 60.65,
-          "pbr": 23.7,
-          "roe": 37.7,
-          "revGrowth": 144.4,
-          "beta": 1.06,
-          "debtToEquity": 1.0,
-          "marketCap": 12714036428800,
-          "ret1M": 3.8,
-          "ret3M": -33.97,
-          "ret6M": -31.48,
-          "tradingValue20": 84576193270,
-          "price": 182900,
-          "from52WHigh": -55.1,
-          "analystCount": 8,
-          "targetUpside": 84.5,
-          "estPer": 46.66,
-          "industryPer": 166.03,
-          "industryChangePct": 8.76,
-          "dividendYield": 0.17,
-          "targetSource": "야후 애널리스트 8명 평균",
+          "per": 20.63,
+          "pbr": 2.14,
+          "roe": 12.7,
+          "revGrowth": -7.9,
+          "beta": 0.46,
+          "debtToEquity": 2.3,
+          "marketCap": 2302016225280,
+          "ret1M": 8.63,
+          "ret3M": -9.52,
+          "ret6M": -14.52,
+          "tradingValue20": 9392388650,
+          "price": 209000,
+          "from52WHigh": -32.3,
+          "analystCount": 18,
+          "targetUpside": 34.8,
+          "estPer": 19.92,
+          "industryPer": 161.59,
+          "industryChangePct": 0.79,
+          "targetSource": "야후 애널리스트 18명 평균",
           "dataWarnings": [
-            "업종PER 이상치(-69.2) 제외"
+            "업종PER 이상치(-74.89) 제외"
           ],
-          "opGrowth": 195.81,
-          "epsGrowth": 92.0,
-          "opMargin": 65.86,
-          "interestCoverage": 19.61,
-          "rel1M": 2.17,
-          "rel3M": -19.22,
-          "rel6M": -5.87,
-          "researchCount": 8,
-          "flowFrgn5": 0.338,
-          "flowFrgn20": 0.846,
-          "flowInst5": -0.216,
-          "flowInst20": -0.331,
-          "qScore": 61,
+          "opGrowth": -61.83,
+          "epsGrowth": -91.0,
+          "opMargin": 18.55,
+          "interestCoverage": 130.17,
+          "rel1M": 3.7,
+          "rel3M": 2.76,
+          "rel6M": 11.84,
+          "researchCount": 7,
+          "flowFrgn5": 0.144,
+          "flowFrgn20": -0.058,
+          "flowInst5": 0.064,
+          "flowInst20": 0.642,
+          "qScore": 53,
           "qParts": {
-            "momentum": 16,
-            "valuation": 50,
-            "growth": 100,
-            "health": 100,
+            "momentum": 45,
+            "valuation": 81,
+            "growth": 1,
+            "health": 87,
             "sentiment": 100,
-            "flow": 59
+            "flow": 62
           },
           "recentFiling": {
-            "date": "2026-12-08",
-            "title": "[첨부정정]증권신고서(합병)",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014"
+            "date": "2026-11-30",
+            "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001729"
           },
-          "point": "높은 영업이익률(65.86%)과 퀄리티 스코어(61)로 입증된 우량한 펀더멘털.",
-          "risk": "높은 PBR과 기관 수급의 변동성."
+          "point": "12.7%의 ROE와 18.55%의 영업이익률을 기록하며 상대적으로 안정적인 수익성을 유지함.",
+          "risk": "EPS 성장률이 -91.0%로 매우 낮아 이익 성장성 측면에서 경계가 필요함."
+        },
+        {
+          "code": "214150",
+          "name": "클래시스",
+          "market": "KOSDAQ",
+          "per": 15.5,
+          "pbr": 3.1,
+          "roe": 19.9,
+          "revGrowth": 0.0,
+          "beta": 0.63,
+          "debtToEquity": 25.2,
+          "marketCap": 1695712149504,
+          "ret1M": 10.64,
+          "ret3M": -18.88,
+          "ret6M": -40.84,
+          "tradingValue20": 9071859257,
+          "price": 26000,
+          "from52WHigh": -66.5,
+          "analystCount": 19,
+          "targetUpside": 61.5,
+          "estPer": 17.71,
+          "industryPer": 161.59,
+          "industryChangePct": -0.18,
+          "dividendYield": 3.76,
+          "targetSource": "야후 애널리스트 19명 평균",
+          "dataWarnings": [
+            "업종PER 이상치(-23.53) 제외"
+          ],
+          "opGrowth": -28.22,
+          "epsGrowth": -80.89,
+          "opMargin": 32.52,
+          "interestCoverage": 8.76,
+          "rel1M": 5.71,
+          "rel3M": -6.6,
+          "rel6M": -14.48,
+          "researchCount": 7,
+          "flowFrgn5": -0.539,
+          "flowFrgn20": -0.511,
+          "flowInst5": 0.377,
+          "flowInst20": 0.605,
+          "qScore": 45,
+          "qParts": {
+            "momentum": 19,
+            "valuation": 84,
+            "growth": 7,
+            "health": 87,
+            "sentiment": 100,
+            "flow": 48
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "주주명부폐쇄기간또는기준일설정              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901291"
+          },
+          "point": "19.9%의 높은 ROE와 32.52%의 영업이익률을 기록하며 우수한 자본 효율성을 보여줌.",
+          "risk": "52주 고점 대비 -66.5% 하락하여 기술적 반등을 위한 모멘텀 회복이 시급함."
         }
       ],
       "etfReturns": {
-        "ret1W": -3.53,
-        "ret1M": 3.1,
-        "ret3M": 1.21,
-        "ret6M": 14.4,
-        "retYTD": 28.41
+        "ret1W": -1.62,
+        "ret1M": 2.96,
+        "ret3M": 0.54,
+        "ret6M": 14.65,
+        "retYTD": 27.68
       },
       "etfRank": 6,
       "etfRankOf": 13,
@@ -1897,28 +1599,28 @@
             "label": "센티먼트 정합성",
             "score": 3,
             "max": 5,
-            "note": "Fear(24) — 저베타 우위 (β 1.08)"
+            "note": "Fear(22) — 저베타 우위 (β 1.08)"
           },
           {
             "key": "momentum",
             "label": "상대 모멘텀 합성",
             "score": 5,
             "max": 5,
-            "note": "SPY 대비 합성 +12.6%p (1M/3M/6M)"
+            "note": "SPY 대비 합성 +13.0%p (1M/3M/6M)"
           },
           {
             "key": "high52w",
             "label": "52주 고점 근접",
             "score": 3,
             "max": 5,
-            "note": "52주 고점 대비 -8.1%"
+            "note": "52주 고점 대비 -8.6%"
           },
           {
             "key": "accel",
             "label": "추세 가속",
             "score": 0,
             "max": 5,
-            "note": "3M 가속도 -12.0%p"
+            "note": "3M 가속도 -13.6%p"
           },
           {
             "key": "valuation",
@@ -1939,696 +1641,45 @@
             "label": "리스크 온/오프 정합성",
             "score": 3,
             "max": 5,
-            "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 1.08)"
+            "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 1.08)"
           }
         ],
         "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
       },
-      "summary": "글로벌 제약사의 siRNA 프로그램 제휴 등 바이오 섹터 내 긍정적 모멘텀이 국내 기업들의 임상 성과와 맞물려 수급을 견인하고 있습니다. R&D 파이프라인 재편과 기술이전 성과가 주가 차별화의 핵심입니다. 다만, 고금리 기조 속에서 개별 기업의 임상 결과에 따른 변동성 확대에 유의해야 합니다."
-    },
-    {
-      "usTheme": "헬스케어",
-      "usSymbols": [
-        "ABBV",
-        "LLY",
-        "UNH",
-        "PFE",
-        "JNJ"
-      ],
-      "krTheme": "헬스케어",
-      "rationale": "국내 제약·바이오 기업들의 기술 수출 및 임상 가시화가 이어지며 헬스케어 섹터 전반의 밸류에이션 재평가 기대감이 지속됨.",
-      "direction": "up",
-      "etf": "XLV",
-      "industryReports": [
-        {
-          "category": "제약",
-          "title": "Kiwoom Healthcare 종합정리 (12/07)",
-          "broker": "키움증권",
-          "date": "2026-12-07",
-          "url": "https://stock.naver.com/research/industry/47409",
-          "pdfUrl": "",
-          "summary": "▶ 제약/바이오 - SK바이오팜, 바이오헤이븐과 ‘오파칼림’ 도입 계약 최종 종결…선급금 지급(12/3) 선급금 3억5000만달러 지급…1년 후 나머지 지급 ‘부분 임상 보류’ 관련 추가 비용 양사 분담 - 식약처, 내년 예산 ‘역대 최대’…K-바이오 성장 지원 속도(12/3) 내년 예산 8850억 확정…전년 대비 6.4% 증가 바이오의약품 AI 허가·심사 확대…CDMO 맞춤형 규제 지원 - 美컴퍼스, 에이비엘 ‘ABL001’ 가속승인 시동…“내년 초 FDA 협의 결과 기대”(12/2) 슈츠 CEO, ‘파이퍼 샌들러 콘퍼런스’서 허가 전략 공개…PFS 개선 효과 강조 질병 진행·사망 위험 56% 감소…‘키트루다’ 임상 결과 언급하며 경쟁력 부각 - argenx empasiprubart, MMN(다초점 운동 ",
-          "llmSummary": "SK바이오팜의 오파칼림 도입 계약 종결과 식약처의 바이오 예산 증액 등 국내외 제약·바이오 산업의 지원 및 협력이 지속되고 있다. 또한, 에이비엘바이오의 가속승인 추진과 릴리의 AI 기반 항체 발굴 협력 등 글로벌 임상 및 기술 개발 성과가 이어지고 있다."
-        },
-        {
-          "category": "바이오",
-          "title": "하나 Biweekly 제약/바이오: 정책과 대외 변수에서 수급 찾기",
-          "broker": "하나증권",
-          "date": "2026-12-04",
-          "url": "https://stock.naver.com/research/industry/47397",
-          "pdfUrl": "",
-          "llmSummary": "제약·바이오 업종은 코스닥 세그먼트 제도 도입과 증안펀드 집행 가능성에 대비해 우량 종목 선별이 필요하다. 미국 예산안 합의에 따른 메디케어 예산 확대 시 바이오시밀러 기업의 수혜가 예상되며, 코스피 제약사의 밸류에이션 회복 이후 코스닥 바이오텍의 동반 상승을 기대하는 전략이 유효하다."
-        },
-        {
-          "category": "제약",
-          "title": "엄니버스#4 이미 성공해 있다",
-          "broker": "신한투자증권",
-          "date": "2026-12-03",
-          "url": "https://stock.naver.com/research/industry/47383",
-          "pdfUrl": "",
-          "llmSummary": "2027년은 신약 기업들의 임상 성과가 본격화되는 해로, 보로노이, 한올바이오파마, 인제니아, 앱클론 등 4개 기업의 신약 후보물질이 주목받고 있다. 이들 기업은 이미 임상에서 성공 가능성을 입증했거나 글로벌 빅파마와 협업 중으로, 향후 기술이전 및 상업화 성공 시 큰 폭의 성장이 기대된다."
-        }
-      ],
-      "stocks": [
-        {
-          "code": "000100",
-          "name": "유한양행",
-          "market": "KOSPI",
-          "per": 27.56,
-          "pbr": 2.51,
-          "roe": 9.3,
-          "revGrowth": 6.0,
-          "beta": 0.37,
-          "debtToEquity": 13.7,
-          "marketCap": 6033464360960,
-          "ret1M": 0.75,
-          "ret3M": 2.28,
-          "ret6M": 5.63,
-          "tradingValue20": 19468805310,
-          "price": 80700,
-          "from52WHigh": -31.3,
-          "analystCount": 17,
-          "targetUpside": 36.3,
-          "estPer": 39.76,
-          "industryPer": 42.63,
-          "industryChangePct": 4.43,
-          "dividendYield": 0.79,
-          "targetSource": "야후 애널리스트 17명 평균",
-          "opGrowth": 50.84,
-          "epsGrowth": -13.65,
-          "opMargin": 5.5,
-          "interestCoverage": 11.04,
-          "rel1M": 5.96,
-          "rel3M": 30.46,
-          "rel6M": 40.12,
-          "researchCount": 5,
-          "flowFrgn5": 0.342,
-          "flowFrgn20": 0.346,
-          "flowInst5": -0.073,
-          "flowInst20": -0.105,
-          "qScore": 66,
-          "qParts": {
-            "momentum": 69,
-            "valuation": 73,
-            "growth": 47,
-            "health": 71,
-            "sentiment": 100,
-            "flow": 60
-          },
-          "recentFiling": {
-            "date": "2026-12-10",
-            "title": "주식등의대량보유상황보고서(약식)",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000552"
-          },
-          "point": "안정적인 퀄리티 스코어(66)와 기술 수출 성과에 따른 밸류에이션 재평가.",
-          "risk": "EPS 성장률 둔화와 외국인 수급의 단기 변동성."
-        },
-        {
-          "code": "207940",
-          "name": "삼성바이오로직스",
-          "market": "KOSPI",
-          "per": 41.12,
-          "pbr": 8.12,
-          "roe": 16.7,
-          "revGrowth": 18.5,
-          "beta": 0.17,
-          "debtToEquity": 11.9,
-          "marketCap": 73734471811072,
-          "ret1M": 7.73,
-          "ret3M": 6.82,
-          "ret6M": 18.2,
-          "tradingValue20": 81493655450,
-          "price": 1520000,
-          "from52WHigh": -23.5,
-          "analystCount": 28,
-          "targetUpside": 22.2,
-          "estPer": 38.63,
-          "industryPer": 42.63,
-          "industryChangePct": 4.43,
-          "targetSource": "야후 애널리스트 28명 평균",
-          "opGrowth": 1.04,
-          "epsGrowth": 4.68,
-          "opMargin": 42.95,
-          "interestCoverage": 67.66,
-          "rel1M": 12.94,
-          "rel3M": 35.0,
-          "rel6M": 52.69,
-          "researchCount": 6,
-          "flowFrgn5": 0.054,
-          "flowFrgn20": 0.068,
-          "flowInst5": 0.103,
-          "flowInst20": 0.032,
-          "qScore": 64,
-          "qParts": {
-            "momentum": 79,
-            "valuation": 33,
-            "growth": 41,
-            "health": 90,
-            "sentiment": 100,
-            "flow": 55
-          },
-          "recentFiling": {
-            "date": "2026-12-07",
-            "title": "최대주주등소유주식변동신고서              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800519"
-          },
-          "point": "높은 영업이익률(42.95%)과 안정적인 매출 성장세.",
-          "risk": "높은 PBR 밸류에이션 부담."
-        },
-        {
-          "code": "185750",
-          "name": "종근당",
-          "market": "KOSPI",
-          "per": 11.56,
-          "pbr": 0.84,
-          "roe": 8.0,
-          "revGrowth": 1.0,
-          "beta": 0.22,
-          "debtToEquity": 41.3,
-          "marketCap": 869620514816,
-          "ret1M": 7.67,
-          "ret3M": -2.94,
-          "ret6M": -5.44,
-          "tradingValue20": 1320907450,
-          "price": 66000,
-          "from52WHigh": -32.7,
-          "analystCount": 8,
-          "targetUpside": 43.9,
-          "estPer": 14.35,
-          "industryPer": 42.63,
-          "industryChangePct": 4.43,
-          "dividendYield": 0.79,
-          "targetSource": "야후 애널리스트 8명 평균",
-          "opGrowth": 5.06,
-          "epsGrowth": -6.29,
-          "opMargin": 5.08,
-          "interestCoverage": 6.0,
-          "rel1M": 12.88,
-          "rel3M": 25.24,
-          "rel6M": 29.05,
-          "researchCount": 4,
-          "flowFrgn5": -0.053,
-          "flowFrgn20": -0.025,
-          "flowInst5": 0.216,
-          "flowInst20": 0.43,
-          "qScore": 64,
-          "qParts": {
-            "momentum": 72,
-            "valuation": 94,
-            "growth": 26,
-            "health": 56,
-            "sentiment": 100,
-            "flow": 59
-          },
-          "recentFiling": {
-            "date": "2026-12-11",
-            "title": "기타경영사항(자율공시)              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801260"
-          },
-          "point": "낮은 PER(11.56)과 PBR(0.84)로 밸류에이션 매력 부각.",
-          "risk": "EPS 성장률 둔화와 기관 수급 의존도."
-        },
-        {
-          "code": "128940",
-          "name": "한미약품",
-          "market": "KOSPI",
-          "per": 31.97,
-          "pbr": 4.38,
-          "roe": 14.1,
-          "revGrowth": 4.2,
-          "beta": 0.56,
-          "debtToEquity": 25.0,
-          "marketCap": 6026287906816,
-          "ret1M": 1.93,
-          "ret3M": -1.45,
-          "ret6M": 15.45,
-          "tradingValue20": 43422487475,
-          "price": 474500,
-          "from52WHigh": -26.7,
-          "analystCount": 12,
-          "targetUpside": 34.0,
-          "estPer": 17.48,
-          "industryPer": 42.63,
-          "industryChangePct": 4.43,
-          "dividendYield": 0.44,
-          "targetSource": "야후 애널리스트 12명 평균",
-          "opGrowth": -31.34,
-          "epsGrowth": -69.51,
-          "opMargin": 10.02,
-          "interestCoverage": 8.78,
-          "rel1M": 7.14,
-          "rel3M": 26.73,
-          "rel6M": 49.94,
-          "researchCount": 8,
-          "flowFrgn5": 0.381,
-          "flowFrgn20": -0.585,
-          "flowInst5": -0.461,
-          "flowInst20": 1.088,
-          "qScore": 57,
-          "qParts": {
-            "momentum": 73,
-            "valuation": 61,
-            "growth": 9,
-            "health": 74,
-            "sentiment": 100,
-            "flow": 53
-          },
-          "recentFiling": {
-            "date": "2026-11-16",
-            "title": "기업설명회(IR)개최(안내공시)              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116802492"
-          },
-          "point": "글로벌 빅파마와의 협업 및 임상 성과 가시화.",
-          "risk": "EPS 성장률 급락과 외국인 수급 이탈."
-        }
-      ],
-      "etfReturns": {
-        "ret1W": -3.74,
-        "ret1M": -5.02,
-        "ret3M": 6.81,
-        "ret6M": 17.65,
-        "retYTD": 16.14
-      },
-      "etfRank": 2,
-      "etfRankOf": 13,
-      "scorecard": {
-        "etf": "XLV",
-        "name": "Healthcare",
-        "score": 72,
-        "maxScore": 100,
-        "rawScore": 29,
-        "rawMax": 40,
-        "verdict": "OW",
-        "parts": [
-          {
-            "key": "macro",
-            "label": "매크로 적합도",
-            "score": 2,
-            "max": 5,
-            "note": "국면 선호 섹터 아님 (중립)"
-          },
-          {
-            "key": "sentiment",
-            "label": "센티먼트 정합성",
-            "score": 5,
-            "max": 5,
-            "note": "Fear(24) — 저베타 우위 (β 0.28)"
-          },
-          {
-            "key": "momentum",
-            "label": "상대 모멘텀 합성",
-            "score": 5,
-            "max": 5,
-            "note": "SPY 대비 합성 +14.2%p (1M/3M/6M)"
-          },
-          {
-            "key": "high52w",
-            "label": "52주 고점 근접",
-            "score": 4,
-            "max": 5,
-            "note": "52주 고점 대비 -5.9%"
-          },
-          {
-            "key": "accel",
-            "label": "추세 가속",
-            "score": 2,
-            "max": 5,
-            "note": "3M 가속도 -4.0%p"
-          },
-          {
-            "key": "valuation",
-            "label": "밸류에이션 매력도",
-            "score": 1,
-            "max": 5,
-            "note": "PE 30.5 vs 중앙값 24.1 (1.27배)"
-          },
-          {
-            "key": "lowvol",
-            "label": "저변동·하방 방어",
-            "score": 5,
-            "max": 5,
-            "note": "실현변동성 19.9% (60일 연율) · MDD -10.5% (중앙값보다 얕음)"
-          },
-          {
-            "key": "riskonoff",
-            "label": "리스크 온/오프 정합성",
-            "score": 5,
-            "max": 5,
-            "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.28)"
-          }
-        ],
-        "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
-      },
-      "summary": "국내 제약·바이오 기업들의 기술 수출 및 임상 가시화가 이어지며 섹터 전반의 밸류에이션 재평가 기대감이 지속되고 있습니다. 특히 메디케어 예산 확대 시 바이오시밀러 기업의 수혜가 예상됩니다. 코스피 제약사의 밸류에이션 회복 이후 코스닥 바이오텍의 동반 상승 여부를 확인해야 합니다."
-    },
-    {
-      "usTheme": "반도체",
-      "usSymbols": [
-        "INTC",
-        "ASML",
-        "NVDA",
-        "AMD",
-        "TSM"
-      ],
-      "krTheme": "반도체 소부장",
-      "rationale": "엔비디아와 인텔 등 미국 주요 반도체 기업의 급락은 국내 반도체 소부장 기업들의 단기적인 주가 조정 압력으로 작용할 것.",
-      "direction": "down",
-      "etf": "SMH",
-      "industryReports": [
-        {
-          "category": "반도체",
-          "title": "Micron 실적 발표에서 주목할 점",
-          "broker": "하나증권",
-          "date": "2026-12-14",
-          "url": "https://stock.naver.com/research/industry/47541",
-          "pdfUrl": "",
-          "summary": "데이터 포인트 및 주간 리뷰: 다시 흔들린 투자심리 - 12월 10일까지 영업일 평균 메모리 반도체 수출금액은 전년 동기 대비 343% 증가한 16.3억 달러를 기록했다. DRAM은 전년동기 대비 486% 증가한 9.0억 달러, NAND는 326% 증가한 1.9억 달러를 기록했다. MCP와 SSD는 각각 350%, 276% 증가한 5.2억 달러와 1.7억 달러를 달성했다. 전년 동기 대비 메모리 전 품목에서 세 자릿수 증가율을 기록하며 견조한 수출 흐름이 이어졌다. 11월 10일까지의 영업일 평균과 비교하면 메모리 수출금액은 2% 증가했다. DRAM은 6% 감소했으나, NAND와 MCP, SSD는 각각 45%, 16%, 25% 증가해 수출 증가세를 견인했다. - 코스피 지수는 3.4% 하락하며 3주 만에 반",
-          "llmSummary": "메모리 반도체 수출은 전 품목에서 세 자릿수 증가율을 기록하며 견조한 흐름을 보이고 있으나, 최근 반도체 서플라이체인의 투자심리 약화로 관련 주가는 부진했다. 마이크론의 주주환원 강화 기대감과 달리 국내 업체들은 수급적 요인으로 하락세를 보였으며, 중화권 스마트폰 재고조정으로 인한 단기 출하 둔화 가능성이 존재한다."
-        },
-        {
-          "category": "반도체",
-          "title": "Nscale 사태: AI 인프라 투자 과정에서 발생한 금융 병목",
-          "broker": "한화투자증권",
-          "date": "2026-12-14",
-          "url": "https://stock.naver.com/research/industry/47537",
-          "pdfUrl": "",
-          "llmSummary": "AI 인프라 기업 Nscale은 대규모 컴퓨팅 서비스 계약을 체결했으나, 프로젝트 수행에 필요한 자금조달 리스크가 현실화되며 건설 중단 사태를 맞았다. 이는 AI 인프라 투자 과정에서 발생한 금융 병목 현상으로, 계약 이행을 위한 구속력 있는 금융 약정 확보의 중요성을 시사한다."
-        },
-        {
-          "category": "전기전자",
-          "title": "공급부족이 만드는 판가인상 사이클",
-          "broker": "하나증권",
-          "date": "2026-12-11",
-          "url": "https://stock.naver.com/research/industry/47506",
-          "pdfUrl": ""
-        }
-      ],
-      "stocks": [
-        {
-          "code": "095340",
-          "name": "ISC",
-          "market": "KOSDAQ",
-          "per": 30.65,
-          "pbr": 3.95,
-          "roe": 13.81,
-          "revGrowth": 11.24,
-          "beta": null,
-          "debtToEquity": null,
-          "marketCap": 2359497588736,
-          "ret1M": -26.04,
-          "ret3M": -41.45,
-          "ret6M": -41.42,
-          "tradingValue20": 21778738830,
-          "price": 111600,
-          "from52WHigh": -61.8,
-          "analystCount": 10,
-          "targetUpside": 104.3,
-          "estPer": 28.25,
-          "industryPer": 4.58,
-          "industryChangePct": 0.73,
-          "dividendYield": 0.8,
-          "targetSource": "야후 애널리스트 10명 평균",
-          "opGrowth": 25.38,
-          "epsGrowth": -7.86,
-          "opMargin": 30.43,
-          "interestCoverage": 1310.23,
-          "rel1M": -27.67,
-          "rel3M": -26.7,
-          "rel6M": -15.81,
-          "researchCount": 3,
-          "flowFrgn5": 0.442,
-          "flowFrgn20": 0.45,
-          "flowInst5": -0.814,
-          "flowInst20": -0.979,
-          "qScore": 38,
-          "qParts": {
-            "momentum": 0,
-            "valuation": 45,
-            "growth": 42,
-            "health": 87,
-            "sentiment": 75,
-            "flow": 42
-          },
-          "recentFiling": {
-            "date": "2026-12-07",
-            "title": "[기재정정]반기보고서 (2026.06)",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000429"
-          },
-          "point": "높은 영업이익률(30.43%)과 목표가 괴리율이 커 기술적 반등 시 탄력 기대.",
-          "risk": "52주 고점 대비 큰 폭의 하락과 기관 수급 이탈."
-        },
-        {
-          "code": "058470",
-          "name": "리노공업",
-          "market": "KOSDAQ",
-          "per": 23.34,
-          "pbr": 4.9,
-          "roe": 18.6,
-          "revGrowth": -3.0,
-          "beta": 0.32,
-          "debtToEquity": null,
-          "marketCap": 3946571104256,
-          "ret1M": 0.78,
-          "ret3M": -24.96,
-          "ret6M": -47.9,
-          "tradingValue20": 33361119857,
-          "price": 52000,
-          "from52WHigh": -59.7,
-          "analystCount": 13,
-          "targetUpside": 50.0,
-          "estPer": 22.52,
-          "industryPer": 4.58,
-          "industryChangePct": 0.73,
-          "dividendYield": 1.59,
-          "targetSource": "야후 애널리스트 13명 평균",
-          "opGrowth": -18.32,
-          "epsGrowth": -46.01,
-          "opMargin": 47.67,
-          "interestCoverage": 12999.09,
-          "rel1M": -0.85,
-          "rel3M": -10.21,
-          "rel6M": -22.29,
-          "researchCount": 2,
-          "flowFrgn5": -0.818,
-          "flowFrgn20": -0.579,
-          "flowInst5": 0.967,
-          "flowInst20": 0.755,
-          "qScore": 35,
-          "qParts": {
-            "momentum": 12,
-            "valuation": 47,
-            "growth": 5,
-            "health": 90,
-            "sentiment": 50,
-            "flow": 52
-          },
-          "recentFiling": {
-            "date": "2026-11-30",
-            "title": "[기재정정]신규시설투자등              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901213"
-          },
-          "point": "높은 영업이익률(47.67%)을 바탕으로 한 견조한 수익성.",
-          "risk": "EPS 성장률 급락과 외국인 수급 이탈."
-        },
-        {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "market": "KOSPI",
-          "per": 4.54,
-          "pbr": 2.74,
-          "roe": 92.5,
-          "revGrowth": 327.9,
-          "beta": 2.48,
-          "debtToEquity": 5.9,
-          "marketCap": 839861393162240,
-          "ret1M": -0.16,
-          "ret3M": -34.48,
-          "ret6M": -42.2,
-          "tradingValue20": 4372858485488,
-          "price": 1191000,
-          "from52WHigh": -60.1,
-          "analystCount": 39,
-          "targetUpside": 129.1,
-          "estPer": 3.35,
-          "industryPer": 4.58,
-          "industryChangePct": 0.73,
-          "dividendYield": 1.94,
-          "targetSource": "야후 애널리스트 39명 평균",
-          "opGrowth": 632.06,
-          "epsGrowth": 213.89,
-          "opMargin": 79.66,
-          "interestCoverage": 757.79,
-          "rel1M": 5.05,
-          "rel3M": -6.3,
-          "rel6M": -7.71,
-          "researchCount": 8,
-          "flowFrgn5": -0.293,
-          "flowFrgn20": -0.314,
-          "flowInst5": -0.1,
-          "flowInst20": -0.478,
-          "qScore": 66,
-          "qParts": {
-            "momentum": 23,
-            "valuation": 84,
-            "growth": 100,
-            "health": 99,
-            "sentiment": 100,
-            "flow": 30
-          },
-          "recentFiling": {
-            "date": "2026-12-10",
-            "title": "주요사항보고서(자기주식처분결정)",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762"
-          },
-          "point": "압도적인 영업이익률(79.66%)과 매출 성장률로 펀더멘털 최상위.",
-          "risk": "높은 베타로 인한 시장 하락 시 변동성 확대."
-        },
-        {
-          "code": "039030",
-          "name": "이오테크닉스",
-          "market": "KOSDAQ",
-          "per": 32.51,
-          "pbr": 4.57,
-          "roe": 15.0,
-          "revGrowth": 31.5,
-          "beta": 1.49,
-          "debtToEquity": 0.9,
-          "marketCap": 3517231398912,
-          "ret1M": -20.14,
-          "ret3M": -37.25,
-          "ret6M": -43.35,
-          "tradingValue20": 32216230775,
-          "price": 285500,
-          "from52WHigh": -54.2,
-          "analystCount": 4,
-          "targetUpside": 107.1,
-          "industryPer": 4.58,
-          "industryChangePct": 0.73,
-          "dividendYield": 0.43,
-          "targetSource": "야후 애널리스트 4명 평균",
-          "opGrowth": 80.96,
-          "epsGrowth": -6.35,
-          "opMargin": 35.59,
-          "interestCoverage": 1298.17,
-          "rel1M": -21.77,
-          "rel3M": -22.5,
-          "rel6M": -17.74,
-          "researchCount": 1,
-          "flowFrgn5": 0.482,
-          "flowFrgn20": 1.027,
-          "flowInst5": -0.556,
-          "flowInst20": -1.269,
-          "qScore": 42,
-          "qParts": {
-            "momentum": 0,
-            "valuation": 42,
-            "growth": 68,
-            "health": 91,
-            "sentiment": 25,
-            "flow": 50
-          },
-          "recentFiling": {
-            "date": "2026-11-13",
-            "title": "분기보고서 (2026.09)",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000455"
-          },
-          "point": "높은 영업이익률(35.59%)과 외국인 수급 유입.",
-          "risk": "기관 수급 이탈과 52주 고점 대비 큰 폭의 조정."
-        }
-      ],
-      "etfReturns": {
-        "ret1W": -1.99,
-        "ret1M": -17.31,
-        "ret3M": -23.47,
-        "ret6M": -35.89,
-        "retYTD": 11.14
-      },
-      "etfRank": 13,
-      "etfRankOf": 13,
-      "scorecard": {
-        "etf": "SMH",
-        "name": "Semiconductors",
-        "score": 18,
-        "maxScore": 100,
-        "rawScore": 7,
-        "rawMax": 40,
-        "verdict": "UW",
-        "parts": [
-          {
-            "key": "macro",
-            "label": "매크로 적합도",
-            "score": 2,
-            "max": 5,
-            "note": "국면 선호 섹터 아님 (중립)"
-          },
-          {
-            "key": "sentiment",
-            "label": "센티먼트 정합성",
-            "score": 1,
-            "max": 5,
-            "note": "Fear(24) — 저베타 우위 (β 2.55)"
-          },
-          {
-            "key": "momentum",
-            "label": "상대 모멘텀 합성",
-            "score": 0,
-            "max": 5,
-            "note": "SPY 대비 합성 -17.4%p (1M/3M/6M)"
-          },
-          {
-            "key": "high52w",
-            "label": "52주 고점 근접",
-            "score": 1,
-            "max": 5,
-            "note": "52주 고점 대비 -38.0%"
-          },
-          {
-            "key": "accel",
-            "label": "추세 가속",
-            "score": 0,
-            "max": 5,
-            "note": "3M 가속도 -11.0%p"
-          },
-          {
-            "key": "valuation",
-            "label": "밸류에이션 매력도",
-            "score": 2,
-            "max": 5,
-            "note": "PE 27.0 vs 중앙값 24.1 (1.12배)"
-          },
-          {
-            "key": "lowvol",
-            "label": "저변동·하방 방어",
-            "score": 0,
-            "max": 5,
-            "note": "실현변동성 64.5% (60일 연율) · MDD -40.2%"
-          },
-          {
-            "key": "riskonoff",
-            "label": "리스크 온/오프 정합성",
-            "score": 1,
-            "max": 5,
-            "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 2.55)"
-          }
-        ],
-        "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
-      },
-      "summary": "미국 주요 반도체 기업의 급락은 국내 반도체 소부장 기업들의 단기적인 주가 조정 압력으로 작용하고 있습니다. AI 인프라 투자 과정에서의 금융 병목 현상과 재고 조정 우려가 투자 심리를 위축시키고 있습니다. 기술적 반등보다는 보수적인 관점에서 수급 개선을 확인하는 전략이 필요합니다."
+      "summary": "글로벌 제약사의 M&A 및 신약 개발 모멘텀이 국내 섹터의 차별화를 견인하고 있습니다. 다만, 금리 인하 기대 후퇴와 밸류에이션 부담으로 인해 코스닥 바이오의 유동성은 위축된 상태입니다. 개별 기업의 임상 성과에 따른 변동성이 크므로, 기술적 증명이 가능한 기업 위주의 선별적 접근이 필요합니다."
     },
     {
       "usTheme": "기술",
       "usSymbols": [
-        "MSFT",
-        "AAPL",
-        "IBM",
         "ORCL",
-        "ADBE"
+        "ADBE",
+        "CRM",
+        "IBM",
+        "AAPL"
       ],
       "krTheme": "IT·플랫폼",
-      "rationale": "마이크로소프트와 애플 등 빅테크의 약세는 국내 IT·플랫폼 기업들의 투자 심리에 부정적인 영향을 미칠 수 있음.",
-      "direction": "down",
+      "rationale": "구글·메타 등 빅테크와의 AI 인프라 협력 강화 소식이 국내 AI 소프트웨어 및 플랫폼 기업의 기술적 우위를 뒷받침하는 재료로 작용함.",
+      "direction": "up",
       "etf": "XLK",
       "industryReports": [
+        {
+          "category": "인터넷포탈",
+          "title": "[IBKS Daily] 인터넷/게임",
+          "broker": "IBK투자증권",
+          "date": "2026-12-15",
+          "url": "https://stock.naver.com/research/industry/47544",
+          "pdfUrl": "",
+          "summary": "폰도 안 꺼냈는데 카톡 답장까지 척척…삼성·구글의 '야심작' - 카카오가 14일 구글과 협력해 안드로이드 XR 기반 인텔리전트 아이웨어에서 카카오톡 기능 일부를 제공한다고 밝힘 - 아이웨어를 착용하면 스마트폰을 꺼내지 않고도 카카오톡 메시지를 음성으로 듣고, 음성으로 답장한 뒤 전송 확인을 거쳐 보낼 수 있음"
+        },
+        {
+          "category": "게임",
+          "title": "TGA 2026 리뷰: 시프트업 신작 3종 공개",
+          "broker": "하나증권",
+          "date": "2026-12-14",
+          "url": "https://stock.naver.com/research/industry/47538",
+          "pdfUrl": "",
+          "llmSummary": "미국 로스앤젤레스에서 개최된 TGA 2026에서 'GTA 6'가 올해의 게임을 포함한 8관왕을 달성하며 흥행을 기록했다. 국내 게임사 중에서는 펄어비스의 '붉은사막'이 베스트 커뮤니티 서포트상을 수상하며 글로벌 패키지 게임 시장에서 성과를 확인했다."
+        },
         {
           "category": "미디어",
           "title": "신한 플랫폼팀 Weekly; 돈이 되는 오지랖(12월 2주차)",
@@ -2636,68 +1687,156 @@
           "date": "2026-12-14",
           "url": "https://stock.naver.com/research/industry/47528",
           "pdfUrl": "",
-          "summary": "엔터/미디어/레저 - 정부 2028년 방한객 3,000만명, 지방 입국객 1,000만명 목표 - 주간 섹터 수익률은 엔터 -1.8%, 미디어 -4.7%, 레저 +1.1% vs. 코스피 -3.4%. 레저는 정부가 12/7 국가 관광전략회의에서 28년 방한객 3,000만명, 지방 입국객 1,000만명 목표 발표. 신규 국제노선 공항시설 사용료 3년간 최대 100% 감면 등 정책 지원. 1~9월 방한객 +22%로 세계 평균(+1.3%) 크게 상회, 관광수입 +32%로 주요국 중 최고. 반면 일본은 교토시가 관광 혼잡 대응으로 비시민 버스요금 360엔(시민 200엔) 이중가격제 조례 통과. 면세점도 11월부터 소비세 출국 시 환급 방식으로 전환하는 등 인바운드 규제 강화 기조 유지 - 엔터는 12/8 어도어가 뉴진",
-          "llmSummary": "정부의 방한객 유치 정책으로 레저 업종의 수혜가 예상되는 반면, 엔터와 미디어는 종목별 활동 계획과 신작 개봉에 따른 차별화된 흐름을 보이고 있다. 뉴진스의 활동 재개와 미국 시장 거점 확보, 영화 '어벤져스: 둠스데이' 개봉 등이 주요 이슈로 꼽힌다."
-        },
-        {
-          "category": "통신",
-          "title": "[Telecom Weekly] 미 연방통신위원회(FCC), 7GHz 주파수 경매 추진",
-          "broker": "iM증권",
-          "date": "2026-12-14",
-          "url": "https://stock.naver.com/research/industry/47525",
-          "pdfUrl": ""
-        },
-        {
-          "category": "통신",
-          "title": "광통신보다는 무선 장비주 보세요",
-          "broker": "하나증권",
-          "date": "2026-12-11",
-          "url": "https://stock.naver.com/research/industry/47502",
-          "pdfUrl": "",
-          "llmSummary": "통신장비 업종은 이미 성과가 반영된 광통신보다 호재가 구체화되는 무선통신장비주에 주목할 필요가 있다. 미국과 국내의 주파수 할당 및 스페이스X 지상망 투자 등 대형 재료가 포진한 무선통신장비주는 2027년 주도주가 될 가능성이 높으며, SKT를 최선호주로 제시한다."
+          "llmSummary": "정부는 2028년까지 방한객 3,000만 명 달성을 목표로 관광 인프라와 정책 지원을 강화하고 있다. 엔터 및 미디어 업종은 주요 아티스트의 활동 계획과 신작 기대감이 반영되며 개별 모멘텀을 이어가고 있다."
         }
       ],
       "stocks": [
         {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "market": "KOSPI",
+          "per": 35.17,
+          "pbr": 2.2,
+          "roe": 6.3,
+          "revGrowth": 11.2,
+          "beta": 1.25,
+          "debtToEquity": 17.7,
+          "marketCap": 22160827482112,
+          "ret1M": 25.11,
+          "ret3M": 28.76,
+          "ret6M": 20.89,
+          "tradingValue20": 131929770045,
+          "price": 286500,
+          "from52WHigh": -26.3,
+          "analystCount": 20,
+          "targetUpside": -3.1,
+          "estPer": 33.0,
+          "industryPer": 33.13,
+          "industryChangePct": 3.66,
+          "dividendYield": 1.15,
+          "targetSource": "야후 애널리스트 20명 평균",
+          "opGrowth": 3.74,
+          "epsGrowth": -9.55,
+          "opMargin": 6.39,
+          "interestCoverage": 10.56,
+          "rel1M": 28.12,
+          "rel3M": 55.81,
+          "rel6M": 54.8,
+          "researchCount": 8,
+          "flowFrgn5": -0.277,
+          "flowFrgn20": -0.018,
+          "flowInst5": 0.465,
+          "flowInst20": 1.013,
+          "qScore": 63,
+          "qParts": {
+            "momentum": 84,
+            "valuation": 42,
+            "growth": 30,
+            "health": 69,
+            "sentiment": 100,
+            "flow": 67
+          },
+          "recentFiling": {
+            "date": "2026-12-03",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000003"
+          },
+          "point": "63점의 퀄리티 스코어를 기록하며 IT 서비스 분야에서 안정적인 사업 구조를 보유함.",
+          "risk": "EPS 성장률이 -9.55%로 역성장 중이며, 베타가 1.25로 시장 하락 시 변동성이 확대될 수 있음."
+        },
+        {
+          "code": "035420",
+          "name": "NAVER",
+          "market": "KOSPI",
+          "per": 14.33,
+          "pbr": 0.85,
+          "roe": 5.4,
+          "revGrowth": 10.7,
+          "beta": 1.19,
+          "debtToEquity": 17.3,
+          "marketCap": 24390370590720,
+          "ret1M": -9.83,
+          "ret3M": -24.5,
+          "ret6M": -36.88,
+          "tradingValue20": 109959717065,
+          "price": 155900,
+          "from52WHigh": -48.7,
+          "analystCount": 29,
+          "targetUpside": 73.3,
+          "estPer": 13.51,
+          "industryPer": 19.42,
+          "industryChangePct": -1.72,
+          "dividendYield": 1.65,
+          "targetSource": "야후 애널리스트 29명 평균",
+          "opGrowth": -20.91,
+          "epsGrowth": -43.66,
+          "opMargin": 13.0,
+          "interestCoverage": 20.31,
+          "rel1M": -6.82,
+          "rel3M": 2.55,
+          "rel6M": -2.97,
+          "researchCount": 8,
+          "flowFrgn5": -0.176,
+          "flowFrgn20": 0.041,
+          "flowInst5": -0.087,
+          "flowInst20": -0.462,
+          "qScore": 45,
+          "qParts": {
+            "momentum": 24,
+            "valuation": 88,
+            "growth": 14,
+            "health": 75,
+            "sentiment": 100,
+            "flow": 38
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "[기재정정]주식매수선택권부여에관한신고",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000380"
+          },
+          "point": "목표가 괴리율이 73.3%로 높아 저평가 매력이 부각되며, 밸류에이션 부담이 상대적으로 낮음.",
+          "risk": "52주 고점 대비 -48.7% 하락하여 장기적인 하락 추세가 지속되고 있음."
+        },
+        {
           "code": "035720",
           "name": "카카오",
           "market": "KOSPI",
-          "per": 37.09,
-          "pbr": 1.19,
+          "per": 36.8,
+          "pbr": 1.18,
           "roe": 3.7,
           "revGrowth": 6.3,
           "beta": 1.09,
           "debtToEquity": 20.9,
-          "marketCap": 13941582331904,
-          "ret1M": 0.47,
-          "ret3M": -8.74,
-          "ret6M": -18.96,
-          "tradingValue20": 40162506910,
-          "price": 31850,
-          "from52WHigh": -50.6,
+          "marketCap": 13700833476608,
+          "ret1M": -3.54,
+          "ret3M": -9.28,
+          "ret6M": -24.58,
+          "tradingValue20": 41275098705,
+          "price": 31300,
+          "from52WHigh": -51.5,
           "analystCount": 26,
-          "targetUpside": 38.2,
-          "estPer": 27.48,
-          "industryPer": 19.03,
-          "industryChangePct": 2.03,
-          "dividendYield": 0.25,
+          "targetUpside": 40.0,
+          "estPer": 27.26,
+          "industryPer": 19.42,
+          "industryChangePct": -1.72,
+          "dividendYield": 0.24,
           "targetSource": "야후 애널리스트 26명 평균",
           "opGrowth": 7.37,
           "epsGrowth": 27.18,
           "opMargin": 11.52,
           "interestCoverage": 4.06,
-          "rel1M": 5.68,
-          "rel3M": 19.44,
-          "rel6M": 15.53,
+          "rel1M": -0.53,
+          "rel3M": 17.77,
+          "rel6M": 9.33,
           "researchCount": 8,
-          "flowFrgn5": 0.094,
-          "flowFrgn20": -0.186,
-          "flowInst5": -0.042,
-          "flowInst20": -0.121,
-          "qScore": 54,
+          "flowFrgn5": -0.032,
+          "flowFrgn20": -0.214,
+          "flowInst5": 0.042,
+          "flowInst20": -0.067,
+          "qScore": 51,
           "qParts": {
-            "momentum": 54,
-            "valuation": 50,
+            "momentum": 45,
+            "valuation": 52,
             "growth": 46,
             "health": 58,
             "sentiment": 100,
@@ -2708,177 +1847,69 @@
             "title": "[기재정정]주식매수선택권부여에관한신고",
             "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000199"
           },
-          "point": "목표가 괴리율이 높아 밸류에이션 회복 시 상승 여력 존재.",
-          "risk": "52주 고점 대비 큰 폭의 하락과 외국인/기관 동반 수급 이탈."
+          "point": "EPS 성장률이 27.18%로 긍정적이며, 플랫폼 확장성을 통한 수익 개선 기대감이 존재함.",
+          "risk": "52주 고점 대비 -51.5% 하락하여 투자 심리가 크게 위축된 상태임."
         },
         {
           "code": "259960",
           "name": "크래프톤",
           "market": "KOSPI",
-          "per": 24.02,
+          "per": 23.91,
           "pbr": 1.3,
           "roe": 5.5,
           "revGrowth": 11.6,
           "beta": 0.73,
           "debtToEquity": 6.9,
-          "marketCap": 9098827399168,
-          "ret1M": 4.72,
-          "ret3M": 0.0,
-          "ret6M": -10.52,
-          "tradingValue20": 21779882985,
-          "price": 208500,
-          "from52WHigh": -31.3,
+          "marketCap": 8967909539840,
+          "ret1M": 3.21,
+          "ret3M": -3.29,
+          "ret6M": -13.29,
+          "tradingValue20": 22033699245,
+          "price": 205500,
+          "from52WHigh": -32.3,
           "analystCount": 24,
-          "targetUpside": 42.1,
-          "estPer": 17.96,
-          "industryPer": 18.81,
-          "industryChangePct": 3.68,
-          "dividendYield": 1.13,
+          "targetUpside": 44.1,
+          "estPer": 17.88,
+          "industryPer": 19.59,
+          "industryChangePct": -0.5,
+          "dividendYield": 1.07,
           "targetSource": "야후 애널리스트 24명 평균",
           "opGrowth": -35.46,
           "epsGrowth": -43.16,
           "opMargin": 23.16,
           "interestCoverage": 90.54,
-          "rel1M": 9.93,
-          "rel3M": 28.18,
-          "rel6M": 23.97,
+          "rel1M": 6.22,
+          "rel3M": 23.76,
+          "rel6M": 20.62,
           "researchCount": 8,
-          "flowFrgn5": -0.243,
-          "flowFrgn20": -0.746,
-          "flowInst5": 0.012,
-          "flowInst20": -0.376,
-          "qScore": 58,
+          "flowFrgn5": -0.299,
+          "flowFrgn20": -0.757,
+          "flowInst5": 0.075,
+          "flowInst20": -0.35,
+          "qScore": 57,
           "qParts": {
-            "momentum": 71,
-            "valuation": 71,
+            "momentum": 65,
+            "valuation": 72,
             "growth": 14,
             "health": 84,
             "sentiment": 100,
-            "flow": 30
+            "flow": 31
           },
           "recentFiling": {
             "date": "2026-12-02",
             "title": "특수관계인에대한출자",
             "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000173"
           },
-          "point": "안정적인 영업이익률(23.16%)과 퀄리티 스코어(58) 보유.",
-          "risk": "EPS 성장률 둔화와 외국인/기관 동반 수급 이탈."
-        },
-        {
-          "code": "293490",
-          "name": "카카오게임즈",
-          "market": "KOSDAQ",
-          "per": null,
-          "pbr": 1.05,
-          "roe": -15.7,
-          "revGrowth": -45.8,
-          "beta": 0.46,
-          "debtToEquity": 73.2,
-          "marketCap": 1382022381568,
-          "ret1M": 12.96,
-          "ret3M": 38.34,
-          "ret6M": 49.14,
-          "tradingValue20": 6700939998,
-          "price": 12990,
-          "from52WHigh": -29.6,
-          "analystCount": 10,
-          "targetUpside": -6.0,
-          "estPer": null,
-          "industryPer": 18.81,
-          "industryChangePct": 3.68,
-          "targetSource": "야후 애널리스트 10명 평균",
-          "dataWarnings": [
-            "추정PER 이상치(-10.12) 제외"
-          ],
-          "opGrowth": -74.6,
-          "opMargin": -38.09,
-          "interestCoverage": 0.35,
-          "fwdPer": 18.92,
-          "rel1M": 11.33,
-          "rel3M": 53.09,
-          "rel6M": 74.75,
-          "researchCount": 8,
-          "flowFrgn5": 0.26,
-          "flowFrgn20": 0.908,
-          "flowInst5": -0.021,
-          "flowInst20": 0.006,
-          "qScore": 47,
-          "qParts": {
-            "momentum": 73,
-            "valuation": 57,
-            "growth": 0,
-            "health": 17,
-            "sentiment": 100,
-            "flow": 67
-          },
-          "recentFiling": {
-            "date": "2026-12-01",
-            "title": "주식등의대량보유상황보고서(일반)",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000289"
-          },
-          "point": "외국인 수급 유입이 관찰되나 기술적 반등 수준.",
-          "risk": "마이너스 영업이익률과 매출 성장률 급락."
-        },
-        {
-          "code": "035420",
-          "name": "NAVER",
-          "market": "KOSPI",
-          "per": 14.65,
-          "pbr": 0.87,
-          "roe": 5.4,
-          "revGrowth": 10.7,
-          "beta": 1.19,
-          "debtToEquity": 17.3,
-          "marketCap": 24969230680064,
-          "ret1M": -7.48,
-          "ret3M": -23.27,
-          "ret6M": -28.75,
-          "tradingValue20": 106894931055,
-          "price": 159600,
-          "from52WHigh": -47.5,
-          "analystCount": 29,
-          "targetUpside": 69.2,
-          "estPer": 13.81,
-          "industryPer": 19.03,
-          "industryChangePct": 2.03,
-          "dividendYield": 1.65,
-          "targetSource": "야후 애널리스트 29명 평균",
-          "opGrowth": -20.91,
-          "epsGrowth": -43.66,
-          "opMargin": 13.0,
-          "interestCoverage": 20.31,
-          "rel1M": -2.27,
-          "rel3M": 4.91,
-          "rel6M": 5.74,
-          "researchCount": 8,
-          "flowFrgn5": -0.043,
-          "flowFrgn20": 0.094,
-          "flowInst5": -0.069,
-          "flowInst20": -0.402,
-          "qScore": 49,
-          "qParts": {
-            "momentum": 33,
-            "valuation": 87,
-            "growth": 14,
-            "health": 75,
-            "sentiment": 100,
-            "flow": 43
-          },
-          "recentFiling": {
-            "date": "2026-12-11",
-            "title": "특수관계인과의내부거래",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000388"
-          },
-          "point": "높은 목표가 괴리율과 퀄리티 스코어(49) 기반의 반등 기대.",
-          "risk": "EPS 성장률 둔화와 기관 수급 이탈."
+          "point": "23.16%의 높은 영업이익률을 기록하며 게임 산업 내에서 견조한 현금 창출 능력을 입증함.",
+          "risk": "EPS 성장률이 -43.16%로 이익 모멘텀이 둔화되고 있어 주의가 필요함."
         }
       ],
       "etfReturns": {
-        "ret1W": -2.57,
-        "ret1M": -11.84,
-        "ret3M": -16.53,
-        "ret6M": -19.94,
-        "retYTD": 6.54
+        "ret1W": -4.73,
+        "ret1M": -10.74,
+        "ret3M": -17.26,
+        "ret6M": -18.28,
+        "retYTD": 5.72
       },
       "etfRank": 12,
       "etfRankOf": 13,
@@ -2903,69 +1934,745 @@
             "label": "센티먼트 정합성",
             "score": 1,
             "max": 5,
-            "note": "Fear(24) — 저베타 우위 (β 1.82)"
+            "note": "Fear(22) — 저베타 우위 (β 1.81)"
           },
           {
             "key": "momentum",
             "label": "상대 모멘텀 합성",
             "score": 1,
             "max": 5,
-            "note": "SPY 대비 합성 -8.6%p (1M/3M/6M)"
+            "note": "SPY 대비 합성 -7.5%p (1M/3M/6M)"
           },
           {
             "key": "high52w",
             "label": "52주 고점 근접",
             "score": 2,
             "max": 5,
-            "note": "52주 고점 대비 -24.2%"
+            "note": "52주 고점 대비 -24.8%"
           },
           {
             "key": "accel",
             "label": "추세 가속",
             "score": 0,
             "max": 5,
-            "note": "3M 가속도 -13.1%p"
+            "note": "3M 가속도 -16.2%p"
           },
           {
             "key": "valuation",
             "label": "밸류에이션 매력도",
             "score": 3,
             "max": 5,
-            "note": "PE 23.6 vs 중앙값 24.1 (0.98배)"
+            "note": "PE 23.4 vs 중앙값 23.4 (1.00배)"
           },
           {
             "key": "lowvol",
             "label": "저변동·하방 방어",
             "score": 0,
             "max": 5,
-            "note": "실현변동성 41.7% (60일 연율) · MDD -26.2%"
+            "note": "실현변동성 41.2% (60일 연율) · MDD -26.2%"
           },
           {
             "key": "riskonoff",
             "label": "리스크 온/오프 정합성",
             "score": 1,
             "max": 5,
-            "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 1.82)"
+            "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 1.81)"
           }
         ],
         "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
       },
-      "summary": "미국 빅테크 기업들의 약세는 국내 IT·플랫폼 기업들의 투자 심리에 부정적인 영향을 미치고 있습니다. 성장성 둔화와 규제 리스크가 상존하는 가운데, 종목별 신작 및 활동 계획에 따른 차별화된 흐름이 예상됩니다. 보수적인 접근이 권고되는 구간입니다."
+      "summary": "빅테크와의 AI 인프라 협력이 국내 소프트웨어 기업의 기술적 우위를 뒷받침하고 있습니다. 다만, 미국 기술주 전반의 조정과 함께 국내 플랫폼 기업들의 주가도 동반 하락 압력을 받고 있습니다. 2028년까지의 관광 인프라 정책 등 개별 모멘텀이 존재하나, 전반적인 시장 센티먼트 개선이 선행되어야 합니다."
+    },
+    {
+      "usTheme": "반도체",
+      "usSymbols": [
+        "NVDA",
+        "TSM",
+        "AMD",
+        "INTC",
+        "AVGO"
+      ],
+      "krTheme": "반도체 소부장",
+      "rationale": "메모리 반도체 수출의 견조한 증가세가 이어지는 가운데, AI 인프라 투자 수요가 지속되면서 국내 소부장 기업들의 실적 가시성이 부각됨.",
+      "direction": "up",
+      "etf": "SMH",
+      "industryReports": [
+        {
+          "category": "반도체",
+          "title": "Micron 실적 발표에서 주목할 점",
+          "broker": "하나증권",
+          "date": "2026-12-14",
+          "url": "https://stock.naver.com/research/industry/47541",
+          "pdfUrl": "",
+          "summary": "데이터 포인트 및 주간 리뷰: 다시 흔들린 투자심리 - 12월 10일까지 영업일 평균 메모리 반도체 수출금액은 전년 동기 대비 343% 증가한 16.3억 달러를 기록했다. DRAM은 전년동기 대비 486% 증가한 9.0억 달러, NAND는 326% 증가한 1.9억 달러를 기록했다. MCP와 SSD는 각각 350%, 276% 증가한 5.2억 달러와 1.7억 달러를 달성했다. 전년 동기 대비 메모리 전 품목에서 세 자릿수 증가율을 기록하며 견조한 수출 흐름이 이어졌다. 11월 10일까지의 영업일 평균과 비교하면 메모리 수출금액은 2% 증가했다. DRAM은 6% 감소했으나, NAND와 MCP, SSD는 각각 45%, 16%, 25% 증가해 수출 증가세를 견인했다. - 코스피 지수는 3.4% 하락하며 3주 만에 반",
+          "llmSummary": "메모리 반도체 수출이 전 품목에서 전년 동기 대비 세 자릿수 증가율을 기록하며 견조한 흐름을 이어갔다. 국내 반도체 대형주는 지수 부진과 함께 하락했으나, 주주환원 기대감과 견조한 메모리 가격이 하단 지지를 뒷받침하고 있다."
+        },
+        {
+          "category": "반도체",
+          "title": "Nscale 사태: AI 인프라 투자 과정에서 발생한 금융 병목",
+          "broker": "한화투자증권",
+          "date": "2026-12-14",
+          "url": "https://stock.naver.com/research/industry/47537",
+          "pdfUrl": "",
+          "llmSummary": "AI 인프라 전문 기업 Nscale이 대규모 공급계약에도 불구하고 자금조달 리스크를 해소하지 못해 프로젝트 수행에 차질을 빚었다. 이번 사태는 AI 인프라 투자 과정에 내재된 자체 현금창출력 부족과 자금조달의 구조적 병목이 현실화된 사건이다."
+        },
+        {
+          "category": "전기전자",
+          "title": "공급부족이 만드는 판가인상 사이클",
+          "broker": "하나증권",
+          "date": "2026-12-11",
+          "url": "https://stock.naver.com/research/industry/47506",
+          "pdfUrl": ""
+        }
+      ],
+      "stocks": [
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "market": "KOSPI",
+          "per": 4.4,
+          "pbr": 2.65,
+          "roe": 92.5,
+          "revGrowth": 327.9,
+          "beta": 2.48,
+          "debtToEquity": 5.9,
+          "marketCap": 814475183652864,
+          "ret1M": 5.12,
+          "ret3M": -35.02,
+          "ret6M": -45.23,
+          "tradingValue20": 4364649466998,
+          "price": 1155000,
+          "from52WHigh": -61.3,
+          "analystCount": 39,
+          "targetUpside": 136.2,
+          "estPer": 3.25,
+          "industryPer": 4.62,
+          "industryChangePct": -2.4,
+          "dividendYield": 1.9,
+          "targetSource": "야후 애널리스트 39명 평균",
+          "opGrowth": 632.06,
+          "epsGrowth": 213.89,
+          "opMargin": 79.66,
+          "interestCoverage": 757.79,
+          "rel1M": 8.13,
+          "rel3M": -7.97,
+          "rel6M": -11.32,
+          "researchCount": 8,
+          "flowFrgn5": -0.339,
+          "flowFrgn20": -0.362,
+          "flowInst5": -0.116,
+          "flowInst20": -0.523,
+          "qScore": 65,
+          "qParts": {
+            "momentum": 21,
+            "valuation": 85,
+            "growth": 100,
+            "health": 99,
+            "sentiment": 100,
+            "flow": 28
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "주주명부폐쇄기간또는기준일설정              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205"
+          },
+          "point": "79.66%의 압도적인 영업이익률과 213.89%의 EPS 성장률로 강력한 펀더멘털을 보유함.",
+          "risk": "베타가 2.48로 매우 높아 시장 하락 시 변동성이 극대화될 수 있음."
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "market": "KOSPI",
+          "per": 5.41,
+          "pbr": 1.85,
+          "roe": 41.6,
+          "revGrowth": 126.9,
+          "beta": 1.62,
+          "debtToEquity": 2.8,
+          "marketCap": 1118097897422848,
+          "ret1M": -12.75,
+          "ret3M": -32.69,
+          "ret6M": -45.78,
+          "tradingValue20": 3254606130915,
+          "price": 171700,
+          "from52WHigh": -54.2,
+          "analystCount": 36,
+          "targetUpside": 146.8,
+          "estPer": 3.79,
+          "industryPer": 4.62,
+          "industryChangePct": -2.4,
+          "dividendYield": 3.37,
+          "targetSource": "야후 애널리스트 36명 평균",
+          "opGrowth": 783.12,
+          "epsGrowth": 534.59,
+          "opMargin": 55.03,
+          "interestCoverage": 368.37,
+          "rel1M": -9.74,
+          "rel3M": -5.64,
+          "rel6M": -11.87,
+          "researchCount": 8,
+          "flowFrgn5": -0.236,
+          "flowFrgn20": -0.198,
+          "flowInst5": 0.001,
+          "flowInst20": 0.063,
+          "qScore": 63,
+          "qParts": {
+            "momentum": 11,
+            "valuation": 84,
+            "growth": 100,
+            "health": 100,
+            "sentiment": 100,
+            "flow": 42
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185"
+          },
+          "point": "55.03%의 영업이익률과 534.59%의 EPS 성장률을 기록하며 강력한 이익 회복세를 보임.",
+          "risk": "52주 고점 대비 -54.2% 하락하여 기술적 추세가 약세 국면에 머물러 있음."
+        },
+        {
+          "code": "240810",
+          "name": "원익IPS",
+          "market": "KOSDAQ",
+          "per": 22.76,
+          "pbr": 3.09,
+          "roe": 14.7,
+          "revGrowth": 25.8,
+          "beta": 1.61,
+          "debtToEquity": 0.4,
+          "marketCap": 3347511246848,
+          "ret1M": -1.85,
+          "ret3M": -37.62,
+          "ret6M": -62.47,
+          "tradingValue20": 48540762545,
+          "price": 68800,
+          "from52WHigh": -63.4,
+          "analystCount": 14,
+          "targetUpside": 86.8,
+          "estPer": 18.5,
+          "industryPer": 4.62,
+          "industryChangePct": -2.4,
+          "dividendYield": 0.3,
+          "targetSource": "야후 애널리스트 14명 평균",
+          "opGrowth": 142.03,
+          "epsGrowth": -88.22,
+          "opMargin": 19.73,
+          "interestCoverage": 43338.0,
+          "rel1M": -6.78,
+          "rel3M": -25.34,
+          "rel6M": -36.11,
+          "researchCount": 1,
+          "flowFrgn5": -0.306,
+          "flowFrgn20": 0.402,
+          "flowInst5": -0.194,
+          "flowInst20": -0.657,
+          "qScore": 41,
+          "qParts": {
+            "momentum": 5,
+            "valuation": 54,
+            "growth": 57,
+            "health": 90,
+            "sentiment": 25,
+            "flow": 34
+          },
+          "recentFiling": {
+            "date": "2026-12-14",
+            "title": "주주명부폐쇄기간또는기준일설정              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900114"
+          },
+          "point": "목표가 괴리율이 86.8%로 높아 향후 반등 시 높은 수익 잠재력을 보유함.",
+          "risk": "EPS 성장률이 -88.22%로 급감하여 단기 실적 변동성이 매우 큼."
+        },
+        {
+          "code": "039030",
+          "name": "이오테크닉스",
+          "market": "KOSDAQ",
+          "per": 33.2,
+          "pbr": 4.67,
+          "roe": 15.0,
+          "revGrowth": 31.5,
+          "beta": 1.49,
+          "debtToEquity": 0.9,
+          "marketCap": 3566509752320,
+          "ret1M": -10.23,
+          "ret3M": -35.02,
+          "ret6M": -52.7,
+          "tradingValue20": 31863901625,
+          "price": 289500,
+          "from52WHigh": -53.5,
+          "analystCount": 4,
+          "targetUpside": 104.2,
+          "industryPer": 4.62,
+          "industryChangePct": -2.4,
+          "dividendYield": 0.42,
+          "targetSource": "야후 애널리스트 4명 평균",
+          "opGrowth": 80.96,
+          "epsGrowth": -6.35,
+          "opMargin": 35.59,
+          "interestCoverage": 1298.17,
+          "rel1M": -15.16,
+          "rel3M": -22.74,
+          "rel6M": -26.34,
+          "researchCount": 1,
+          "flowFrgn5": 0.443,
+          "flowFrgn20": 0.991,
+          "flowInst5": -0.494,
+          "flowInst20": -1.223,
+          "qScore": 41,
+          "qParts": {
+            "momentum": 0,
+            "valuation": 41,
+            "growth": 68,
+            "health": 91,
+            "sentiment": 25,
+            "flow": 49
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900618"
+          },
+          "point": "35.59%의 영업이익률을 기록하며 기술적 경쟁력을 바탕으로 안정적인 수익성을 유지함.",
+          "risk": "52주 고점 대비 -53.5% 하락하여 주가 회복을 위한 모멘텀이 부족함."
+        }
+      ],
+      "etfReturns": {
+        "ret1W": -3.15,
+        "ret1M": -15.85,
+        "ret3M": -24.92,
+        "ret6M": -33.51,
+        "retYTD": 9.72
+      },
+      "etfRank": 13,
+      "etfRankOf": 13,
+      "scorecard": {
+        "etf": "SMH",
+        "name": "Semiconductors",
+        "score": 22,
+        "maxScore": 100,
+        "rawScore": 9,
+        "rawMax": 40,
+        "verdict": "UW",
+        "parts": [
+          {
+            "key": "macro",
+            "label": "매크로 적합도",
+            "score": 2,
+            "max": 5,
+            "note": "국면 선호 섹터 아님 (중립)"
+          },
+          {
+            "key": "sentiment",
+            "label": "센티먼트 정합성",
+            "score": 1,
+            "max": 5,
+            "note": "Fear(22) — 저베타 우위 (β 2.54)"
+          },
+          {
+            "key": "momentum",
+            "label": "상대 모멘텀 합성",
+            "score": 0,
+            "max": 5,
+            "note": "SPY 대비 합성 -16.4%p (1M/3M/6M)"
+          },
+          {
+            "key": "high52w",
+            "label": "52주 고점 근접",
+            "score": 1,
+            "max": 5,
+            "note": "52주 고점 대비 -38.8%"
+          },
+          {
+            "key": "accel",
+            "label": "추세 가속",
+            "score": 0,
+            "max": 5,
+            "note": "3M 가속도 -16.3%p"
+          },
+          {
+            "key": "valuation",
+            "label": "밸류에이션 매력도",
+            "score": 4,
+            "max": 5,
+            "note": "PE 22.1 vs 중앙값 23.4 (0.94배)"
+          },
+          {
+            "key": "lowvol",
+            "label": "저변동·하방 방어",
+            "score": 0,
+            "max": 5,
+            "note": "실현변동성 63.9% (60일 연율) · MDD -40.2%"
+          },
+          {
+            "key": "riskonoff",
+            "label": "리스크 온/오프 정합성",
+            "score": 1,
+            "max": 5,
+            "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 2.54)"
+          }
+        ],
+        "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
+      },
+      "summary": "메모리 반도체 수출 증가와 AI 인프라 수요가 실적 가시성을 높이고 있으나, 글로벌 반도체 지수 급락의 영향권에 있습니다. AI 인프라 투자 과정의 자금조달 병목 현상이 현실화되면서 리스크가 부각되고 있습니다. 대형주의 주주환원 기대감은 하단을 지지하나, 소부장 기업들의 변동성 확대에 유의해야 합니다."
+    },
+    {
+      "usTheme": "에너지",
+      "usSymbols": [
+        "XOM",
+        "CVX",
+        "SLB",
+        "EOG"
+      ],
+      "krTheme": "정유·에너지",
+      "rationale": "WTI 등 국제 유가 하락과 정제마진 약세가 국내 정유 및 에너지 관련 기업의 수익성 우려를 자극할 수 있음.",
+      "direction": "down",
+      "etf": "XLE",
+      "industryReports": [
+        {
+          "category": "석유화학",
+          "title": "정유화학 Weekly - 부족한 재고 레벨과 달라진 재고의 방향",
+          "broker": "유진투자증권",
+          "date": "2026-12-15",
+          "url": "https://stock.naver.com/research/industry/47546",
+          "pdfUrl": "",
+          "summary": "주간 주요 제품 가격변화 - 정유:WTI(-4.3%), 휘발유(-0.7%), 등유(-7.4%), 경유(-7.5%), 고유황중유(-2.4%) - 화학: 에탄(-11.5%), 톨루엔(+9.6%), 자일렌(-6.6%), 에틸렌(-4.0%), 프로판(-3.0%) - 태양광: 웨이퍼(-7.8%), 셀(-5.6%), 폴리실리콘(-2.5%), 모듈(-1.3%)"
+        },
+        {
+          "category": "유틸리티",
+          "title": "10월 전력통계월보: 낮은 SMP에도 방심은 금물",
+          "broker": "하나증권",
+          "date": "2026-12-14",
+          "url": "https://stock.naver.com/research/industry/47539",
+          "pdfUrl": "",
+          "llmSummary": "10월 전력판매량과 판매금액은 전년 동기 대비 소폭 증감하며 보합세를 나타냈다. 산업용 판매량이 증가했으나 추세적 회복을 단정하기 이르며, 향후 지역 전기요금제 시행에 따른 단가 하락 가능성에 주의가 필요하다."
+        },
+        {
+          "category": "에너지",
+          "title": "2027년 상반기 유가 저점 형성 가능성에 대비",
+          "broker": "하나증권",
+          "date": "2026-12-14",
+          "url": "https://stock.naver.com/research/industry/47536",
+          "pdfUrl": ""
+        }
+      ],
+      "stocks": [
+        {
+          "code": "078930",
+          "name": "GS",
+          "market": "KOSPI",
+          "per": 2.75,
+          "pbr": 0.43,
+          "roe": 14.5,
+          "revGrowth": 11.2,
+          "beta": 0.67,
+          "debtToEquity": 40.8,
+          "marketCap": 7233182629888,
+          "ret1M": -8.17,
+          "ret3M": -35.8,
+          "ret6M": 5.38,
+          "tradingValue20": 37258354765,
+          "price": 76400,
+          "from52WHigh": -42.6,
+          "analystCount": 6,
+          "targetUpside": 64.9,
+          "estPer": 2.88,
+          "industryPer": 3.91,
+          "industryChangePct": -3.18,
+          "dividendYield": 3.63,
+          "targetSource": "야후 애널리스트 6명 평균",
+          "opGrowth": 46.43,
+          "epsGrowth": 90.22,
+          "opMargin": 17.53,
+          "interestCoverage": 7.68,
+          "rel1M": -5.16,
+          "rel3M": -8.75,
+          "rel6M": 39.29,
+          "researchCount": 1,
+          "flowFrgn5": 0.575,
+          "flowFrgn20": 0.549,
+          "flowInst5": -0.727,
+          "flowInst20": -0.082,
+          "qScore": 62,
+          "qParts": {
+            "momentum": 35,
+            "valuation": 97,
+            "growth": 79,
+            "health": 77,
+            "sentiment": 25,
+            "flow": 56
+          },
+          "recentFiling": {
+            "date": "2026-11-27",
+            "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001580"
+          },
+          "point": "17.53%의 영업이익률과 90.22%의 EPS 성장률을 기록하며 에너지 섹터 내에서 견조한 실적을 보임.",
+          "risk": "52주 고점 대비 -42.6% 하락하여 에너지 업황 둔화의 직접적인 영향을 받고 있음."
+        },
+        {
+          "code": "047050",
+          "name": "포스코인터내셔널",
+          "market": "KOSPI",
+          "per": 9.2,
+          "pbr": 1.35,
+          "roe": 14.4,
+          "revGrowth": 9.6,
+          "beta": 1.55,
+          "debtToEquity": 92.1,
+          "marketCap": 9084690497536,
+          "ret1M": 7.57,
+          "ret3M": -7.63,
+          "ret6M": -7.76,
+          "tradingValue20": 21622241370,
+          "price": 53300,
+          "from52WHigh": -41.6,
+          "analystCount": 10,
+          "targetUpside": 64.0,
+          "estPer": 9.02,
+          "industryPer": 8.61,
+          "industryChangePct": -3.22,
+          "dividendYield": 4.51,
+          "targetSource": "야후 애널리스트 10명 평균",
+          "opGrowth": 23.96,
+          "epsGrowth": 93.71,
+          "opMargin": 4.44,
+          "interestCoverage": 4.88,
+          "rel1M": 10.58,
+          "rel3M": 19.42,
+          "rel6M": 26.15,
+          "researchCount": 8,
+          "flowFrgn5": -0.723,
+          "flowFrgn20": -0.211,
+          "flowInst5": 0.891,
+          "flowInst20": 0.687,
+          "qScore": 66,
+          "qParts": {
+            "momentum": 62,
+            "valuation": 85,
+            "growth": 67,
+            "health": 50,
+            "sentiment": 100,
+            "flow": 56
+          },
+          "recentFiling": {
+            "date": "2026-11-26",
+            "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000008"
+          },
+          "point": "93.71%의 높은 EPS 성장률을 기록하며 이익 성장 모멘텀이 매우 강력함.",
+          "risk": "영업이익률이 4.44%로 낮아 수익성 개선을 위한 비용 관리가 중요함."
+        },
+        {
+          "code": "096770",
+          "name": "SK이노베이션",
+          "market": "KOSPI",
+          "per": 10.26,
+          "pbr": 0.61,
+          "roe": -0.4,
+          "revGrowth": 39.7,
+          "beta": 1.42,
+          "debtToEquity": 97.5,
+          "marketCap": 15740563357696,
+          "ret1M": -13.47,
+          "ret3M": -36.12,
+          "ret6M": -12.82,
+          "tradingValue20": 46264395325,
+          "price": 92500,
+          "from52WHigh": -44.1,
+          "analystCount": 18,
+          "targetUpside": 100.3,
+          "estPer": 3.73,
+          "industryPer": 3.91,
+          "industryChangePct": -3.18,
+          "targetSource": "야후 애널리스트 18명 평균",
+          "opGrowth": 532.52,
+          "epsGrowth": -83.94,
+          "opMargin": 12.87,
+          "interestCoverage": 10.77,
+          "rel1M": -10.46,
+          "rel3M": -9.07,
+          "rel6M": 21.09,
+          "researchCount": 5,
+          "flowFrgn5": -0.169,
+          "flowFrgn20": 0.085,
+          "flowInst5": -0.169,
+          "flowInst20": -0.772,
+          "qScore": 53,
+          "qParts": {
+            "momentum": 29,
+            "valuation": 71,
+            "growth": 66,
+            "health": 62,
+            "sentiment": 100,
+            "flow": 33
+          },
+          "recentFiling": {
+            "date": "2026-12-10",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000143"
+          },
+          "point": "목표가 괴리율이 100.3%로 매우 높아 향후 업황 회복 시 주가 반등 탄력이 클 것으로 예상됨.",
+          "risk": "ROE가 -0.4%로 마이너스이며, EPS 성장률이 -83.94%로 실적 부진이 심화됨."
+        },
+        {
+          "code": "010950",
+          "name": "S-Oil",
+          "market": "KOSPI",
+          "per": 3.91,
+          "pbr": 0.99,
+          "roe": 28.9,
+          "revGrowth": 42.2,
+          "beta": 0.87,
+          "debtToEquity": 76.3,
+          "marketCap": 11304444100608,
+          "ret1M": -8.83,
+          "ret3M": -35.27,
+          "ret6M": -12.34,
+          "tradingValue20": 30176040025,
+          "price": 97100,
+          "from52WHigh": -45.2,
+          "analystCount": 18,
+          "targetUpside": 85.3,
+          "estPer": 3.22,
+          "industryPer": 3.91,
+          "industryChangePct": -3.18,
+          "dividendYield": 1.18,
+          "targetSource": "야후 애널리스트 18명 평균",
+          "opGrowth": 513.68,
+          "epsGrowth": 2171.3,
+          "opMargin": 11.75,
+          "interestCoverage": 0.85,
+          "rel1M": -5.82,
+          "rel3M": -8.22,
+          "rel6M": 21.57,
+          "researchCount": 4,
+          "flowFrgn5": -0.545,
+          "flowFrgn20": 0.096,
+          "flowInst5": 0.527,
+          "flowInst20": -0.06,
+          "qScore": 65,
+          "qParts": {
+            "momentum": 33,
+            "valuation": 90,
+            "growth": 100,
+            "health": 59,
+            "sentiment": 100,
+            "flow": 50
+          },
+          "recentFiling": {
+            "date": "2026-12-11",
+            "title": "단일판매ㆍ공급계약체결              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354"
+          },
+          "point": "28.9%의 높은 ROE와 2171.3%의 폭발적인 EPS 성장률을 기록하며 이익 회복력이 돋보임.",
+          "risk": "52주 고점 대비 -45.2% 하락하여 유가 하락에 따른 투자 심리 위축이 지속됨."
+        }
+      ],
+      "etfReturns": {
+        "ret1W": -9.1,
+        "ret1M": -12.32,
+        "ret3M": -10.51,
+        "ret6M": 4.25,
+        "retYTD": 27.25
+      },
+      "etfRank": 11,
+      "etfRankOf": 13,
+      "scorecard": {
+        "etf": "XLE",
+        "name": "Energy",
+        "score": 62,
+        "maxScore": 100,
+        "rawScore": 25,
+        "rawMax": 40,
+        "verdict": "N",
+        "parts": [
+          {
+            "key": "macro",
+            "label": "매크로 적합도",
+            "score": 5,
+            "max": 5,
+            "note": "과열 국면 선호 섹터"
+          },
+          {
+            "key": "sentiment",
+            "label": "센티먼트 정합성",
+            "score": 5,
+            "max": 5,
+            "note": "Fear(22) — 저베타 우위 (β -0.22)"
+          },
+          {
+            "key": "momentum",
+            "label": "상대 모멘텀 합성",
+            "score": 3,
+            "max": 5,
+            "note": "SPY 대비 합성 +1.1%p (1M/3M/6M)"
+          },
+          {
+            "key": "high52w",
+            "label": "52주 고점 근접",
+            "score": 2,
+            "max": 5,
+            "note": "52주 고점 대비 -18.7%"
+          },
+          {
+            "key": "accel",
+            "label": "추세 가속",
+            "score": 0,
+            "max": 5,
+            "note": "3M 가속도 -25.3%p"
+          },
+          {
+            "key": "valuation",
+            "label": "밸류에이션 매력도",
+            "score": 5,
+            "max": 5,
+            "note": "PE 12.6 vs 중앙값 23.4 (0.54배)"
+          },
+          {
+            "key": "lowvol",
+            "label": "저변동·하방 방어",
+            "score": 0,
+            "max": 5,
+            "note": "실현변동성 26.2% (60일 연율) · MDD -18.7%"
+          },
+          {
+            "key": "riskonoff",
+            "label": "리스크 온/오프 정합성",
+            "score": 5,
+            "max": 5,
+            "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β -0.22)"
+          }
+        ],
+        "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
+      },
+      "summary": "국제 유가 하락과 정제마진 약세가 국내 에너지 기업의 수익성에 부정적인 영향을 미치고 있습니다. 2027년 상반기 유가 저점 형성 가능성이 제기되는 등 업황 둔화 우려가 큽니다. 정유사들의 설비 투자 노력에도 불구하고 단기적인 실적 모멘텀은 약화될 것으로 예상됩니다."
     },
     {
       "usTheme": "소재",
       "usSymbols": [
-        "FCX",
-        "NEM",
-        "SHW",
         "APD",
-        "LIN"
+        "LIN",
+        "SHW",
+        "FCX",
+        "NEM"
       ],
       "krTheme": "소재·화학",
-      "rationale": "글로벌 소재 기업들의 주가 하락은 원자재 가격 변동성과 맞물려 국내 소재·화학 섹터의 투자 매력을 낮추는 요인임.",
+      "rationale": "중국의 철강 수급 개선 지연과 탄소 비용 부담 증가 이슈가 국내 소재 및 화학 업종의 투자 심리에 부정적 영향을 미침.",
       "direction": "down",
       "etf": "XLB",
       "industryReports": [
+        {
+          "category": "철강금속",
+          "title": "탄소 비용의 변곡점인 2027년, 중장기 변수는 판가 전가 여부",
+          "broker": "한화투자증권",
+          "date": "2026-12-15",
+          "url": "https://stock.naver.com/research/industry/47554",
+          "pdfUrl": "",
+          "summary": "2027년 고로 2사의 탄소 비용 약 2,300억 원 추정, 영업이익 대비 부담은 현대제철이 최대 이 글의 탄소 비용은 무상할당과 이월분을 넘는 배출을 메우는 배출권 구매액(직접 비용)과 발전 부문의 배출권 비용 가운데 전기요금에 실리는 몫(간접 비용)의 합이다. 당사 실적 모델과 별도로 계산했으나 2027년 배출 변화는 당사 판매량 추정을 따랐고, 영업이익 대비 부담은 당사 영업이익 추정치를 기준으로 했다. 기본 시나리오에서 ① 두 회사의 2027년 비용은 약 2,320억 원(POSCO홀딩스 약 1,070억, 현대제철 약 1,240억 원)이며 그중 약 90%가 배출권이다. ② 2026년 대비 늘어나는 비용은 약 1,470억 원이고, 그중 약 70%가 배출권 구매를 시작하는 POSCO홀딩스 몫이다. ③ 영업",
+          "llmSummary": "2027년 고로 2사의 탄소 비용은 배출권 구매와 간접 비용을 중심으로 증가할 것으로 추정된다. POSCO홀딩스는 비용 증가분의 상당 부분이 배출권 구매에서 비롯되며, 영업이익 대비 부담은 현대제철이 더 클 것으로 분석된다."
+        },
         {
           "category": "철강금속",
           "title": "중국 중앙경제공작회의, 철강 수급 개선은 아직 일러",
@@ -2973,8 +2680,7 @@
           "date": "2026-12-14",
           "url": "https://stock.naver.com/research/industry/47533",
           "pdfUrl": "",
-          "summary": "철강금속 주요 지표 동향 - 국내 철강가격(원/톤) 열연 유통가: 91만원(WoW, 0.0%), 열연 수입유통가: 85만원(WoW, 0.0%), 철근 유통가: 76.5만원(WoW, -3.2%), 후판 유통가: 100만원(WoW, 0.0%) - 해외 철강가격(달러/숏톤, 위안/톤) (1 Short Ton=907kg)* 미국 열연 유통가: 1,293달러(WoW, 0.0%), 중국 열연 유통가: 3,146위안(WoW, -1.6%), 중국 냉연 유통가: 3,645위안(WoW, -0.7%), 중국 철근 유통가: 3,148위안(WoW, -0.9%) - 원재료 가격(달러/톤, 원/톤, 달러/톤) 중국 철광석 수입가: 88달러(WoW, -4.0%), 한국 스크랩가: 38.4만원(WoW, -2.5%), 호주 원료탄(FOB)",
-          "llmSummary": "국내외 철강 가격은 겨울철 비수기 수요 부진과 원재료 가격 하락으로 약세를 보이고 있다. 중국의 철강 유통가격 또한 수요 부진으로 하락 마감했으며, 미 달러 강세와 금리 인상 우려가 산업용 금속 가격 전반에 하방 압력으로 작용하고 있다."
+          "llmSummary": "국내외 철강 및 원재료 가격은 겨울철 비수기 수요 부진과 미 달러화 강세 등의 영향으로 전반적인 약세를 기록했다. 중국 중심의 철강 수급 개선 시그널은 아직 뚜렷하지 않은 상태이다."
         },
         {
           "category": "석유화학",
@@ -2983,19 +2689,180 @@
           "date": "2026-12-14",
           "url": "https://stock.naver.com/research/industry/47509",
           "pdfUrl": "",
-          "llmSummary": "정제마진은 과거 대비 높은 수준을 유지하고 있으나, 글로벌 공급 공백과 노후 설비 폐쇄로 수급이 타이트한 상황이다. 미국 정유사들이 노후 설비 재가동에 대규모 투자를 단행하는 것은 정유업 호황이 지속될 것이라는 전망을 반영하며, 향후 정제마진 강세가 지속될 것으로 예상된다."
-        },
-        {
-          "category": "철강금속",
-          "title": "신한 자동차/철강금속 Weekly(2026.12.11)",
-          "broker": "신한투자증권",
-          "date": "2026-12-11",
-          "url": "https://stock.naver.com/research/industry/47507",
-          "pdfUrl": "",
-          "llmSummary": "중국 철강산업은 부동산 경기 침체에 따른 건설용 철강재 수요 위축으로 고로 정비 및 감산을 강화하고 있다. 12월에도 일평균 쇳물 생산량 감소가 지속될 전망이며, 생산자원 배분 변화를 통해 구조적 수요 위축에 대응하고 있다."
+          "llmSummary": "아시아 및 중동의 노후 정제설비 부활 움직임에도 불구하고 글로벌 수급이 타이트해 정제마진은 당분간 강세를 유지할 전망이다. 정유사들은 대규모 자금을 투입해서라도 설비 확보에 나서며 업황 호황 지속에 대한 기대를 반영하고 있다."
         }
       ],
       "stocks": [
+        {
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "market": "KOSPI",
+          "per": 362.03,
+          "pbr": 4.07,
+          "roe": 1.2,
+          "revGrowth": -4.6,
+          "beta": 1.84,
+          "debtToEquity": 92.3,
+          "marketCap": 16179310624768,
+          "ret1M": 6.75,
+          "ret3M": -1.83,
+          "ret6M": -8.78,
+          "tradingValue20": 48335435360,
+          "price": 181900,
+          "from52WHigh": -39.3,
+          "analystCount": 25,
+          "targetUpside": -6.7,
+          "estPer": 361.31,
+          "industryPer": null,
+          "industryChangePct": -1.27,
+          "dividendYield": 0.13,
+          "targetSource": "야후 애널리스트 25명 평균",
+          "dataWarnings": [
+            "업종PER 이상치(-58.58) 제외"
+          ],
+          "opGrowth": 32.58,
+          "epsGrowth": -2.94,
+          "opMargin": 8.65,
+          "interestCoverage": 3.5,
+          "rel1M": 9.76,
+          "rel3M": 25.22,
+          "rel6M": 25.13,
+          "researchCount": 8,
+          "flowFrgn5": -0.032,
+          "flowFrgn20": 0.423,
+          "flowInst5": -0.027,
+          "flowInst20": 0.117,
+          "qScore": 50,
+          "qParts": {
+            "momentum": 66,
+            "valuation": 20,
+            "growth": 37,
+            "health": 43,
+            "sentiment": 100,
+            "flow": 55
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801519"
+          },
+          "point": "4.07배의 PBR을 기록하며 시장의 성장 기대감이 반영되어 있으나, 현재는 조정 국면임.",
+          "risk": "PER이 362.03배로 매우 높아 밸류에이션 부담이 극심하며, EPS 성장률이 -2.94%로 정체됨."
+        },
+        {
+          "code": "051910",
+          "name": "LG화학",
+          "market": "KOSPI",
+          "per": null,
+          "pbr": 0.63,
+          "roe": -8.3,
+          "revGrowth": 34.0,
+          "beta": 1.44,
+          "debtToEquity": 81.6,
+          "marketCap": 19999288721408,
+          "ret1M": 12.56,
+          "ret3M": -6.41,
+          "ret6M": -25.94,
+          "tradingValue20": 48083372265,
+          "price": 255500,
+          "from52WHigh": -41.6,
+          "analystCount": 23,
+          "targetUpside": 37.4,
+          "estPer": null,
+          "industryPer": null,
+          "industryChangePct": -1.27,
+          "dividendYield": 0.77,
+          "targetSource": "야후 애널리스트 23명 평균",
+          "dataWarnings": [
+            "추정PER 이상치(-29.84) 제외",
+            "업종PER 이상치(-58.58) 제외"
+          ],
+          "opGrowth": -17.44,
+          "epsGrowth": -27.5,
+          "opMargin": 3.62,
+          "interestCoverage": 1.29,
+          "fwdPer": 14.31,
+          "rel1M": 15.57,
+          "rel3M": 20.64,
+          "rel6M": 7.97,
+          "researchCount": 5,
+          "flowFrgn5": -0.334,
+          "flowFrgn20": -0.121,
+          "flowInst5": 0.428,
+          "flowInst20": 0.372,
+          "qScore": 54,
+          "qParts": {
+            "momentum": 56,
+            "valuation": 89,
+            "growth": 31,
+            "health": 28,
+            "sentiment": 100,
+            "flow": 55
+          },
+          "recentFiling": {
+            "date": "2026-12-04",
+            "title": "기업설명회(IR)개최(안내공시)              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800621"
+          },
+          "point": "목표가 괴리율이 37.4%로 저평가 매력이 존재하며, 34.0%의 매출 성장률을 기록함.",
+          "risk": "ROE가 -8.3%로 마이너스이며, EPS 성장률이 -27.5%로 이익 모멘텀이 약화됨."
+        },
+        {
+          "code": "011780",
+          "name": "금호석유화학",
+          "market": "KOSPI",
+          "per": 7.73,
+          "pbr": 0.39,
+          "roe": 5.8,
+          "revGrowth": 16.9,
+          "beta": 1.04,
+          "debtToEquity": 12.2,
+          "marketCap": 2563093299200,
+          "ret1M": 3.81,
+          "ret3M": -19.22,
+          "ret6M": -18.1,
+          "tradingValue20": 5943743785,
+          "price": 100900,
+          "from52WHigh": -37.8,
+          "analystCount": 14,
+          "targetUpside": 47.5,
+          "estPer": 6.87,
+          "industryPer": null,
+          "industryChangePct": -1.27,
+          "dividendYield": 1.65,
+          "targetSource": "야후 애널리스트 14명 평균",
+          "dataWarnings": [
+            "업종PER 이상치(-58.58) 제외"
+          ],
+          "opGrowth": -0.36,
+          "epsGrowth": -13.05,
+          "opMargin": -1.08,
+          "interestCoverage": 6.25,
+          "rel1M": 6.82,
+          "rel3M": 7.83,
+          "rel6M": 15.81,
+          "researchCount": 3,
+          "flowFrgn5": -0.263,
+          "flowFrgn20": -0.538,
+          "flowInst5": 0.211,
+          "flowInst20": 0.54,
+          "qScore": 55,
+          "qParts": {
+            "momentum": 49,
+            "valuation": 97,
+            "growth": 31,
+            "health": 53,
+            "sentiment": 75,
+            "flow": 49
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "최대주주등소유주식변동신고서              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800694"
+          },
+          "point": "PER 7.73배로 밸류에이션 매력이 높으며, 47.5%의 목표가 괴리율을 보유함.",
+          "risk": "영업이익률이 -1.08%로 적자 전환하여 수익성 회복이 시급함."
+        },
         {
           "code": "011170",
           "name": "롯데케미칼",
@@ -3006,237 +2873,67 @@
           "revGrowth": 12.7,
           "beta": 1.29,
           "debtToEquity": 53.6,
-          "marketCap": 2204434956288,
-          "ret1M": 12.59,
-          "ret3M": -20.4,
-          "ret6M": -30.61,
-          "tradingValue20": 4253695800,
-          "price": 52300,
-          "from52WHigh": -56.2,
+          "marketCap": 2191790047232,
+          "ret1M": 14.04,
+          "ret3M": -20.61,
+          "ret6M": -31.45,
+          "tradingValue20": 4432514122,
+          "price": 52000,
+          "from52WHigh": -56.5,
           "analystCount": 16,
-          "targetUpside": 34.2,
+          "targetUpside": 35.0,
           "estPer": null,
           "industryPer": null,
-          "industryChangePct": 3.96,
-          "dividendYield": 2.06,
+          "industryChangePct": -1.27,
+          "dividendYield": 1.91,
           "targetSource": "야후 애널리스트 16명 평균",
           "dataWarnings": [
-            "추정PER 이상치(-5.36) 제외",
-            "업종PER 이상치(-56.25) 제외"
+            "추정PER 이상치(-5.39) 제외",
+            "업종PER 이상치(-58.58) 제외"
           ],
           "epsGrowth": -95.38,
           "opMargin": -5.22,
-          "rel1M": 17.8,
-          "rel3M": 7.78,
-          "rel6M": 3.88,
+          "rel1M": 17.05,
+          "rel3M": 6.44,
+          "rel6M": 2.46,
           "researchCount": 4,
-          "flowFrgn5": -0.095,
-          "flowFrgn20": 0.008,
-          "flowInst5": 0.36,
-          "flowInst20": 0.089,
-          "qScore": 50,
+          "flowFrgn5": -0.204,
+          "flowFrgn20": -0.056,
+          "flowInst5": 0.259,
+          "flowInst20": 0.11,
+          "qScore": 48,
           "qParts": {
-            "momentum": 47,
-            "valuation": 94,
+            "momentum": 44,
+            "valuation": 95,
             "growth": 23,
             "health": 25,
             "sentiment": 100,
-            "flow": 58
+            "flow": 52
           },
           "recentFiling": {
             "date": "2026-12-10",
             "title": "투자판단관련주요경영사항              ",
             "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800962"
           },
-          "point": "낮은 PBR(0.18)로 인한 극단적 저평가 상태.",
-          "risk": "마이너스 영업이익률과 EPS 성장률 급락."
-        },
-        {
-          "code": "051910",
-          "name": "LG화학",
-          "market": "KOSPI",
-          "per": null,
-          "pbr": 0.64,
-          "roe": -8.3,
-          "revGrowth": 34.0,
-          "beta": 1.44,
-          "debtToEquity": 81.6,
-          "marketCap": 20468939620352,
-          "ret1M": 12.72,
-          "ret3M": -6.77,
-          "ret6M": -17.38,
-          "tradingValue20": 46510345190,
-          "price": 261500,
-          "from52WHigh": -40.2,
-          "analystCount": 23,
-          "targetUpside": 34.2,
-          "estPer": null,
-          "industryPer": null,
-          "industryChangePct": 3.96,
-          "dividendYield": 0.81,
-          "targetSource": "야후 애널리스트 23명 평균",
-          "dataWarnings": [
-            "추정PER 이상치(-30.37) 제외",
-            "업종PER 이상치(-56.25) 제외"
-          ],
-          "opGrowth": -17.44,
-          "epsGrowth": -27.5,
-          "opMargin": 3.62,
-          "interestCoverage": 1.29,
-          "fwdPer": 14.65,
-          "rel1M": 17.93,
-          "rel3M": 21.41,
-          "rel6M": 17.11,
-          "researchCount": 5,
-          "flowFrgn5": -0.284,
-          "flowFrgn20": -0.034,
-          "flowInst5": 0.483,
-          "flowInst20": 0.236,
-          "qScore": 56,
-          "qParts": {
-            "momentum": 63,
-            "valuation": 86,
-            "growth": 31,
-            "health": 28,
-            "sentiment": 100,
-            "flow": 58
-          },
-          "recentFiling": {
-            "date": "2026-12-04",
-            "title": "기업설명회(IR)개최(안내공시)              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800621"
-          },
-          "point": "매출 성장률(34.0%)은 양호하나 수익성 개선이 관건.",
-          "risk": "마이너스 ROE와 52주 고점 대비 큰 폭의 조정."
-        },
-        {
-          "code": "011780",
-          "name": "금호석유화학",
-          "market": "KOSPI",
-          "per": 7.82,
-          "pbr": 0.39,
-          "roe": 5.8,
-          "revGrowth": 16.9,
-          "beta": 1.04,
-          "debtToEquity": 12.2,
-          "marketCap": 2613897854976,
-          "ret1M": 5.54,
-          "ret3M": -18.85,
-          "ret6M": -14.04,
-          "tradingValue20": 5926571160,
-          "price": 102900,
-          "from52WHigh": -36.6,
-          "analystCount": 14,
-          "targetUpside": 44.6,
-          "estPer": 6.94,
-          "industryPer": null,
-          "industryChangePct": 3.96,
-          "dividendYield": 1.74,
-          "targetSource": "야후 애널리스트 14명 평균",
-          "dataWarnings": [
-            "업종PER 이상치(-56.25) 제외"
-          ],
-          "opGrowth": -0.36,
-          "epsGrowth": -13.05,
-          "opMargin": -1.08,
-          "interestCoverage": 6.25,
-          "rel1M": 10.75,
-          "rel3M": 9.33,
-          "rel6M": 20.45,
-          "researchCount": 3,
-          "flowFrgn5": -0.209,
-          "flowFrgn20": -0.438,
-          "flowInst5": 0.253,
-          "flowInst20": 0.459,
-          "qScore": 57,
-          "qParts": {
-            "momentum": 56,
-            "valuation": 97,
-            "growth": 31,
-            "health": 53,
-            "sentiment": 75,
-            "flow": 51
-          },
-          "recentFiling": {
-            "date": "2026-12-08",
-            "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800618"
-          },
-          "point": "낮은 PER(7.82)과 PBR(0.39)로 밸류에이션 매력 부각.",
-          "risk": "기관 수급 이탈과 영업이익률 저하."
-        },
-        {
-          "code": "003670",
-          "name": "포스코퓨처엠",
-          "market": "KOSPI",
-          "per": 371.37,
-          "pbr": 4.17,
-          "roe": 1.2,
-          "revGrowth": -4.6,
-          "beta": 1.84,
-          "debtToEquity": 92.3,
-          "marketCap": 16579568861184,
-          "ret1M": 7.62,
-          "ret3M": -3.42,
-          "ret6M": 0.92,
-          "tradingValue20": 46953821120,
-          "price": 186400,
-          "from52WHigh": -37.8,
-          "analystCount": 25,
-          "targetUpside": -9.0,
-          "estPer": 370.63,
-          "industryPer": null,
-          "industryChangePct": 3.96,
-          "dividendYield": 0.14,
-          "targetSource": "야후 애널리스트 25명 평균",
-          "dataWarnings": [
-            "업종PER 이상치(-56.25) 제외"
-          ],
-          "opGrowth": 32.58,
-          "epsGrowth": -2.94,
-          "opMargin": 8.65,
-          "interestCoverage": 3.5,
-          "rel1M": 12.83,
-          "rel3M": 24.76,
-          "rel6M": 35.41,
-          "researchCount": 8,
-          "flowFrgn5": 0.07,
-          "flowFrgn20": 0.457,
-          "flowInst5": 0.08,
-          "flowInst20": 0.153,
-          "qScore": 51,
-          "qParts": {
-            "momentum": 69,
-            "valuation": 18,
-            "growth": 37,
-            "health": 43,
-            "sentiment": 100,
-            "flow": 61
-          },
-          "recentFiling": {
-            "date": "2026-12-03",
-            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000347"
-          },
-          "point": "높은 목표가 괴리율이 존재하나 현재 밸류에이션 부담이 큼.",
-          "risk": "매우 높은 PER(371.37)과 EPS 성장률 둔화."
+          "point": "PBR 0.18배로 극심한 저평가 상태에 있어 자산 가치 대비 주가 하락이 과도함.",
+          "risk": "ROE -9.2%, EPS 성장률 -95.38%로 실적 펀더멘털이 매우 취약함."
         }
       ],
       "etfReturns": {
-        "ret1W": -5.07,
-        "ret1M": -6.19,
-        "ret3M": -2.77,
-        "ret6M": -5.69,
-        "retYTD": 7.83
+        "ret1W": -6.12,
+        "ret1M": -8.1,
+        "ret3M": -4.25,
+        "ret6M": -8.19,
+        "retYTD": 5.41
       },
-      "etfRank": 7,
+      "etfRank": 8,
       "etfRankOf": 13,
       "scorecard": {
         "etf": "XLB",
         "name": "Materials",
-        "score": 80,
+        "score": 78,
         "maxScore": 100,
-        "rawScore": 32,
+        "rawScore": 31,
         "rawMax": 40,
         "verdict": "OW",
         "parts": [
@@ -3252,21 +2949,302 @@
             "label": "센티먼트 정합성",
             "score": 5,
             "max": 5,
-            "note": "Fear(24) — 저베타 우위 (β 0.7)"
+            "note": "Fear(22) — 저베타 우위 (β 0.7)"
           },
           {
             "key": "momentum",
             "label": "상대 모멘텀 합성",
             "score": 4,
             "max": 5,
-            "note": "SPY 대비 합성 +3.2%p (1M/3M/6M)"
+            "note": "SPY 대비 합성 +2.2%p (1M/3M/6M)"
           },
           {
             "key": "high52w",
             "label": "52주 고점 근접",
             "score": 3,
             "max": 5,
-            "note": "52주 고점 대비 -8.9%"
+            "note": "52주 고점 대비 -10.9%"
+          },
+          {
+            "key": "accel",
+            "label": "추세 가속",
+            "score": 2,
+            "max": 5,
+            "note": "3M 가속도 -0.3%p"
+          },
+          {
+            "key": "valuation",
+            "label": "밸류에이션 매력도",
+            "score": 4,
+            "max": 5,
+            "note": "PE 21.7 vs 중앙값 23.4 (0.93배)"
+          },
+          {
+            "key": "lowvol",
+            "label": "저변동·하방 방어",
+            "score": 3,
+            "max": 5,
+            "note": "실현변동성 21.6% (60일 연율) · MDD -12.4% (중앙값보다 얕음)"
+          },
+          {
+            "key": "riskonoff",
+            "label": "리스크 온/오프 정합성",
+            "score": 5,
+            "max": 5,
+            "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.7)"
+          }
+        ],
+        "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
+      },
+      "summary": "중국의 철강 수급 개선 지연과 탄소 비용 부담 증가가 국내 소재 및 화학 업종의 투자 심리를 짓누르고 있습니다. 특히 2027년 탄소 비용 증가가 예상되면서 기업들의 이익 방어 능력이 시험대에 올랐습니다. 업황 회복 시그널이 뚜렷하지 않아 보수적인 접근이 필요합니다."
+    },
+    {
+      "usTheme": "산업재",
+      "usSymbols": [
+        "HON",
+        "GE",
+        "UPS",
+        "CAT",
+        "BA"
+      ],
+      "krTheme": "산업재·기계",
+      "rationale": "글로벌 산업재 섹터의 전반적인 약세와 더불어, 국내 건설업의 매매수급동향 하락세가 관련 종목의 주가 상단을 제한함.",
+      "direction": "down",
+      "etf": "XLI",
+      "industryReports": [
+        {
+          "category": "건설",
+          "title": "사우디, 불가리아 원전 업데이트",
+          "broker": "하나증권",
+          "date": "2026-12-15",
+          "url": "https://stock.naver.com/research/industry/47555",
+          "pdfUrl": "",
+          "summary": "이슈 점검 - 수익률은 건설업이 코스피 대비 2.8%p 상회했다. 지난 주 수급은 기관이 매수, 외인이 매도했다. 기관은 삼성물산을 매수, 삼성E&A를 매도했다. 외인은 삼성물산을 매도했다. 코스피가 3.4% 하락한 가운데, 건설업은 0.6% 하락에 그쳤다. 국내 주택 중심의 종목들이 상대적으로 주가가 양호했다. 엔스케일의 텍사스 데이터센터 중단 소식에 AI 관련 주들이 금요일 크게 하락한 반면, 국내는 10년물 금리가 하락을 이어가고 있는 가운데 정부의 주택 공급 확대 시그널을 지속적으로 제시했던 배경으로 해석한다. - 전국 매매수급동향은 8주 연속 하락(-0.6%p)했다. 매매 의향이 점차 떨어지고 있는 분위기가 지속되고 있다. 서울이 2주 연속 매매가 하락을 이어가는 가운데, 경기를 중심으로는 여전히 ",
+          "llmSummary": "건설업은 코스피 대비 상대적으로 양호한 주가 흐름을 보였으며, 국내 주택 공급 기대감이 하단을 지지했다. 코즐로두이 원전 사업은 2031년 착공 및 2038년 가동 로드맵이 제시되었으며, 사우디 원전 수출은 미국과의 핵 협정 및 아브라함 협정 연계 여부가 주요 변수로 작용할 전망이다."
+        },
+        {
+          "category": "건설",
+          "title": "모호한 지방 분양, 뚜렷한 도시정비",
+          "broker": "한화투자증권",
+          "date": "2026-12-15",
+          "url": "https://stock.naver.com/research/industry/47553",
+          "pdfUrl": "",
+          "llmSummary": "지방 분양시장의 더딘 회복세에도 불구하고 기수주 물량 기반의 수수료 인식과 대손비용 감소로 신탁사들의 실적 방어가 예상된다. 2027년에도 점진적인 이익 정상화 방향성은 유지될 전망이다."
+        },
+        {
+          "category": "건설",
+          "title": "(26-12) 주택 실적도 차별화 전망",
+          "broker": "신한투자증권",
+          "date": "2026-12-15",
+          "url": "https://stock.naver.com/research/industry/47549",
+          "pdfUrl": ""
+        }
+      ],
+      "stocks": [
+        {
+          "code": "000150",
+          "name": "두산",
+          "market": "KOSPI",
+          "per": 37.69,
+          "pbr": 4.21,
+          "roe": 4.8,
+          "revGrowth": 22.2,
+          "beta": 2.28,
+          "debtToEquity": 87.7,
+          "marketCap": 9898573168640,
+          "ret1M": 0.36,
+          "ret3M": -57.07,
+          "ret6M": -69.27,
+          "tradingValue20": 85017127089,
+          "price": 581000,
+          "from52WHigh": -76.7,
+          "analystCount": 12,
+          "targetUpside": 196.3,
+          "estPer": 17.51,
+          "industryPer": 18.43,
+          "industryChangePct": -3.47,
+          "dividendYield": 1.16,
+          "targetSource": "야후 애널리스트 12명 평균",
+          "opGrowth": 98.45,
+          "epsGrowth": -34.23,
+          "opMargin": 8.47,
+          "interestCoverage": 3.56,
+          "rel1M": 3.37,
+          "rel3M": -30.02,
+          "rel6M": -35.36,
+          "researchCount": 5,
+          "flowFrgn5": 0.071,
+          "flowFrgn20": -1.123,
+          "flowInst5": -0.477,
+          "flowInst20": 0.737,
+          "qScore": 38,
+          "qParts": {
+            "momentum": 11,
+            "valuation": 39,
+            "growth": 55,
+            "health": 46,
+            "sentiment": 100,
+            "flow": 37
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "타인에대한담보제공결정              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801120"
+          },
+          "point": "목표가 괴리율이 196.3%로 매우 높아 향후 반등 시 강력한 상승 잠재력을 보유함.",
+          "risk": "52주 고점 대비 -76.7% 하락하여 추세적 약세가 매우 심각함."
+        },
+        {
+          "code": "034020",
+          "name": "두산에너빌리티",
+          "market": "KOSPI",
+          "per": 140.41,
+          "pbr": 4.09,
+          "roe": 3.0,
+          "revGrowth": 14.7,
+          "beta": 1.86,
+          "debtToEquity": 64.8,
+          "marketCap": 30550546972672,
+          "ret1M": 6.46,
+          "ret3M": -47.36,
+          "ret6M": -48.66,
+          "tradingValue20": 113650141380,
+          "price": 47800,
+          "from52WHigh": -65.7,
+          "analystCount": 22,
+          "targetUpside": 121.1,
+          "estPer": 110.96,
+          "industryPer": 70.06,
+          "industryChangePct": 0.81,
+          "targetSource": "야후 애널리스트 22명 평균",
+          "opGrowth": 90.58,
+          "epsGrowth": -23.89,
+          "opMargin": 5.87,
+          "interestCoverage": 3.07,
+          "rel1M": 9.47,
+          "rel3M": -20.31,
+          "rel6M": -14.75,
+          "researchCount": 6,
+          "flowFrgn5": -0.11,
+          "flowFrgn20": -0.168,
+          "flowInst5": -0.019,
+          "flowInst20": -0.112,
+          "qScore": 38,
+          "qParts": {
+            "momentum": 15,
+            "valuation": 38,
+            "growth": 50,
+            "health": 44,
+            "sentiment": 100,
+            "flow": 43
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "주식등의대량보유상황보고서(일반)",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000419"
+          },
+          "point": "목표가 괴리율이 121.1%로 높아 저평가 매력이 부각되며, 원전 관련 모멘텀이 존재함.",
+          "risk": "PER이 140.41배로 매우 높아 밸류에이션 부담이 크며, EPS 성장률이 -23.89%로 부진함."
+        },
+        {
+          "code": "267270",
+          "name": "HD건설기계",
+          "market": "KOSPI",
+          "per": 8.95,
+          "pbr": 0.83,
+          "roe": 11.0,
+          "revGrowth": 119.1,
+          "beta": 1.42,
+          "debtToEquity": 37.6,
+          "marketCap": 4018252021760,
+          "ret1M": -6.83,
+          "ret3M": -40.63,
+          "ret6M": -40.67,
+          "tradingValue20": 19470640085,
+          "price": 84600,
+          "from52WHigh": -61.1,
+          "analystCount": 7,
+          "targetUpside": 83.2,
+          "estPer": 9.37,
+          "industryPer": 70.06,
+          "industryChangePct": 0.81,
+          "dividendYield": 0.65,
+          "targetSource": "야후 애널리스트 7명 평균",
+          "opGrowth": 182.52,
+          "epsGrowth": -98.39,
+          "opMargin": 7.54,
+          "interestCoverage": 8.89,
+          "rel1M": -3.82,
+          "rel3M": -13.58,
+          "rel6M": -6.76,
+          "researchCount": 3,
+          "flowFrgn5": -0.023,
+          "flowFrgn20": -0.217,
+          "flowInst5": -0.02,
+          "flowInst20": -0.126,
+          "qScore": 53,
+          "qParts": {
+            "momentum": 13,
+            "valuation": 96,
+            "growth": 67,
+            "health": 68,
+            "sentiment": 75,
+            "flow": 45
+          },
+          "recentFiling": {
+            "date": "2026-12-15",
+            "title": "주주명부폐쇄기간또는기준일설정              ",
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801509"
+          },
+          "point": "119.1%의 매출 성장률을 기록하며 외형 성장이 돋보이며, 11.0%의 ROE로 수익성도 양호함.",
+          "risk": "EPS 성장률이 -98.39%로 급감하여 이익 창출 능력이 크게 훼손됨."
+        }
+      ],
+      "etfReturns": {
+        "ret1W": -4.55,
+        "ret1M": -5.68,
+        "ret3M": -5.39,
+        "ret6M": -11.03,
+        "retYTD": 1.57
+      },
+      "etfRank": 10,
+      "etfRankOf": 13,
+      "scorecard": {
+        "etf": "XLI",
+        "name": "Industrials",
+        "score": 60,
+        "maxScore": 100,
+        "rawScore": 24,
+        "rawMax": 40,
+        "verdict": "N",
+        "parts": [
+          {
+            "key": "macro",
+            "label": "매크로 적합도",
+            "score": 5,
+            "max": 5,
+            "note": "과열 국면 선호 섹터"
+          },
+          {
+            "key": "sentiment",
+            "label": "센티먼트 정합성",
+            "score": 3,
+            "max": 5,
+            "note": "Fear(22) — 저베타 우위 (β 0.95)"
+          },
+          {
+            "key": "momentum",
+            "label": "상대 모멘텀 합성",
+            "score": 3,
+            "max": 5,
+            "note": "SPY 대비 합성 +1.5%p (1M/3M/6M)"
+          },
+          {
+            "key": "high52w",
+            "label": "52주 고점 근접",
+            "score": 3,
+            "max": 5,
+            "note": "52주 고점 대비 -14.4%"
           },
           {
             "key": "accel",
@@ -3278,40 +3256,41 @@
           {
             "key": "valuation",
             "label": "밸류에이션 매력도",
-            "score": 4,
+            "score": 2,
             "max": 5,
-            "note": "PE 22.2 vs 중앙값 24.1 (0.92배)"
+            "note": "PE 25.1 vs 중앙값 23.4 (1.07배)"
           },
           {
             "key": "lowvol",
             "label": "저변동·하방 방어",
-            "score": 3,
+            "score": 2,
             "max": 5,
-            "note": "실현변동성 21.1% (60일 연율) · MDD -12.4% (중앙값보다 얕음)"
+            "note": "실현변동성 23.2% (60일 연율) · MDD -15.9%"
           },
           {
             "key": "riskonoff",
             "label": "리스크 온/오프 정합성",
-            "score": 5,
+            "score": 3,
             "max": 5,
-            "note": "리스크오프 (VIX 23.25 · HY 확대) — 저베타 우위 (β 0.7)"
+            "note": "리스크오프 (VIX 24.61 · HY 확대) — 저베타 우위 (β 0.95)"
           }
         ],
         "source": "결정론적 산출 (퀀트 팩터 스코어카드 v2 — 8항목×5점 100점 환산, 모멘텀 계열 37.5%)"
       },
-      "summary": "글로벌 소재 기업들의 주가 하락과 원자재 가격 변동성은 국내 소재·화학 섹터의 투자 매력을 낮추는 요인입니다. 중국 부동산 경기 침체에 따른 수요 위축이 지속되고 있어, 구조적 수요 회복 전까지는 하방 압력이 지속될 것으로 보입니다. 리스크 관리에 집중해야 합니다."
+      "summary": "글로벌 산업재 섹터의 약세와 국내 건설업의 매매수급동향 하락이 관련 종목의 주가 상단을 제한하고 있습니다. 원전 수출 등 개별 프로젝트 모멘텀은 존재하나, 지방 분양 시장의 회복 지연과 대손비용 부담이 실적의 발목을 잡고 있습니다. 보수적인 관점에서 수주 잔고 기반의 실적 방어 여부를 확인해야 합니다."
     }
   ],
-  "strategy": "현재의 'Extreme Fear' 센티먼트와 '과열' 매크로 국면을 고려할 때, 방어적 포트폴리오 구축이 필수적입니다. 저베타 및 하방 방어력이 검증된 소비재, 헬스케어, 유틸리티 섹터를 중심으로 비중을 확대하고, 반도체 및 IT·플랫폼 등 고베타 성장주는 시장 변동성이 진정될 때까지 보수적으로 접근해야 합니다.",
+  "strategy": "현재 시장은 Extreme Fear 구간에 진입해 있으므로, 공격적인 매수보다는 저베타·방어적 섹터(Consumer Staples, Healthcare, Utilities) 중심의 포트폴리오 재편이 필요합니다. 과열 국면 선호 섹터인 Materials와 Financials는 밸류에이션 매력을 활용한 분할 매수 관점으로 접근하되, Technology와 Semiconductors 등 고베타 섹터는 하락 추세가 멈출 때까지 비중을 축소하는 전략을 권고합니다.",
   "risks": [
-    "VIX 지수 23.25로 인한 시장 변동성 확대 위험",
-    "금리 및 물가 상승에 따른 밸류에이션 재평가 압력",
-    "고베타 섹터(반도체, IT)의 수급 이탈 및 하방 리스크"
+    "VIX 지수 24.61로 인한 시장 변동성 확대 및 추가 하락 가능성",
+    "하이일드 스프레드 확대에 따른 신용 위험 및 금융 여건 긴축",
+    "주요 기술주 및 반도체 섹터의 모멘텀 훼손에 따른 지수 하방 압력",
+    "중국 경기 부진 및 탄소 비용 증가에 따른 소재·화학 업종의 실적 불확실성"
   ],
   "sources": [
     "FRED (api.stlouisfed.org) — FEDFUNDS, DGS10, DGS2, T10Y2Y, CPIAUCSL, CPILFESL, UNRATE, INDPRO, VIXCLS, BAMLH0A0HYM2",
     "Yahoo Finance — 섹터 ETF 13종+SPY 벤치마크, ETF PE, 테마 종목 재무·목표주가 컨센서스",
-    "CNN Fear & Greed Index, 2026-12-15",
+    "CNN Fear & Greed Index, 2026-12-16",
     "DART OpenAPI — 테마 종목 최근 공시"
   ],
   "disclaimer": "본 리포트는 퀀트 모델 기반 참고 자료이며 투자 권유가 아닙니다. 최종 투자 판단은 자격을 갖춘 전문가와 검토하십시오."
