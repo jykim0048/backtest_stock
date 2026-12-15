@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "asof": "2026-12-16 07:46 KST",
+ "asof": "2026-12-16 08:38 KST",
  "sources": {
   "naver": true,
   "forexfactory": true
@@ -343,9 +343,7 @@
     "diff": -169.0,
     "verdict": "below"
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "nation": "KOR",
    "name": "실업률(계절조정계열)",
@@ -354,13 +352,21 @@
    "period": "Nov 2026",
    "category": "EMPLOYMENT",
    "releaseAtKST": "2026-12-16 08:00",
+   "actual": 2.6,
    "previous": 2.5,
    "unit": "%",
    "unitScale": "",
    "forecast": null,
    "forecastSource": null,
-   "source": "naver"
-  },
+   "source": "naver",
+   "surprise": {
+    "vs": "previous",
+    "diff": 0.1,
+    "verdict": "above"
+   }
+  }
+ ],
+ "upcoming": [
   {
    "nation": "USA",
    "name": "MBA 구매지수",
