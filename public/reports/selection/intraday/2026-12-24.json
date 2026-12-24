@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "mode": "intraday",
-  "asof": "2026-12-24 11:08",
+  "asof": "2026-12-24 11:38",
   "usMarket": {
     "indices": [
       {
@@ -37,58 +37,58 @@
     ],
     "sectors": [
       {
-        "name": "에너지",
-        "ticker": "XLE",
-        "price": 61.45,
-        "changePct": 1.49
-      },
-      {
-        "name": "금융",
-        "ticker": "XLF",
-        "price": 55.25,
-        "changePct": 0.55
-      },
-      {
-        "name": "임의소비재",
-        "ticker": "XLY",
-        "price": 118.08,
-        "changePct": 0.46
-      },
-      {
-        "name": "헬스케어",
-        "ticker": "XLV",
-        "price": 178.54,
-        "changePct": 0.27
-      },
-      {
-        "name": "소재",
-        "ticker": "XLB",
-        "price": 48.89,
-        "changePct": 0.08
+        "name": "반도체",
+        "ticker": "SMH",
+        "price": 451.68,
+        "changePct": 1.76
       },
       {
         "name": "산업재",
         "ticker": "XLI",
-        "price": 166.44,
-        "changePct": -0.19
-      },
-      {
-        "name": "바이오",
-        "ticker": "XBI",
-        "price": 155.5,
-        "changePct": -1.66
+        "price": 168.57,
+        "changePct": 1.28
       },
       {
         "name": "기술",
         "ticker": "XLK",
-        "price": 164.74,
-        "changePct": -2.28
+        "price": 166.81,
+        "changePct": 1.26
       },
       {
-        "name": "반도체",
-        "ticker": "SMH",
-        "price": 443.85,
-        "changePct": -4.74
+        "name": "바이오",
+        "ticker": "XBI",
+        "price": 157.14,
+        "changePct": 1.05
+      },
+      {
+        "name": "소재",
+        "ticker": "XLB",
+        "price": 49.31,
+        "changePct": 0.86
+      },
+      {
+        "name": "헬스케어",
+        "ticker": "XLV",
+        "price": 179.76,
+        "changePct": 0.68
+      },
+      {
+        "name": "금융",
+        "ticker": "XLF",
+        "price": 55.52,
+        "changePct": 0.49
+      },
+      {
+        "name": "임의소비재",
+        "ticker": "XLY",
+        "price": 118.39,
+        "changePct": 0.26
+      },
+      {
+        "name": "에너지",
+        "ticker": "XLE",
+        "price": 61.54,
+        "changePct": 0.15
       }
     ],
     "movers": [
@@ -298,19 +298,24 @@
     "sectorStocks": {
       "기술": [
         {
-          "symbol": "ORCL",
-          "name": "Oracle",
-          "changePct": -2.41
+          "symbol": "CRM",
+          "name": "Salesforce",
+          "changePct": -0.58
         },
         {
           "symbol": "ADBE",
           "name": "Adobe",
-          "changePct": 1.62
+          "changePct": -0.4
         },
         {
-          "symbol": "CRM",
-          "name": "Salesforce",
-          "changePct": -0.42
+          "symbol": "MSFT",
+          "name": "Microsoft",
+          "changePct": 0.28
+        },
+        {
+          "symbol": "AAPL",
+          "name": "Apple",
+          "changePct": 0.26
         },
         {
           "symbol": "IBM",
@@ -318,240 +323,235 @@
           "changePct": -0.24
         },
         {
-          "symbol": "AAPL",
-          "name": "Apple",
-          "changePct": -0.14
-        },
-        {
-          "symbol": "MSFT",
-          "name": "Microsoft",
-          "changePct": 0.03
+          "symbol": "ORCL",
+          "name": "Oracle",
+          "changePct": -0.2
         }
       ],
       "반도체": [
         {
-          "symbol": "AMD",
-          "name": "AMD",
-          "changePct": -5.8
-        },
-        {
           "symbol": "NVDA",
           "name": "NVIDIA",
-          "changePct": -4.6
-        },
-        {
-          "symbol": "ASML",
-          "name": "ASML",
-          "changePct": -4.16
-        },
-        {
-          "symbol": "INTC",
-          "name": "Intel",
-          "changePct": -3.94
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron",
-          "changePct": -3.26
-        },
-        {
-          "symbol": "TSM",
-          "name": "TSMC",
-          "changePct": -3.06
+          "changePct": 4.36
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom",
-          "changePct": -2.71
+          "changePct": 2.75
+        },
+        {
+          "symbol": "AMD",
+          "name": "AMD",
+          "changePct": 2.52
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel",
+          "changePct": 1.99
+        },
+        {
+          "symbol": "ASML",
+          "name": "ASML",
+          "changePct": 1.11
+        },
+        {
+          "symbol": "TSM",
+          "name": "TSMC",
+          "changePct": 0.8
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron",
+          "changePct": -0.37
         }
       ],
       "헬스케어": [
         {
-          "symbol": "UNH",
-          "name": "UnitedHealth",
-          "changePct": -1.32
+          "symbol": "JNJ",
+          "name": "Johnson & Johnson",
+          "changePct": 0.69
         },
         {
           "symbol": "PFE",
           "name": "Pfizer",
-          "changePct": 0.61
+          "changePct": 0.69
+        },
+        {
+          "symbol": "UNH",
+          "name": "UnitedHealth",
+          "changePct": 0.64
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly",
-          "changePct": 0.55
+          "changePct": 0.57
         },
         {
           "symbol": "ABBV",
           "name": "AbbVie",
           "changePct": 0.29
-        },
-        {
-          "symbol": "JNJ",
-          "name": "Johnson & Johnson",
-          "changePct": -0.0
         }
       ],
       "바이오": [
-        {
-          "symbol": "GILD",
-          "name": "Gilead Sciences",
-          "changePct": 3.76
-        },
         {
           "symbol": "MRNA",
           "name": "Moderna",
           "changePct": 1.49
         },
         {
-          "symbol": "VRTX",
-          "name": "Vertex Pharmaceuticals",
-          "changePct": -1.28
-        },
-        {
           "symbol": "AMGN",
           "name": "Amgen",
-          "changePct": -0.67
+          "changePct": 1.48
         },
         {
           "symbol": "REGN",
           "name": "Regeneron",
-          "changePct": 0.23
+          "changePct": 1.08
+        },
+        {
+          "symbol": "VRTX",
+          "name": "Vertex Pharmaceuticals",
+          "changePct": 0.94
+        },
+        {
+          "symbol": "GILD",
+          "name": "Gilead Sciences",
+          "changePct": 0.28
         }
       ],
       "에너지": [
         {
-          "symbol": "COP",
-          "name": "ConocoPhillips",
-          "changePct": 2.17
-        },
-        {
-          "symbol": "CVX",
-          "name": "Chevron",
-          "changePct": 1.96
-        },
-        {
-          "symbol": "EOG",
-          "name": "EOG Resources",
-          "changePct": 1.96
-        },
-        {
           "symbol": "XOM",
           "name": "ExxonMobil",
-          "changePct": 1.78
+          "changePct": 0.32
         },
         {
           "symbol": "SLB",
           "name": "SLB",
-          "changePct": 1.11
+          "changePct": 0.24
+        },
+        {
+          "symbol": "CVX",
+          "name": "Chevron",
+          "changePct": 0.1
+        },
+        {
+          "symbol": "COP",
+          "name": "ConocoPhillips",
+          "changePct": 0.1
+        },
+        {
+          "symbol": "EOG",
+          "name": "EOG Resources",
+          "changePct": -0.01
         }
       ],
       "금융": [
         {
-          "symbol": "GS",
-          "name": "Goldman Sachs",
-          "changePct": -1.12
+          "symbol": "WFC",
+          "name": "Wells Fargo",
+          "changePct": 1.42
         },
         {
           "symbol": "BAC",
           "name": "Bank of America",
-          "changePct": -0.79
+          "changePct": 0.77
         },
         {
-          "symbol": "MS",
-          "name": "Morgan Stanley",
-          "changePct": -0.66
+          "symbol": "GS",
+          "name": "Goldman Sachs",
+          "changePct": 0.51
         },
         {
           "symbol": "JPM",
           "name": "JPMorgan Chase",
-          "changePct": 0.51
+          "changePct": 0.48
         },
         {
-          "symbol": "WFC",
-          "name": "Wells Fargo",
-          "changePct": 0.06
+          "symbol": "MS",
+          "name": "Morgan Stanley",
+          "changePct": 0.26
         }
       ],
       "산업재": [
         {
-          "symbol": "CAT",
-          "name": "Caterpillar",
-          "changePct": -1.22
-        },
-        {
-          "symbol": "UPS",
-          "name": "UPS",
-          "changePct": 0.76
-        },
-        {
           "symbol": "GE",
           "name": "GE Aerospace",
-          "changePct": -0.38
+          "changePct": 2.35
+        },
+        {
+          "symbol": "CAT",
+          "name": "Caterpillar",
+          "changePct": 2.1
         },
         {
           "symbol": "HON",
           "name": "Honeywell",
-          "changePct": -0.21
+          "changePct": 1.18
+        },
+        {
+          "symbol": "UPS",
+          "name": "UPS",
+          "changePct": 0.7
         },
         {
           "symbol": "BA",
           "name": "Boeing",
-          "changePct": -0.1
+          "changePct": 0.11
         }
       ],
       "소재": [
         {
           "symbol": "FCX",
           "name": "Freeport-McMoRan",
-          "changePct": -1.42
-        },
-        {
-          "symbol": "APD",
-          "name": "Air Products",
-          "changePct": 0.79
-        },
-        {
-          "symbol": "SHW",
-          "name": "Sherwin-Williams",
-          "changePct": 0.42
-        },
-        {
-          "symbol": "LIN",
-          "name": "Linde",
-          "changePct": 0.41
+          "changePct": 1.44
         },
         {
           "symbol": "NEM",
           "name": "Newmont",
-          "changePct": -0.17
+          "changePct": 1.21
+        },
+        {
+          "symbol": "SHW",
+          "name": "Sherwin-Williams",
+          "changePct": 0.93
+        },
+        {
+          "symbol": "LIN",
+          "name": "Linde",
+          "changePct": 0.43
+        },
+        {
+          "symbol": "APD",
+          "name": "Air Products",
+          "changePct": 0.03
         }
       ],
       "임의소비재": [
         {
-          "symbol": "AMZN",
-          "name": "Amazon",
-          "changePct": 1.19
-        },
-        {
-          "symbol": "HD",
-          "name": "Home Depot",
-          "changePct": 0.88
-        },
-        {
-          "symbol": "MCD",
-          "name": "McDonald's",
-          "changePct": 0.84
-        },
-        {
           "symbol": "NKE",
           "name": "Nike",
-          "changePct": 0.71
+          "changePct": 1.2
         },
         {
           "symbol": "TSLA",
           "name": "Tesla",
-          "changePct": 0.16
+          "changePct": 0.47
+        },
+        {
+          "symbol": "MCD",
+          "name": "McDonald's",
+          "changePct": 0.33
+        },
+        {
+          "symbol": "HD",
+          "name": "Home Depot",
+          "changePct": 0.29
+        },
+        {
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "changePct": 0.15
         }
       ]
     },
@@ -561,98 +561,103 @@
         {
           "code": "018260",
           "name": "삼성에스디에스",
-          "changePct": 3.97
-        },
-        {
-          "code": "035720",
-          "name": "카카오",
-          "changePct": 2.69
+          "changePct": 3.28
         },
         {
           "code": "035420",
           "name": "NAVER",
-          "changePct": 2.61
+          "changePct": 1.98
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "changePct": 1.95
         },
         {
           "code": "293490",
           "name": "카카오게임즈",
-          "changePct": 0.84
+          "changePct": 0.92
         },
         {
           "code": "259960",
           "name": "크래프톤",
-          "changePct": -0.5
+          "changePct": -0.25
         }
       ],
       "반도체": [
         {
           "code": "005930",
           "name": "삼성전자",
-          "changePct": 1.55
-        },
-        {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "changePct": 1.02
-        },
-        {
-          "code": "058470",
-          "name": "리노공업",
-          "changePct": 0.19
-        },
-        {
-          "code": "039030",
-          "name": "이오테크닉스",
-          "changePct": 0.17
-        },
-        {
-          "code": "240810",
-          "name": "원익IPS",
-          "changePct": 0.0
+          "changePct": 1.44
         },
         {
           "code": "095340",
           "name": "ISC",
-          "changePct": 0.0
+          "changePct": -0.9
+        },
+        {
+          "code": "240810",
+          "name": "원익IPS",
+          "changePct": -0.71
+        },
+        {
+          "code": "058470",
+          "name": "리노공업",
+          "changePct": -0.57
+        },
+        {
+          "code": "039030",
+          "name": "이오테크닉스",
+          "changePct": -0.51
+        },
+        {
+          "code": "000660",
+          "name": "SK하이닉스",
+          "changePct": 0.17
         }
       ],
       "헬스케어": [
         {
           "code": "326030",
           "name": "에스케이바이오팜",
-          "changePct": -1.65
+          "changePct": -2.96
         },
         {
           "code": "128940",
           "name": "한미약품",
-          "changePct": -0.67
+          "changePct": -1.34
         },
         {
           "code": "000100",
           "name": "유한양행",
-          "changePct": -0.33
+          "changePct": -1.19
+        },
+        {
+          "code": "207940",
+          "name": "삼성바이오로직스",
+          "changePct": -0.87
         },
         {
           "code": "185750",
           "name": "종근당",
           "changePct": -0.16
-        },
-        {
-          "code": "207940",
-          "name": "삼성바이오로직스",
-          "changePct": -0.07
         }
       ],
       "바이오": [
         {
           "code": "145020",
           "name": "휴젤",
-          "changePct": -2.07
+          "changePct": -2.67
+        },
+        {
+          "code": "141080",
+          "name": "리가켐바이오",
+          "changePct": -1.99
         },
         {
           "code": "214150",
           "name": "클래시스",
-          "changePct": -1.52
+          "changePct": -1.71
         },
         {
           "code": "068270",
@@ -660,214 +665,209 @@
           "changePct": -0.93
         },
         {
-          "code": "141080",
-          "name": "리가켐바이오",
-          "changePct": -0.61
-        },
-        {
           "code": "196170",
           "name": "알테오젠",
-          "changePct": -0.11
+          "changePct": -0.83
         }
       ],
       "에너지": [
         {
           "code": "047050",
           "name": "포스코인터내셔널",
-          "changePct": -1.28
-        },
-        {
-          "code": "096770",
-          "name": "SK이노베이션",
-          "changePct": -0.91
-        },
-        {
-          "code": "010950",
-          "name": "S-Oil",
-          "changePct": -0.72
+          "changePct": -2.19
         },
         {
           "code": "078930",
           "name": "GS",
-          "changePct": -0.54
+          "changePct": -1.22
+        },
+        {
+          "code": "096770",
+          "name": "SK이노베이션",
+          "changePct": -1.17
+        },
+        {
+          "code": "010950",
+          "name": "S-Oil",
+          "changePct": -1.14
         }
       ],
       "금융": [
         {
           "code": "006800",
           "name": "미래에셋증권",
-          "changePct": 4.9
+          "changePct": 5.1
         },
         {
           "code": "016360",
           "name": "삼성증권",
-          "changePct": 2.23
+          "changePct": 2.11
         },
         {
           "code": "086790",
           "name": "하나금융지주",
-          "changePct": 1.51
+          "changePct": 1.42
         },
         {
           "code": "105560",
           "name": "KB금융",
-          "changePct": 1.19
-        },
-        {
-          "code": "055550",
-          "name": "신한지주",
-          "changePct": 1.05
+          "changePct": 0.91
         },
         {
           "code": "316140",
           "name": "우리금융지주",
-          "changePct": 1.0
+          "changePct": 0.83
+        },
+        {
+          "code": "055550",
+          "name": "신한지주",
+          "changePct": 0.82
         }
       ],
       "산업재": [
         {
           "code": "034020",
           "name": "두산에너빌리티",
-          "changePct": -0.98
-        },
-        {
-          "code": "000150",
-          "name": "두산",
-          "changePct": 0.23
+          "changePct": -1.43
         },
         {
           "code": "267270",
           "name": "HD건설기계",
-          "changePct": 0.22
+          "changePct": -0.11
+        },
+        {
+          "code": "000150",
+          "name": "두산",
+          "changePct": 0.0
         }
       ],
       "소재": [
         {
           "code": "011170",
           "name": "롯데케미칼",
-          "changePct": 5.14
-        },
-        {
-          "code": "011780",
-          "name": "금호석유화학",
-          "changePct": 0.86
-        },
-        {
-          "code": "051910",
-          "name": "LG화학",
-          "changePct": 0.85
+          "changePct": 3.55
         },
         {
           "code": "003670",
           "name": "포스코퓨처엠",
-          "changePct": -0.72
+          "changePct": -1.39
+        },
+        {
+          "code": "051910",
+          "name": "LG화학",
+          "changePct": 0.38
+        },
+        {
+          "code": "011780",
+          "name": "금호석유화학",
+          "changePct": 0.19
         }
       ],
       "임의소비재": [
         {
           "code": "139480",
           "name": "이마트",
-          "changePct": 1.25
-        },
-        {
-          "code": "008770",
-          "name": "호텔신라",
-          "changePct": 1.18
-        },
-        {
-          "code": "383220",
-          "name": "F&F",
-          "changePct": 1.13
+          "changePct": 1.11
         },
         {
           "code": "004170",
           "name": "신세계",
-          "changePct": 1.04
+          "changePct": -0.52
+        },
+        {
+          "code": "383220",
+          "name": "F&F",
+          "changePct": 0.32
+        },
+        {
+          "code": "008770",
+          "name": "호텔신라",
+          "changePct": 0.28
         }
       ]
     }
   },
-  "marketView": "미국 증시의 기술주 및 반도체 섹터 강세에 힘입어 국내 증시도 산타랠리 기대감이 유입되고 있습니다. 특히 AI, 로봇, 자율주행 관련주와 반도체 장비주로 매수세가 확산되는 모습입니다. 장중 수주 공시와 정책 모멘텀이 확인되는 종목 위주로 대응이 필요합니다.",
+  "marketView": "미국 시장의 기술주 및 반도체 섹터 강세에 힘입어 국내 증시도 산타 랠리 기대감이 확산되고 있습니다. 특히 AI 데이터센터 허가와 CES 2027을 앞둔 로봇/AI 테마, 그리고 대규모 수주 공시가 나온 방산 섹터로 매수세가 집중되는 모습입니다. 연말 정책 기대감과 맞물려 벤처 투자 및 반도체 밸류체인 전반에 온기가 돌고 있습니다.",
   "picks": [
     {
       "code": "079550",
       "name": "LIG디펜스앤에어로스페이스",
       "market": "KOSPI",
-      "reason": "2179억원 규모의 차세대 해양정보함 정보수집체계 개발 계약을 체결하며 확실한 실적 모멘텀을 확보했습니다.",
-      "catalyst": "2179억원 규모 단일판매·공급계약 체결",
-      "changePct": 0.0
-    },
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "market": "KOSPI",
-      "reason": "AI 및 반도체 펀드에 13.4조원 규모의 대규모 투자를 결정하며 중장기 성장 동력을 강화했습니다.",
-      "catalyst": "13.4조원 규모 AI·반도체 펀드 투자 공시",
-      "changePct": 1.02
-    },
-    {
-      "code": "027360",
-      "name": "아주IB투자",
-      "market": "KOSDAQ",
-      "reason": "벤처 투자 정책 지원 확대와 주요 투자처의 해외 상장 추진 기대감이 맞물리며 강한 수급이 유입되고 있습니다.",
-      "catalyst": "벤처 투자 정책 지원 및 해외 상장 기대감",
-      "changePct": 17.84
+      "reason": "현궁 양산 및 해양정보함 개발 등 총 3,267억 규모의 대규모 공급계약 공시가 당일 접수되어 강력한 상방 모멘텀 확보.",
+      "catalyst": "총 3,267억 규모의 대규모 공급계약 체결 공시",
+      "changePct": -0.11
     },
     {
       "code": "307950",
       "name": "현대오토에버",
       "market": "KOSPI",
-      "reason": "현대차그룹의 로봇 및 자율주행 기술(아틀라스, 로보택시) 공개에 따른 SI 업종 동반 상승 수혜가 예상됩니다.",
-      "catalyst": "로봇·자율주행 기술 공개에 따른 SI 업종 강세",
-      "changePct": 9.39
+      "reason": "새만금 AI 데이터센터 건축 허가 및 CES 2027 로봇/AI 기술 기대감이 반영되며 수급이 강하게 유입 중.",
+      "catalyst": "새만금 AI 데이터센터 허가 및 CES 2027 기대감",
+      "changePct": 9.61
     },
     {
-      "code": "005380",
-      "name": "현대자동차",
-      "market": "KOSPI",
-      "reason": "CES 기대감과 더불어 로보택시 및 휴머노이드 로봇 등 미래 모빌리티 기술력 부각으로 매수세가 집중되고 있습니다.",
-      "catalyst": "CES 기대감 및 미래 모빌리티 기술 부각",
-      "changePct": 5.37
-    },
-    {
-      "code": "011070",
-      "name": "LG이노텍",
-      "market": "KOSPI",
-      "reason": "전장 부품 수요 증가와 우주용 카메라 등 신사업 분야의 기술력이 시장에서 재평가받고 있습니다.",
-      "catalyst": "전장 부품 및 우주용 카메라 신사업 모멘텀",
-      "changePct": 5.82
-    },
-    {
-      "code": "066570",
-      "name": "LG전자",
-      "market": "KOSPI",
-      "reason": "데이터센터 조성 추진 및 히트펌프 생산라인 가동 등 B2B 사업 부문의 성장성이 부각되고 있습니다.",
-      "catalyst": "데이터센터 및 히트펌프 B2B 사업 확장",
-      "changePct": 5.16
-    },
-    {
-      "code": "100790",
-      "name": "미래에셋벤처투자",
+      "code": "027360",
+      "name": "아주IB투자",
       "market": "KOSDAQ",
-      "reason": "벤처 투자 시장에 대한 정책적 훈풍이 불면서 관련주로서 동반 상승 흐름을 보이고 있습니다.",
-      "catalyst": "벤처 투자 정책 훈풍 및 투자 심리 개선",
-      "changePct": 4.71
+      "reason": "국민성장펀드 해외 확대 및 스페이스X 투자 관련 기대감이 부각되며 벤처 투자 섹터 내 대장주로 등극.",
+      "catalyst": "국민성장펀드 해외 확대 및 스페이스X 투자 기대감",
+      "changePct": 21.12
     },
     {
-      "code": "095610",
-      "name": "테스",
-      "market": "KOSDAQ",
-      "reason": "미국 반도체주 반등에 따라 국내 반도체 장비주로 매수세가 확산되며 기술적 반등이 기대됩니다.",
-      "catalyst": "반도체 장비주로의 매수세 확산",
-      "changePct": 5.75
+      "code": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "reason": "AI/반도체 펀드 13.4조 출자 공시와 함께 최태원 회장 리스크 해소로 인한 경영 불확실성 제거가 호재로 작용.",
+      "catalyst": "AI/반도체 펀드 13.4조원 대규모 출자",
+      "changePct": 0.17
     },
     {
       "code": "402340",
       "name": "SK스퀘어",
       "market": "KOSPI",
-      "reason": "일본 소부장 기업 '엘레판테크' 투자 등 자회사를 통한 전략적 투자 행보가 긍정적으로 작용하고 있습니다.",
-      "catalyst": "일본 소부장 기업 전략적 투자",
-      "changePct": 2.45
+      "reason": "지배구조 리스크 해소와 더불어 일본 소부장 기업 투자 등 신성장 동력 확보 소식이 주가에 긍정적.",
+      "catalyst": "지배구조 불확실성 해소 및 신규 투자",
+      "changePct": 2.02
+    },
+    {
+      "code": "011070",
+      "name": "LG이노텍",
+      "market": "KOSPI",
+      "reason": "AI 데이터센터 및 전장 부품 수요 증가에 따른 수혜 기대감으로 기관/외국인 매수세가 유입되는 흐름.",
+      "catalyst": "AI 데이터센터 및 전장 부품 수요 확대",
+      "changePct": 7.86
+    },
+    {
+      "code": "066570",
+      "name": "LG전자",
+      "market": "KOSPI",
+      "reason": "CES 2027에서 피지컬 AI와 로봇 기술이 핵심 화두로 떠오르며 관련 대장주로서의 모멘텀 강화.",
+      "catalyst": "CES 2027 피지컬 AI 및 로봇 기술 기대감",
+      "changePct": 6.65
+    },
+    {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "market": "KOSPI",
+      "reason": "기업용 AI 에이전트 시장 확대에 따른 SI 업종 전반의 재평가와 함께 수급이 개선되는 추세.",
+      "catalyst": "기업용 AI 에이전트 시장 확대 수혜",
+      "changePct": 3.28
+    },
+    {
+      "code": "005380",
+      "name": "현대자동차",
+      "market": "KOSPI",
+      "reason": "인도법인 경영진 쇄신을 통한 수익성 개선 의지와 로봇/에너지 기술 투자 확대가 주가 상승 동력.",
+      "catalyst": "수익성 개선 및 로봇/에너지 기술 투자",
+      "changePct": 4.74
+    },
+    {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "market": "KOSDAQ",
+      "reason": "벤처 투자 시장에 대한 정책적 훈풍과 아주IB투자 등 관련주 동반 상승에 따른 투심 개선.",
+      "catalyst": "벤처 투자 시장 정책 훈풍",
+      "changePct": 6.12
     }
   ],
   "downPicks": []
